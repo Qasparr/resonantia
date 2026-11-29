@@ -1,0 +1,41 @@
+{
+  "title": "DETROIT MUGETSU HOOK -- STEP 0 SWORN PASS (EQVILLIBBRRIVMM in chain)",
+  "prompt_base": "the detroit mugetsu hook, run-2 master source, resumed whole -- no new generation",
+  "sections": [
+    {
+      "name": "mugetsu-hook",
+      "prompt_suffix": "",
+      "seconds": 13.385
+    }
+  ],
+  "out_dir": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass",
+  "eq_pole_hz": 666.5,
+  "mastering_rule": "krs-blueprint",
+  "locks": {
+    "instrumental": true,
+    "lyrics": true
+  },
+  "proof": {
+    "parents": [
+      "pow-3015495cb863e11452b4eb9dbc31573984920a3996cf083cfc6e07793fc7c68a"
+    ]
+  },
+  "seed": 93,
+  "sigma": {
+    "left_hz": 200.0,
+    "right_hz": 213.0,
+    "gain_db": -28.0
+  },
+  "master": {
+    "target_lufs": -14.0,
+    "ceiling_dbtp": -1.0,
+    "dither": true
+  },
+  "vapour": {
+    "drive_db": 0.0
+  },
+  "tuning_hz": 440.0,
+  "stereo": {
+    "width": 0.0
+  }
+}

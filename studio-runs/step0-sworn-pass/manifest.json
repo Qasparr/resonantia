@@ -1,0 +1,238 @@
+{
+  "title": "DETROIT MUGETSU HOOK -- STEP 0 SWORN PASS (EQVILLIBBRRIVMM in chain)",
+  "title_status": "working title",
+  "dry_run": false,
+  "created_utc": "2026-11-29T20:38:25.493716+00:00",
+  "pipeline": "resonance.studio v1 (proof-of-concept build)",
+  "spec": {
+    "title": "DETROIT MUGETSU HOOK -- STEP 0 SWORN PASS (EQVILLIBBRRIVMM in chain)",
+    "prompt_base": "the detroit mugetsu hook, run-2 master source, resumed whole -- no new generation",
+    "sections": [
+      {
+        "name": "mugetsu-hook",
+        "prompt_suffix": "",
+        "seconds": 13.385
+      }
+    ],
+    "out_dir": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass",
+    "eq_pole_hz": 666.5,
+    "mastering_rule": "krs-blueprint",
+    "locks": {
+      "instrumental": true,
+      "lyrics": true
+    },
+    "proof": {
+      "parents": [
+        "pow-3015495cb863e11452b4eb9dbc31573984920a3996cf083cfc6e07793fc7c68a"
+      ]
+    },
+    "seed": 93,
+    "sigma": {
+      "left_hz": 200.0,
+      "right_hz": 213.0,
+      "gain_db": -28.0
+    },
+    "master": {
+      "target_lufs": -14.0,
+      "ceiling_dbtp": -1.0,
+      "dither": true
+    },
+    "vapour": {
+      "drive_db": 0.0
+    },
+    "tuning_hz": 440.0,
+    "stereo": {
+      "width": 0.0
+    }
+  },
+  "sections": [
+    {
+      "name": "mugetsu-hook",
+      "prompt": "the detroit mugetsu hook, run-2 master source, resumed whole -- no new generation",
+      "seed": 93,
+      "seconds": 13.385,
+      "native_sample_rate": 32000,
+      "file": "seg00.wav",
+      "wall_seconds": null,
+      "resumed_from_disk": true,
+      "continued_from": null,
+      "continue_seconds": 0.0,
+      "rms_matched_from": 0.02877
+    }
+  ],
+  "render": {
+    "model": "facebook/musicgen-small",
+    "wall_seconds_this_run": 0.0,
+    "resumed_segments": [
+      0
+    ],
+    "rendered_seconds_total": 13.385
+  },
+  "program": {
+    "seconds": 13.385,
+    "sample_rate": 48000,
+    "channels": 2,
+    "bit_depth": 24
+  },
+  "spine": null,
+  "arpeggio": null,
+  "stereo": null,
+  "sigma": {
+    "intended_left_hz": 200.0,
+    "intended_right_hz": 213.0,
+    "measured_left_hz": 199.99,
+    "measured_right_hz": 212.98,
+    "measured_separation_hz": 12.99,
+    "gain_db": -28.0,
+    "gain_reference": "relative to the bed's RMS level",
+    "engine": "resonance.binaural.generator.binaural_beat"
+  },
+  "master": {
+    "lufs_before": -28.28,
+    "gain_applied_db": 14.28,
+    "trim_db": 0.0,
+    "lufs_after": -14.0,
+    "sample_peak_db": -3.29,
+    "true_peak_dbtp": -3.29,
+    "ceiling_overrode_loudness": false,
+    "target_lufs": -14.0,
+    "ceiling_dbtp": -1.0
+  },
+  "four_powers": {
+    "scire": {
+      "stage": "metering / measurement (BS.1770)",
+      "lufs_integrated": -27.97,
+      "true_peak_dbtp": -17.57,
+      "sample_peak_dbfs": -17.57,
+      "rms_dbfs": -30.81,
+      "crest_db": 13.25
+    },
+    "velle": {
+      "engaged": false,
+      "eq": [],
+      "comp": null,
+      "rms_delta_db": 0.0,
+      "peak_delta_db": 0.0
+    },
+    "audere": {
+      "stage": "limiting (soft limit + true-peak ceiling trim; the ceiling outranks the loudness)",
+      "target_lufs": -14.0,
+      "ceiling_dbtp": -1.0,
+      "gain_applied_db": 14.28,
+      "trim_db": 0.0,
+      "lufs_after": -14.0,
+      "true_peak_dbtp": -3.29,
+      "ceiling_overrode_loudness": false
+    },
+    "tacere": {
+      "stage": "headroom accounting + dither on export",
+      "ceiling_dbtp": -1.0,
+      "delivered_true_peak_dbtp": -3.29,
+      "headroom_dbtp": 2.29,
+      "dither": {
+        "applied": true,
+        "type": "TPDF",
+        "bits": 24
+      }
+    },
+    "vapour": {
+      "engaged": false,
+      "drive_db": 0.0,
+      "crest_before_db": 13.25,
+      "crest_after_db": 13.25,
+      "rms_delta_db": 0.0
+    },
+    "rgba8888": {
+      "R_know_scire": 106,
+      "G_dare_audere": 220,
+      "B_will_velle": 141,
+      "A_silent_vapour_tacere": 49,
+      "hex": "#6ADC8D31",
+      "mapping": "R = integrated LUFS (-48..0), G = delivered true peak dBTP (-24..0), B = crest dB (0..24), A = headroom dBTP (0..12); linear, clamped -- a display convention over measured values"
+    }
+  },
+  "tuning": {
+    "reference_hz": 440.0,
+    "house_default_hz": 440.0,
+    "applies_to": [
+      "the arpeggio's staff realization (resonance.studio.arpeggio)"
+    ],
+    "existing_masters_retuned": false
+  },
+  "files": {
+    "master_wav": {
+      "path": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/master.wav",
+      "bytes": 3854918
+    },
+    "preview_mp3": {
+      "path": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/preview.mp3",
+      "bytes": 537645
+    },
+    "sigma_wav": {
+      "path": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/sigma.wav",
+      "bytes": 3854918
+    },
+    "spec_json": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/spec.json",
+    "render_log": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/render.log"
+  },
+  "wall_seconds_total": 23.87,
+  "notes": [
+    "loudness is K-weighted integrated, UNGATED (BS.1770 gating omitted in the proof build, stated not hidden).",
+    "section levels RMS-matched to the median section, clamped to +/-6 dB, before crossfading.",
+    "2 s tail fade + 5 ms head fade applied before mastering.",
+    "musicgen-small renders mono; the bed is dual-mono by construction -- the stereo field is carried by the Sigma layer in this proof.",
+    "eqvillibbrrivmm: every stem passed through the Laplace convolution bus at a 666.5 Hz pole as its samples were read, before the stitch; the pole and the bus's measured transfer magnitude stand in the eq block."
+  ],
+  "eq": {
+    "engine": "resonance.studio.eqvillibbrrivmm (the LaplaceConvolutionBus, mirrored)",
+    "pole_hz": 666.5,
+    "transfer_magnitude": 2.499254,
+    "applied_to": "each section stem, per channel, after its samples were read, before the stitch (docs/EQVILLIBBRRIVMM-STUDIO.md)",
+    "stems": [
+      {
+        "index": 0,
+        "name": "mugetsu-hook",
+        "transfer_magnitude_per_channel": [
+          2.499254,
+          2.499254
+        ]
+      }
+    ]
+  },
+  "proof": {
+    "id": "pow-3fc3c11efa8b8fdd0c9a0103e6851970df06942e8882c661067335a71f4f0498",
+    "kind": "master",
+    "status": "SEALED",
+    "gate": {
+      "sealed": true,
+      "checks": [
+        {
+          "check": "integrated loudness",
+          "value": -14.0,
+          "law": "-14.0 +/- 0.5 LUFS",
+          "ok": true
+        },
+        {
+          "check": "decoded true peak",
+          "value": -3.29,
+          "law": "<= -1.0 dBTP",
+          "ok": true
+        },
+        {
+          "check": "bitrate (sworn)",
+          "value": 320000,
+          "law": "exactly 320000 bps",
+          "ok": true
+        }
+      ],
+      "failures": []
+    },
+    "ledger": "/home/hatch/workspace/resonance/proofs/ledger.jsonl",
+    "tags": {
+      "stamped": true,
+      "attested_artifact": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/preview.attested.mp3",
+      "delivered_artifact": "/home/hatch/workspace/resonance/studio-runs/step0-sworn-pass/preview.mp3",
+      "audio_identical": true
+    }
+  }
+}
