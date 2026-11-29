@@ -24,6 +24,9 @@
  * =====================================================================
  */
 #include <cmath>
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
 #include <cstdio>
 
 #include "../src/main/jni/chain.hpp"
@@ -126,6 +129,64 @@ int main() {
                       (unsigned long long)c.dropped.load());
         check("1,000,000 frames across the wrap, in order, none dropped",
               ok && c.dropped.load() == 0, buf);
+    }
+
+    {   // Stage A2: rate 2.0 consumes two source frames per output
+        // frame, and the pulled counter advances by source frames.
+        Chain c;
+        c.rate.store(2.0f);
+        const uint32_t n = 2000;
+        std::vector<float> in(2 * n), out(2 * 1000);
+        for (uint32_t i = 0; i < n; i++) {
+            float v = (float)i / 2000.0f;
+            in[2 * i] = v; in[2 * i + 1] = v;
+        }
+        c.push(in.data(), n, 2);
+        uint32_t real = c.pull(out.data(), 1000);
+        bool ok = real == 1000 && c.pulled.load() == 2000
+               && std::fabs(out[2 * 500] - 0.5f) < 0.001f;
+        std::snprintf(buf, sizeof(buf), "real=%u pulled=%llu mid=%.3f",
+                      real, (unsigned long long)c.pulled.load(),
+                      out[2 * 500]);
+        check("rate 2.0: 1000 out frames consume 2000 source frames", ok, buf);
+    }
+    {   // Stage A2: a 440 Hz sine pulled at rate 2.0 crosses zero
+        // at ~880 Hz — speed and pitch ride together, as printed.
+        Chain c;
+        c.rate.store(2.0f);
+        const int sr = 48000;
+        const uint32_t n = 48000;
+        std::vector<float> in(2 * n), out(2 * (n / 2));
+        for (uint32_t i = 0; i < n; i++) {
+            float v = std::sin(2.0 * M_PI * 440.0 * i / sr);
+            in[2 * i] = v; in[2 * i + 1] = v;
+        }
+        c.push(in.data(), n, 2);
+        c.pull(out.data(), n / 2);
+        int crossings = 0;
+        for (uint32_t i = 1; i < n / 2; i++) {
+            if ((out[2 * (i - 1)] < 0) != (out[2 * i] < 0)) { crossings++; }
+        }
+        // The output block is 24000 frames = 0.5 s of output holding
+        // the source's whole second: cycles = crossings / 2 in that
+        // half second, so Hz = crossings exactly for this fixture.
+        double hz = (crossings / 2.0) / 0.5;
+        std::snprintf(buf, sizeof(buf), "measured %.1f Hz", hz);
+        check("rate 2.0: 440 Hz reads ~880 Hz", hz > 860 && hz < 900, buf);
+    }
+    {   // Stage A2: rate 0.5 — 1000 source frames serve 2000 out.
+        Chain c;
+        c.rate.store(0.5f);
+        std::vector<float> in(2 * 1000), out(2 * 2000);
+        for (int i = 0; i < 1000; i++) {
+            in[2 * i] = 0.25f; in[2 * i + 1] = 0.25f;
+        }
+        c.push(in.data(), 1000, 2);
+        uint32_t real = c.pull(out.data(), 2000);
+        std::snprintf(buf, sizeof(buf), "real=%u pulled=%llu",
+                      real, (unsigned long long)c.pulled.load());
+        check("rate 0.5: 2000 out frames from 1000 source frames",
+              real == 2000 && c.pulled.load() == 1000, buf);
     }
 
     std::printf("chain_host_test: %d checks, %d failures\n", checks, failures);

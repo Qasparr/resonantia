@@ -79,3 +79,42 @@
 - Theme colours re-dress the face at a THEME cycle (the face is
   rebuilt under the new tables); mid-playback the audio chain is
   untouched by the re-skin.
+
+---
+
+## Stage A2 — parity completion (29 November 2026)
+
+**What landed**
+
+| File | What it is |
+|---|---|
+| `.../PlaylistParser.java` | Pure-Java .m3u/.m3u8 and .cue parsers. EXTINF durations/titles, Windows paths normalized, file:// decoded; cue tracks on the cue clock (mm:ss:ff at 75 fps, exact ms). Unseatable lines are counted and named in the result's refusals. |
+| `.../ReplayGain.java` | The RG tag seat: walks an ID3v2.3/v2.4 head for the TXXX REPLAYGAIN_TRACK_GAIN frame (the house mp3tags law's own tag) and returns dB, or null — printed as "no RG seat", never a guess. |
+| `chain.hpp` (rate seat) | The transport rate: pull consumes rate × frames through a linear interpolator; the pulled counter advances by source frames, so the position clock stays honest at any speed. Rate 1 keeps the bit-exact road. |
+| `PlayerMainActivity.java` (A2 wiring) | The library walk also seats playlist sheets; LISTS toggles files/sheets; a sheet expands into the queue resolving by file name, refusals printed by name; cue tracks seek to their seat and end at the next; A–B loop on the position clock; SPEED cycles 0.5–2.0; RG applies at the master gain per track, printed. |
+
+**Host proofs**
+
+- Playlist/RG battery: **15 checks, 0 failures** — EXTINF, path
+  normalization, file:// decoding, the broken-EXTINF refusal; cue
+  starts at 0 / 205,666 / 420,493 ms on the cue clock; a synthetic
+  ID3v2.3 tag built byte by byte reads back −7.03 dB to the cent;
+  tagless and non-RG files read null.
+- Chain battery: **10 checks, 0 failures** — the Stage A seven
+  unregressed; rate 2.0 consumes 2× source frames; a 440 Hz sine
+  at rate 2.0 measures **879 Hz** (linear interpolation's slight
+  softening, printed, inside the check's bound); rate 0.5 serves
+  2× output frames.
+
+**The artifact** — `Resonantia-Player-v0.2-stageA2.apk`,
+**549,542 bytes**, SHA-256
+`72505deb9af861431c32a28433e678af92a18fb1c076250ef2e9f181b357b831`,
+versionCode 2. Installs over Stage A (same package, same key).
+Delivery: muse.ai link (expires 2026-12-01T23:04:50Z) + Release
+`resonantia-player-v0.2-stageA2`.
+
+**Boundaries** — playlist entries resolve by file name within
+the granted tree (two files sharing a name seat the first —
+printed here so the law is known); the RG seat reads ID3v2 only
+(FLAC/OGG gain tags are a later seat, by his word); speed/pitch
+is the transport gesture and claims nothing about correction.

@@ -37,6 +37,9 @@ public final class NativeChain {
     /** Pull one block; returns frames that carried real audio. */
     public static native int pull(float[] outInterleaved, int frames);
     public static native void setGain(float gain);
+    /** Transport rate (Stage A2): 1.0 is the bit-exact road; any
+     *  other rate resamples the pull — speed and pitch together. */
+    public static native void setRate(float rate);
     /** Frames the output has consumed since init/reset — the
      *  position clock's native seat. */
     public static native long pulledFrames();

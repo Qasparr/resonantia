@@ -54,6 +54,14 @@ struct Chain {
     std::atomic<uint64_t> underruns{0};   // pull-blocks that starved
     std::atomic<uint64_t> dropped{0};     // frames dropped on a full ring
     std::atomic<float> gain{1.0f};        // master gain (transport seat)
+    std::atomic<float> rate{1.0f};        // transport rate (Stage A2):
+                                          // pull consumes rate x frames,
+                                          // linear-interpolated — speed
+                                          // and pitch ride together, the
+                                          // plain transport gesture the
+                                          // scope seats here (NOT the
+                                          // vocalizer, which corrects
+                                          // toward a scale in Stage D)
     float peak = 0.0f;                    // loudest post-chain |sample|
     int sampleRate = 48000;
 
@@ -108,27 +116,57 @@ struct Chain {
 
     /* Consumer: pull one block of interleaved stereo frames.
      * Returns the frames that carried real audio (the rest of the
-     * block is silence, counted once per starved block). */
+     * block is silence, counted once per starved block).
+     * At rate 1 the block crosses bit-exact (the Stage A law). At
+     * any other rate the block is read through a linear
+     * interpolator walking the ring at the rate's pace, and the
+     * ring position advances by the source frames consumed —
+     * the position clock therefore stays honest at any speed. */
     uint32_t pull(float* out, uint32_t frames) {
         uint64_t r = pulled.load();
         uint64_t avail = pushed.load() - r;
-        uint32_t real = avail >= frames ? frames : (uint32_t)avail;
-        if (real < frames) { underruns.fetch_add(1); }
-        for (uint32_t i = 0; i < real; i++) {
-            size_t seat = 2 * (size_t)((r + i) & kMask);
-            out[2 * (size_t)i] = ring[seat];
-            out[2 * (size_t)i + 1] = ring[seat + 1];
-        }
-        for (uint32_t i = real; i < frames; i++) {
-            out[2 * (size_t)i] = 0.0f;
-            out[2 * (size_t)i + 1] = 0.0f;
+        const float rt = rate.load();
+        uint32_t real;
+        if (rt == 1.0f) {
+            real = avail >= frames ? frames : (uint32_t)avail;
+            if (real < frames) { underruns.fetch_add(1); }
+            for (uint32_t i = 0; i < real; i++) {
+                size_t seat = 2 * (size_t)((r + i) & kMask);
+                out[2 * (size_t)i] = ring[seat];
+                out[2 * (size_t)i + 1] = ring[seat + 1];
+            }
+            for (uint32_t i = real; i < frames; i++) {
+                out[2 * (size_t)i] = 0.0f;
+                out[2 * (size_t)i + 1] = 0.0f;
+            }
+            pulled.store(r + frames);
+        } else {
+            uint64_t want = (uint64_t)(frames * rt);
+            real = avail >= want ? frames
+                    : (uint32_t)(avail / rt);
+            if (real < frames) { underruns.fetch_add(1); }
+            for (uint32_t i = 0; i < real; i++) {
+                double src = (double)i * rt;
+                uint64_t i0 = (uint64_t)src;
+                float frac = (float)(src - (double)i0);
+                size_t s0 = 2 * (size_t)((r + i0) & kMask);
+                size_t s1 = 2 * (size_t)((r + i0 + 1) & kMask);
+                out[2 * (size_t)i] = ring[s0] * (1.0f - frac)
+                        + ring[s1] * frac;
+                out[2 * (size_t)i + 1] = ring[s0 + 1] * (1.0f - frac)
+                        + ring[s1 + 1] * frac;
+            }
+            for (uint32_t i = real; i < frames; i++) {
+                out[2 * (size_t)i] = 0.0f;
+                out[2 * (size_t)i + 1] = 0.0f;
+            }
+            pulled.store(r + (uint64_t)(real * rt));
         }
         processInPlace(out, frames);
         for (uint32_t i = 0; i < 2 * (size_t)frames; i++) {
             float a = out[i] < 0 ? -out[i] : out[i];
             if (a > peak) { peak = a; }
         }
-        pulled.store(r + frames);
         return real;
     }
 

@@ -84,6 +84,12 @@ Java_com_qasparr_resonantia_player_NativeChain_setGain(
     g_chain.gain.store(gain);
 }
 
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_setRate(
+        JNIEnv* /*env*/, jclass /*cls*/, jfloat rate) {
+    g_chain.rate.store(rate);
+}
+
 JNIEXPORT jstring JNICALL
 Java_com_qasparr_resonantia_player_NativeChain_stats(
         JNIEnv* env, jclass /*cls*/) {

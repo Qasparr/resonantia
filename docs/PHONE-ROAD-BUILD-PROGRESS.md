@@ -61,8 +61,8 @@ phone, and every delivery says so.
 | Stage | State | Proof | Delivery |
 |---|---|---|---|
 | A — player + theme loader | LANDED (machine gate) | theme law 18/18 · chain spine 7/7 (host) | APK v0.1-stageA, 726,772 B, SHA-256 3ff500a9… — muse.ai link (exp. 2026-12-01T22:22:46Z) + Release `resonantia-player-v0.1-stageA`. Install-and-play is his gate on the A16. |
-| A2 — parity completion | IN FLIGHT | — | — |
-| B — EQ seat | waiting | — | — |
+| A2 — parity completion | LANDED (machine gate) | playlist/RG battery 15/15 · chain battery 10/10 (host) | APK v0.2-stageA2, 549,542 B, SHA-256 72505deb… — muse.ai link (exp. 2026-12-01T23:04:50Z) + Release `resonantia-player-v0.2-stageA2`. Installs over Stage A. |
+| B — EQ seat | IN FLIGHT | — | — |
 | C — visualizer | waiting | — | — |
 | D — vocalizer | waiting | — | — |
 | F — TEEPEEMEE flash-verify | waiting | — | — |

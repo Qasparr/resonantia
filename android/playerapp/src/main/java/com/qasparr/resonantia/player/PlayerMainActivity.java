@@ -73,10 +73,21 @@ public final class PlayerMainActivity extends Activity
     private static final String PREF_TREE = "libraryTreeUri";
 
     // The queue: one entry per audio document in the granted folder.
+    // Stage A2 seats two more kinds: playlist files (.m3u/.cue) that
+    // expand into the queue, and CUE tracks — virtual entries that
+    // ride one audio file between startMs and endMs.
     private static final class Entry {
+        static final int AUDIO = 0, M3U = 1, CUE = 2, CUE_TRACK = 3;
         final Uri uri;
         final String name;
-        Entry(Uri uri, String name) { this.uri = uri; this.name = name; }
+        final int kind;
+        final long startMs;   // CUE_TRACK: the seat in the file
+        final long endMs;     // CUE_TRACK: the next seat, or -1
+        Entry(Uri uri, String name, int kind, long startMs, long endMs) {
+            this.uri = uri; this.name = name; this.kind = kind;
+            this.startMs = startMs; this.endMs = endMs;
+        }
+        Entry(Uri uri, String name) { this(uri, name, AUDIO, 0, -1); }
         @Override public String toString() { return name; }
     }
 
@@ -88,8 +99,22 @@ public final class PlayerMainActivity extends Activity
 
     private PlaybackEngine engine;
     private final List<Entry> queue = new ArrayList<Entry>();
+    private final List<Entry> allAudio = new ArrayList<Entry>();
+    private final List<Entry> allPlaylists = new ArrayList<Entry>();
+    private boolean showingPlaylists = false;
     private ArrayAdapter<Entry> queueAdapter;
     private int currentIndex = -1;
+
+    // Stage A2 seats: A–B loop, transport speed, ReplayGain.
+    private long abA = -1, abB = -1;
+    private Button abButton, speedButton, rgButton, listsButton;
+    private static final float[] SPEEDS = {1.0f, 0.5f, 0.75f, 1.25f, 1.5f, 2.0f};
+    private int speedIndex = 0;
+    private boolean rgEnabled = true;
+    private final java.util.Map<Uri, Double> rgCache =
+            new java.util.HashMap<Uri, Double>();
+    private final java.util.Set<Uri> rgRead =
+            new java.util.HashSet<Uri>();
 
     private TextView titleText, metaText, timeText, readoutText, themeText;
     private SeekBar seekBar;
@@ -300,11 +325,39 @@ public final class PlayerMainActivity extends Activity
         row2.addView(sleepButton, tp);
         root.addView(row2);
 
+        LinearLayout row3 = new LinearLayout(this);
+        row3.setOrientation(LinearLayout.HORIZONTAL);
+        listsButton = transportButton("FILES");
+        abButton = transportButton("A-B OFF");
+        speedButton = transportButton("SPEED 1.0");
+        rgButton = transportButton("RG ON");
+        listsButton.setOnClickListener(v -> toggleLists());
+        abButton.setOnClickListener(v -> cycleAb());
+        speedButton.setOnClickListener(v -> cycleSpeed());
+        rgButton.setOnClickListener(v -> {
+            rgEnabled = !rgEnabled;
+            rgButton.setText(rgEnabled ? "RG ON" : "RG OFF");
+            readout("ReplayGain " + (rgEnabled ? "on" : "off")
+                    + " — applies at the next track seat");
+        });
+        row3.addView(listsButton, tp);
+        row3.addView(abButton, tp);
+        row3.addView(speedButton, tp);
+        row3.addView(rgButton, tp);
+        root.addView(row3);
+
         ListView list = new ListView(this);
         queueAdapter = new ArrayAdapter<Entry>(this,
                 android.R.layout.simple_list_item_1, queue);
         list.setAdapter(queueAdapter);
-        list.setOnItemClickListener((parent, view, pos, id) -> playAt(pos));
+        list.setOnItemClickListener((parent, view, pos, id) -> {
+            Entry e = queue.get(pos);
+            if (e.kind == Entry.M3U || e.kind == Entry.CUE) {
+                expandPlaylist(e);
+            } else {
+                playAt(pos);
+            }
+        });
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f);
         root.addView(list, lp);
@@ -392,11 +445,17 @@ public final class PlayerMainActivity extends Activity
 
     private void loadLibrary(Uri treeUri) {
         queue.clear();
+        allAudio.clear();
+        allPlaylists.clear();
         String treeId = DocumentsContract.getTreeDocumentId(treeUri);
         walk(treeUri, treeId, 0);
-        Collections.sort(queue, Comparator.comparing(e -> e.name.toLowerCase()));
+        Collections.sort(allAudio, Comparator.comparing(e -> e.name.toLowerCase()));
+        Collections.sort(allPlaylists, Comparator.comparing(e -> e.name.toLowerCase()));
+        queue.addAll(allAudio);
+        showingPlaylists = false;
         queueAdapter.notifyDataSetChanged();
-        readout("library: " + queue.size() + " audio files seated");
+        readout("library: " + allAudio.size() + " audio files, "
+                + allPlaylists.size() + " playlist sheets seated");
     }
 
     private void walk(Uri treeUri, String parentDocId, int depth) {
@@ -420,7 +479,13 @@ public final class PlayerMainActivity extends Activity
                 } else if (isAudio(name, mime)) {
                     Uri docUri = DocumentsContract.buildDocumentUriUsingTree(
                             treeUri, docId);
-                    queue.add(new Entry(docUri, name));
+                    allAudio.add(new Entry(docUri, name));
+                } else if (isPlaylist(name)) {
+                    Uri docUri = DocumentsContract.buildDocumentUriUsingTree(
+                            treeUri, docId);
+                    int kind = name.toLowerCase().endsWith(".cue")
+                            ? Entry.CUE : Entry.M3U;
+                    allPlaylists.add(new Entry(docUri, name, kind, 0, -1));
                 }
             }
         } catch (Exception e) {
@@ -429,6 +494,12 @@ public final class PlayerMainActivity extends Activity
         } finally {
             if (c != null) { c.close(); }
         }
+    }
+
+    private static boolean isPlaylist(String name) {
+        if (name == null) { return false; }
+        String n = name.toLowerCase();
+        return n.endsWith(".m3u") || n.endsWith(".m3u8") || n.endsWith(".cue");
     }
 
     private static boolean isAudio(String name, String mime) {
@@ -448,10 +519,196 @@ public final class PlayerMainActivity extends Activity
         Entry e = queue.get(index);
         titleText.setText(e.name);
         metaText.setText(describe(e.uri));
+        abA = -1; abB = -1;
+        abButton.setText("A-B OFF");
+        applyReplayGain(e);
         engine.play(e.uri);
+        if (e.kind == Entry.CUE_TRACK && e.startMs > 0) {
+            engine.seekTo(e.startMs);
+        }
         playButton.setText("PAUSE");
         readout("playing seat " + (index + 1) + " of " + queue.size()
                 + ": " + e.name);
+    }
+
+    /** The RG seat: read the track's ID3v2 TXXX gain once (cached),
+     *  apply it at the chain's master gain, and print the figure.
+     *  No tag, or RG off, seats unity gain — printed either way. */
+    private void applyReplayGain(Entry e) {
+        if (!rgEnabled) {
+            NativeChain.setGain(1.0f);
+            return;
+        }
+        if (!e.name.toLowerCase().endsWith(".mp3")) {
+            NativeChain.setGain(1.0f);
+            readout("RG: the seat reads ID3v2 — " + e.name
+                    + " carries no seat here; unity gain");
+            return;
+        }
+        Double db = rgCache.get(e.uri);
+        if (!rgRead.contains(e.uri)) {
+            rgRead.add(e.uri);
+            db = readRgFromFile(e.uri);
+            if (db != null) { rgCache.put(e.uri, db); }
+        }
+        if (db != null) {
+            NativeChain.setGain(ReplayGain.dbToLinear(db));
+            readout(String.format("RG: %+.2f dB applied at the master seat",
+                    db));
+        } else {
+            NativeChain.setGain(1.0f);
+            readout("RG: no REPLAYGAIN_TRACK_GAIN in " + e.name
+                    + " — unity gain");
+        }
+    }
+
+    private Double readRgFromFile(Uri uri) {
+        try {
+            InputStream in = getContentResolver().openInputStream(uri);
+            if (in == null) { return null; }
+            try {
+                ByteArrayOutputStream bos = new ByteArrayOutputStream();
+                byte[] buf = new byte[65536];
+                int total = 0;
+                int n;
+                while (total < 512 * 1024
+                        && (n = in.read(buf, 0,
+                                Math.min(buf.length, 512 * 1024 - total))) > 0) {
+                    bos.write(buf, 0, n);
+                    total += n;
+                }
+                return ReplayGain.trackGainDb(bos.toByteArray());
+            } finally { in.close(); }
+        } catch (Exception ex) {
+            readout("RG read refused: " + ex.getMessage());
+            return null;
+        }
+    }
+
+    // ---------------- Stage A2: playlists, A–B, speed ----------------
+
+    private void toggleLists() {
+        showingPlaylists = !showingPlaylists;
+        queue.clear();
+        queue.addAll(showingPlaylists ? allPlaylists : allAudio);
+        listsButton.setText(showingPlaylists ? "LISTS" : "FILES");
+        queueAdapter.notifyDataSetChanged();
+        readout(showingPlaylists
+                ? "playlist sheets in view — tap one to expand it"
+                : "audio files in view");
+    }
+
+    /** Expand a playlist sheet into the queue. Entries resolve by
+     *  file name against the granted library; anything the library
+     *  does not hold is refused BY NAME in the readout. */
+    private void expandPlaylist(Entry sheet) {
+        String text;
+        try {
+            InputStream in = getContentResolver().openInputStream(sheet.uri);
+            if (in == null) {
+                readout("REFUSED playlist " + sheet.name + ": cannot open");
+                return;
+            }
+            try {
+                ByteArrayOutputStream bos = new ByteArrayOutputStream();
+                byte[] buf = new byte[8192];
+                int n;
+                while ((n = in.read(buf)) > 0) { bos.write(buf, 0, n); }
+                text = bos.toString("UTF-8");
+            } finally { in.close(); }
+        } catch (Exception ex) {
+            readout("REFUSED playlist " + sheet.name + ": " + ex.getMessage());
+            return;
+        }
+        java.util.Map<String, Entry> byName =
+                new java.util.HashMap<String, Entry>();
+        for (Entry a : allAudio) {
+            byName.put(a.name.toLowerCase(), a);
+        }
+        List<Entry> expanded = new ArrayList<Entry>();
+        if (sheet.kind == Entry.M3U) {
+            PlaylistParser.Result<PlaylistParser.M3uItem> r =
+                    PlaylistParser.parseM3u(text);
+            for (String refusal : r.refusals) {
+                readout("playlist line refused: " + refusal);
+            }
+            for (PlaylistParser.M3uItem item : r.items) {
+                Entry hit = byName.get(item.fileName().toLowerCase());
+                if (hit == null) {
+                    readout("REFUSED playlist entry (not in library): "
+                            + item.path);
+                } else {
+                    String label = item.title != null && !item.title.isEmpty()
+                            ? item.title : hit.name;
+                    expanded.add(new Entry(hit.uri, label));
+                }
+            }
+        } else {
+            PlaylistParser.Result<PlaylistParser.CueTrack> r =
+                    PlaylistParser.parseCue(text);
+            for (String refusal : r.refusals) {
+                readout("cue line refused: " + refusal);
+            }
+            for (int i = 0; i < r.items.size(); i++) {
+                PlaylistParser.CueTrack t = r.items.get(i);
+                Entry hit = byName.get(t.file.toLowerCase());
+                if (hit == null) {
+                    readout("REFUSED cue file (not in library): " + t.file);
+                    continue;
+                }
+                long end = (i + 1 < r.items.size()
+                        && r.items.get(i + 1).file.equals(t.file))
+                        ? r.items.get(i + 1).startMs : -1;
+                String label = (t.title != null && !t.title.isEmpty())
+                        ? t.title : ("Cue track " + (i + 1));
+                expanded.add(new Entry(hit.uri, label + "  ·  " + hit.name,
+                        Entry.CUE_TRACK, t.startMs, end));
+            }
+        }
+        if (expanded.isEmpty()) {
+            readout("playlist " + sheet.name + " expanded to nothing — "
+                    + "the standing queue keeps its seat");
+            return;
+        }
+        queue.clear();
+        queue.addAll(expanded);
+        showingPlaylists = false;
+        listsButton.setText("FILES");
+        currentIndex = -1;
+        queueAdapter.notifyDataSetChanged();
+        readout("playlist " + sheet.name + " expanded: " + expanded.size()
+                + " seats in the queue");
+    }
+
+    private void cycleAb() {
+        long pos = engine.positionMs();
+        if (abA < 0) {
+            abA = pos;
+            abButton.setText("A SET — TAP FOR B");
+            readout("A-B: A seated at " + fmtTime(abA));
+        } else if (abB < 0) {
+            if (pos > abA) {
+                abB = pos;
+                abButton.setText("A-B LOOPING");
+                readout("A-B: B seated at " + fmtTime(abB) + " — looping");
+            } else {
+                readout("A-B refused: B must stand after A");
+            }
+        } else {
+            abA = -1; abB = -1;
+            abButton.setText("A-B OFF");
+            readout("A-B cleared");
+        }
+    }
+
+    private void cycleSpeed() {
+        speedIndex = (speedIndex + 1) % SPEEDS.length;
+        float r = SPEEDS[speedIndex];
+        NativeChain.setRate(r);
+        speedButton.setText("SPEED " + r);
+        readout("transport rate " + r
+                + " — speed and pitch ride together (the plain "
+                + "transport gesture; the vocalizer is Stage D)");
     }
 
     private String describe(Uri uri) {
@@ -589,6 +846,20 @@ public final class PlayerMainActivity extends Activity
                     + (dur > 0 ? fmtTime(dur) : "--:--"));
             if (!seeking && dur > 0) {
                 seekBar.setProgress((int) (pos * 1000L / dur));
+            }
+            // Stage A2 laws, judged on the position clock: a CUE
+            // track ends at its seat; an A–B loop returns to A.
+            if (engine.isPlaying() && currentIndex >= 0
+                    && currentIndex < queue.size()) {
+                Entry e = queue.get(currentIndex);
+                if (e.kind == Entry.CUE_TRACK && e.endMs > 0
+                        && pos >= e.endMs) {
+                    readout("cue seat reached — the queue law decides");
+                    if (repeat == Repeat.ONE) { playAt(currentIndex); }
+                    else { step(1); }
+                } else if (abB > 0 && pos >= abB) {
+                    engine.seekTo(abA);
+                }
             }
             ui.postDelayed(this, 500);
         }
