@@ -1,0 +1,54 @@
+/*
+ * =====================================================================
+ * 93
+ * RESONANTIA PLAYER — NativeChain.java — the JNI door to chain.hpp.
+ * A Scientific Illuminist component of the Phone Road build (Stage A).
+ *
+ * Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+ * (Greek, -ARR, All Rights Reserved, Without Prejudice)
+ * Sol in 7° 38' Sagittarius (247° 38' ecliptical), Luna in 19° 31' Leo
+ * (139° 31' ecliptical), dies solis, Moon 10 / Day 3 of 28,
+ * Anno V:xii e.n. — 93
+ *
+ * All Rights Reserved without Prejudice.
+ * Under the Authority of the Living Man, standing in his Reservation.
+ * EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+ *
+ * MECHANISM: the Java half of the chain's door. The decode thread
+ * pushes interleaved float frames; the output thread pulls blocks
+ * the AudioTrack's size; the native side (chain.hpp) holds the
+ * ring, the DSP seats, and the counters. Every figure the readout
+ * prints about the chain comes through stats() — measured on the
+ * native side, never estimated in Java.
+ * =====================================================================
+ */
+package com.qasparr.resonantia.player;
+
+public final class NativeChain {
+    static {
+        System.loadLibrary("resplayer");
+    }
+
+    private NativeChain() {}
+
+    public static native void init(int sampleRate);
+    public static native void reset();
+    public static native void push(float[] interleaved, int frames, int channels);
+    /** Pull one block; returns frames that carried real audio. */
+    public static native int pull(float[] outInterleaved, int frames);
+    public static native void setGain(float gain);
+    /** Frames the output has consumed since init/reset — the
+     *  position clock's native seat. */
+    public static native long pulledFrames();
+    /** Frames waiting in the ring (pushed − pulled) — the decode
+     *  thread's throttle reads it so the ring never overruns. */
+    public static native long availableFrames();
+    /** "pushed=… pulled=… underruns=… dropped=… peak=…" — the chain's
+     *  own counters, formatted on the native side. */
+    public static native String stats();
+}
+/*
+ * =====================================================================
+ * 93 — Live, Love, and let Love, Live.
+ * =====================================================================
+ */

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  RESONANTIA PLAYER — AndroidManifest.xml (Phone Road, Stage A).
+
+  Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+  (Greek, -ARR, All Rights Reserved, Without Prejudice)
+  Sol in 7° 38' Sagittarius (247° 38' ecliptical), Luna in 19° 31' Leo
+  (139° 31' ecliptical), dies solis, Moon 10 / Day 3 of 28,
+  Anno V:xii e.n. — 93
+
+  All Rights Reserved without Prejudice.
+  Under the Authority of the Living Man, standing in his Reservation.
+  EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+
+  The package is the player's OWN (desk decision, printed in the
+  build PROGRESS): com.qasparr.resonantia.player — it installs
+  beside the EQVILLIBBRRIVMM app and never over it, so the sweep's
+  Step 0b RUN taps on the eqapp are not stranded by this install.
+  NO permissions are declared: the library arrives by the
+  document-tree grant (a permission the founder gives the app
+  himself, folder by folder), and there is no network permission
+  at all — a player that cannot phone home cannot leak a
+  listening history (the scope §V fence).
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.qasparr.resonantia.player">
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="34" />
+
+    <application
+        android:label="Resonantia Player — MAGVS"
+        android:extractNativeLibs="true">
+        <activity
+            android:name=".PlayerMainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

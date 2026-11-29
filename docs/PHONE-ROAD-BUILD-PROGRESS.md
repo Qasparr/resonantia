@@ -1,0 +1,71 @@
+# THE PHONE ROAD — BUILD PROGRESS
+
+*The player struck stage by stage under the founder's order of
+2026-11-29 17:00 EST — "Do it" — and the Enclave flash-verify blend
+of the same order (Stage F).*
+
+Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+(Greek, -ARR, All Rights Reserved, Without Prejudice)
+Sol in 7° 38' Sagittarius (247° 38' ecliptical), Luna in 19° 31' Leo
+(139° 31' ecliptical), dies solis, Moon 10 / Day 3 of 28, Anno V:xii e.n. — 93
+
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
+EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+
+Classification: Enterprise • Educational • Research & Development
+Method of Science, Aim of Religion
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights
+Reserved, Without Prejudice. Right of claim hereby reserved and coined under
+the authority of the Living Man.
+
+---
+
+## THE COMMISSION
+
+Governing document: `docs/THE-PHONE-ROAD-SCOPE.md` — its stage order,
+bounds, and fences govern this build. Stage order fixed by the scope's
+§IV, with the founder's Stage F appended by his order of the same hour:
+
+**A** player core + theme loader → **A2** parity completion → **B** the
+EQ seat → **C** the visualizer → **D** the vocalizer → **F** the Enclave
+flash-verify blend (TEEPEEMEE).
+
+A stage that fails its proof stops the sequence at that stage; later
+stages do not paper over it. Machine proofs are sworn at the bench; a
+stage is *passed* only by the founder's ear (B, D) or eye (C) on his
+phone, and every delivery says so.
+
+## DESK DECISIONS TAKEN AT THE THRESHOLD (printed, revisable by his pen)
+
+1. **The player carries its own applicationId,
+   `com.qasparr.resonantia.player`** — it installs *beside* the
+   EQVILLIBBRRIVMM app, never over it. Ground: the sweep's Step 0b —
+   his three RUN taps on the eqapp — is still outstanding; a player
+   struck under the eqapp's package would replace that app on install
+   and strand the sweep's last unverified inch. Same house debug
+   keystore, so the signature is the house's; a new package, so no
+   collision. Label: **Resonantia Player — MAGVS**.
+2. **The theme loader parses JSON with a small self-contained
+   pure-Java parser** (no Android dependency in the logic), so the
+   token law is host-testable on the vendored JVM by the v2 pattern —
+   and the scope's "parses everywhere with zero dependency" claim is
+   true of the player's own code, not just of the format.
+3. **Library access by the document-tree grant** (the scope's §I
+   road): the founder picks his library folder once; the grant
+   persists. No broad storage permission is requested in Stage A.
+
+## STAGE LEDGER
+
+| Stage | State | Proof | Delivery |
+|---|---|---|---|
+| A — player + theme loader | LANDED (machine gate) | theme law 18/18 · chain spine 7/7 (host) | APK v0.1-stageA, 726,772 B, SHA-256 3ff500a9… — muse.ai link (exp. 2026-12-01T22:22:46Z) + Release `resonantia-player-v0.1-stageA`. Install-and-play is his gate on the A16. |
+| A2 — parity completion | IN FLIGHT | — | — |
+| B — EQ seat | waiting | — | — |
+| C — visualizer | waiting | — | — |
+| D — vocalizer | waiting | — | — |
+| F — TEEPEEMEE flash-verify | waiting | — | — |
+
+*(This ledger is updated at every stage boundary, with commit hashes,
+APK hashes, and the delivery links, as the stages land.)*

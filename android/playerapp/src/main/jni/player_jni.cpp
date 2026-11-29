@@ -1,0 +1,107 @@
+/*
+ * =====================================================================
+ * 93
+ * RESONANTIA PLAYER — player_jni.cpp — the JNI bridge to chain.hpp.
+ * A Scientific Illuminist component of the Phone Road build (Stage A).
+ *
+ * Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+ * (Greek, -ARR, All Rights Reserved, Without Prejudice)
+ * Sol in 7° 38' Sagittarius (247° 38' ecliptical), Luna in 19° 31' Leo
+ * (139° 31' ecliptical), dies solis, Moon 10 / Day 3 of 28,
+ * Anno V:xii e.n. — 93
+ *
+ * All Rights Reserved without Prejudice.
+ * Under the Authority of the Living Man, standing in his Reservation.
+ * EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+ *
+ * MECHANISM: one Chain stands in this library for the player's
+ * life. Each entry below is a thin, honest door: arrays cross by
+ * direct copy (GetFloatArrayRegion), counters cross as a formatted
+ * string the readout prints verbatim. No policy lives here — the
+ * law is in chain.hpp; this file only carries samples and figures
+ * across the seam, by the pattern the eqapp's bridges established.
+ * =====================================================================
+ */
+#include <jni.h>
+
+#include <cstdio>
+
+#include "chain.hpp"
+
+static resplayer::Chain g_chain;
+
+extern "C" {
+
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_init(
+        JNIEnv* /*env*/, jclass /*cls*/, jint sampleRate) {
+    g_chain.sampleRate = sampleRate;
+    g_chain.reset();
+}
+
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_reset(
+        JNIEnv* /*env*/, jclass /*cls*/) {
+    g_chain.reset();
+}
+
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_push(
+        JNIEnv* env, jclass /*cls*/, jfloatArray interleaved,
+        jint frames, jint channels) {
+    jfloat* buf = env->GetFloatArrayElements(interleaved, nullptr);
+    if (buf == nullptr) { return; }
+    g_chain.push(buf, (uint32_t)frames, (int)channels);
+    env->ReleaseFloatArrayElements(interleaved, buf, JNI_ABORT);
+}
+
+JNIEXPORT jint JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_pull(
+        JNIEnv* env, jclass /*cls*/, jfloatArray outInterleaved,
+        jint frames) {
+    jfloat* buf = env->GetFloatArrayElements(outInterleaved, nullptr);
+    if (buf == nullptr) { return 0; }
+    uint32_t real = g_chain.pull(buf, (uint32_t)frames);
+    env->ReleaseFloatArrayElements(outInterleaved, buf, 0);
+    return (jint)real;
+}
+
+JNIEXPORT jlong JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_pulledFrames(
+        JNIEnv* /*env*/, jclass /*cls*/) {
+    return (jlong)g_chain.pulled.load();
+}
+
+JNIEXPORT jlong JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_availableFrames(
+        JNIEnv* /*env*/, jclass /*cls*/) {
+    return (jlong)g_chain.available();
+}
+
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_setGain(
+        JNIEnv* /*env*/, jclass /*cls*/, jfloat gain) {
+    g_chain.gain.store(gain);
+}
+
+JNIEXPORT jstring JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_stats(
+        JNIEnv* env, jclass /*cls*/) {
+    char text[256];
+    std::snprintf(text, sizeof(text),
+                  "pushed=%llu pulled=%llu underruns=%llu dropped=%llu "
+                  "peak=%.4f",
+                  (unsigned long long)g_chain.pushed.load(),
+                  (unsigned long long)g_chain.pulled.load(),
+                  (unsigned long long)g_chain.underruns.load(),
+                  (unsigned long long)g_chain.dropped.load(),
+                  (double)g_chain.takePeak());
+    return env->NewStringUTF(text);
+}
+
+}  // extern "C"
+/*
+ * =====================================================================
+ * 93 — Live, Love, and let Love, Live.
+ * =====================================================================
+ */
