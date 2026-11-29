@@ -1,0 +1,1104 @@
+{
+  "tool": "resonance.studio.waveguide",
+  "label": "P-2 demonstration strikes: a plucked string computed as two travelling waves per polarisation, closed through a modal body at the bridge. No samples; every note is a new event at its own pitch, velocity, and pluck position.",
+  "sr": 48000,
+  "stated_bounds": {
+    "pitch_bound_cents": 15.0,
+    "decay_tolerance": "max(35% of design, 8 dB/s)",
+    "two_stage_ratio_band": [
+      1.35,
+      3.5
+    ],
+    "pluck_floor_db": 15.0
+  },
+  "entries": [
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 45,
+        "duration_s": 2.5,
+        "velocity": 0.8,
+        "pluck_position": 0.25,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 110.0,
+        "period_samples": 436.3636,
+        "line_lengths": [
+          217,
+          218
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": 0.2347774753891021,
+        "tuning_phase_delay_at_f0": 0.6197,
+        "loop_gain_a": 0.9793186064955541,
+        "loop_gain_b": 0.9391656238003158,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.1,
+            -20.26,
+            -20.49,
+            -20.79,
+            -21.15,
+            -21.57,
+            -22.06,
+            -22.61,
+            -23.23,
+            -23.91,
+            -24.66
+          ],
+          "b": [
+            -60.0,
+            -60.1,
+            -60.26,
+            -60.49,
+            -60.79,
+            -61.15,
+            -61.57,
+            -62.06,
+            -62.61,
+            -63.23,
+            -63.91,
+            -64.66
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.1008,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -29.57,
+        "fundamental_hz": 110.04,
+        "fundamental_cents_error": 0.7,
+        "partial_decay_measured_db_per_s": [
+          -20.9,
+          -20.8,
+          -21.1,
+          -22.0,
+          -21.8,
+          -21.9
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.1,
+          -20.26,
+          -20.49,
+          -20.79,
+          -21.15
+        ],
+        "envelope_early_db_per_s": -39.3,
+        "envelope_late_db_per_s": -21.9,
+        "two_stage_ratio": 1.79,
+        "spectral": {
+          "partials_above_-50db": 39,
+          "centroid_hz": 1704.6
+        }
+      },
+      "label": "a2-pluck-quarter",
+      "file": "a2-pluck-quarter.wav",
+      "wav_peak_factor_applied": 1.25
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 57,
+        "duration_s": 2.5,
+        "velocity": 0.8,
+        "pluck_position": 0.25,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 220.0,
+        "period_samples": 218.1818,
+        "line_lengths": [
+          108,
+          108
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": -0.17967320962219357,
+        "tuning_phase_delay_at_f0": 1.4379,
+        "loop_gain_a": 0.9897242156542748,
+        "loop_gain_b": 0.969222053018441,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.79,
+            -22.1,
+            -23.92,
+            -26.27,
+            -29.12,
+            -32.47,
+            -36.32,
+            -40.65,
+            -45.46,
+            -50.73,
+            -56.45
+          ],
+          "b": [
+            -60.0,
+            -60.79,
+            -62.1,
+            -63.92,
+            -66.27,
+            -69.12,
+            -72.47,
+            -76.32,
+            -80.65,
+            -85.46,
+            -90.73,
+            -96.45
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.1061,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -31.84,
+        "fundamental_hz": 220.01,
+        "fundamental_cents_error": 0.1,
+        "partial_decay_measured_db_per_s": [
+          -20.8,
+          -22.8,
+          -22.9,
+          -24.7,
+          -27.1,
+          -29.9
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.79,
+          -22.1,
+          -23.92,
+          -26.27,
+          -29.12
+        ],
+        "envelope_early_db_per_s": -48.2,
+        "envelope_late_db_per_s": -21.2,
+        "two_stage_ratio": 2.27,
+        "spectral": {
+          "partials_above_-50db": 34,
+          "centroid_hz": 1886.3
+        }
+      },
+      "label": "a3-pluck-quarter",
+      "file": "a3-pluck-quarter.wav",
+      "wav_peak_factor_applied": 1.25
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 57,
+        "duration_s": 2.5,
+        "velocity": 0.8,
+        "pluck_position": 0.5,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 220.0,
+        "period_samples": 218.1818,
+        "line_lengths": [
+          108,
+          108
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": -0.17967320962219357,
+        "tuning_phase_delay_at_f0": 1.4379,
+        "loop_gain_a": 0.9897242156542748,
+        "loop_gain_b": 0.969222053018441,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.79,
+            -22.1,
+            -23.92,
+            -26.27,
+            -29.12,
+            -32.47,
+            -36.32,
+            -40.65,
+            -45.46,
+            -50.73,
+            -56.45
+          ],
+          "b": [
+            -60.0,
+            -60.79,
+            -62.1,
+            -63.92,
+            -66.27,
+            -69.12,
+            -72.47,
+            -76.32,
+            -80.65,
+            -85.46,
+            -90.73,
+            -96.45
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.1133,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -31.7,
+        "fundamental_hz": 220.01,
+        "fundamental_cents_error": 0.1,
+        "partial_decay_measured_db_per_s": [
+          -20.8,
+          -22.9,
+          -22.9,
+          -24.7,
+          -27.1,
+          -29.9
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.79,
+          -22.1,
+          -23.92,
+          -26.27,
+          -29.12
+        ],
+        "envelope_early_db_per_s": -49.1,
+        "envelope_late_db_per_s": -20.8,
+        "two_stage_ratio": 2.35,
+        "spectral": {
+          "partials_above_-50db": 32,
+          "centroid_hz": 2001.0
+        }
+      },
+      "label": "a3-pluck-half",
+      "file": "a3-pluck-half.wav",
+      "wav_peak_factor_applied": 1.25
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 57,
+        "duration_s": 2.5,
+        "velocity": 0.8,
+        "pluck_position": 0.125,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 220.0,
+        "period_samples": 218.1818,
+        "line_lengths": [
+          108,
+          108
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": -0.17967320962219357,
+        "tuning_phase_delay_at_f0": 1.4379,
+        "loop_gain_a": 0.9897242156542748,
+        "loop_gain_b": 0.969222053018441,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.79,
+            -22.1,
+            -23.92,
+            -26.27,
+            -29.12,
+            -32.47,
+            -36.32,
+            -40.65,
+            -45.46,
+            -50.73,
+            -56.45
+          ],
+          "b": [
+            -60.0,
+            -60.79,
+            -62.1,
+            -63.92,
+            -66.27,
+            -69.12,
+            -72.47,
+            -76.32,
+            -80.65,
+            -85.46,
+            -90.73,
+            -96.45
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.0942,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -31.87,
+        "fundamental_hz": 220.01,
+        "fundamental_cents_error": 0.1,
+        "partial_decay_measured_db_per_s": [
+          -20.8,
+          -22.8,
+          -22.9,
+          -24.7,
+          -27.1,
+          -29.9
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.79,
+          -22.1,
+          -23.92,
+          -26.27,
+          -29.12
+        ],
+        "envelope_early_db_per_s": -46.7,
+        "envelope_late_db_per_s": -21.8,
+        "two_stage_ratio": 2.14,
+        "spectral": {
+          "partials_above_-50db": 35,
+          "centroid_hz": 1781.7
+        }
+      },
+      "label": "a3-pluck-eighth",
+      "file": "a3-pluck-eighth.wav",
+      "wav_peak_factor_applied": 1.25
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 57,
+        "duration_s": 2.5,
+        "velocity": 0.45,
+        "pluck_position": 0.25,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 220.0,
+        "period_samples": 218.1818,
+        "line_lengths": [
+          108,
+          108
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": -0.17967320962219357,
+        "tuning_phase_delay_at_f0": 1.4379,
+        "loop_gain_a": 0.9897242156542748,
+        "loop_gain_b": 0.969222053018441,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.79,
+            -22.1,
+            -23.92,
+            -26.27,
+            -29.12,
+            -32.47,
+            -36.32,
+            -40.65,
+            -45.46,
+            -50.73,
+            -56.45
+          ],
+          "b": [
+            -60.0,
+            -60.79,
+            -62.1,
+            -63.92,
+            -66.27,
+            -69.12,
+            -72.47,
+            -76.32,
+            -80.65,
+            -85.46,
+            -90.73,
+            -96.45
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.0812,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -7.95,
+        "rms_dbfs": -36.16,
+        "fundamental_hz": 220.01,
+        "fundamental_cents_error": 0.1,
+        "partial_decay_measured_db_per_s": [
+          -20.8,
+          -22.8,
+          -22.9,
+          -24.7,
+          -27.1,
+          -29.9
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.79,
+          -22.1,
+          -23.92,
+          -26.27,
+          -29.12
+        ],
+        "envelope_early_db_per_s": -44.7,
+        "envelope_late_db_per_s": -21.0,
+        "two_stage_ratio": 2.13,
+        "spectral": {
+          "partials_above_-50db": 31,
+          "centroid_hz": 1754.6
+        }
+      },
+      "label": "a3-soft",
+      "file": "a3-soft.wav",
+      "wav_peak_factor_applied": 2.2222
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 57,
+        "duration_s": 2.5,
+        "velocity": 1.0,
+        "pluck_position": 0.25,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 220.0,
+        "period_samples": 218.1818,
+        "line_lengths": [
+          108,
+          108
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": -0.17967320962219357,
+        "tuning_phase_delay_at_f0": 1.4379,
+        "loop_gain_a": 0.9897242156542748,
+        "loop_gain_b": 0.969222053018441,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.79,
+            -22.1,
+            -23.92,
+            -26.27,
+            -29.12,
+            -32.47,
+            -36.32,
+            -40.65,
+            -45.46,
+            -50.73,
+            -56.45
+          ],
+          "b": [
+            -60.0,
+            -60.79,
+            -62.1,
+            -63.92,
+            -66.27,
+            -69.12,
+            -72.47,
+            -76.32,
+            -80.65,
+            -85.46,
+            -90.73,
+            -96.45
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.1152,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -1.01,
+        "rms_dbfs": -30.13,
+        "fundamental_hz": 220.01,
+        "fundamental_cents_error": 0.1,
+        "partial_decay_measured_db_per_s": [
+          -20.8,
+          -22.8,
+          -22.9,
+          -24.7,
+          -27.1,
+          -29.9
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.79,
+          -22.1,
+          -23.92,
+          -26.27,
+          -29.12
+        ],
+        "envelope_early_db_per_s": -49.7,
+        "envelope_late_db_per_s": -21.3,
+        "two_stage_ratio": 2.33,
+        "spectral": {
+          "partials_above_-50db": 34,
+          "centroid_hz": 1940.3
+        }
+      },
+      "label": "a3-hard",
+      "file": "a3-hard.wav",
+      "wav_peak_factor_applied": 1.0
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 40,
+        "duration_s": 2.5,
+        "velocity": 0.8,
+        "pluck_position": 0.25,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 82.4069,
+        "period_samples": 582.4756,
+        "line_lengths": [
+          290,
+          291
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2624,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4815,
+        "tuning_allpass_coeff": 0.154961234350585,
+        "tuning_phase_delay_at_f0": 0.7317,
+        "loop_gain_a": 0.9724638437249276,
+        "loop_gain_b": 0.9196099204899999,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -20.04,
+            -20.11,
+            -20.21,
+            -20.33,
+            -20.48,
+            -20.66,
+            -20.87,
+            -21.1,
+            -21.36,
+            -21.65,
+            -21.96
+          ],
+          "b": [
+            -60.0,
+            -60.04,
+            -60.11,
+            -60.21,
+            -60.33,
+            -60.48,
+            -60.66,
+            -60.87,
+            -61.1,
+            -61.36,
+            -61.65,
+            -61.96
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.1004,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -28.98,
+        "fundamental_hz": 82.39,
+        "fundamental_cents_error": -0.4,
+        "partial_decay_measured_db_per_s": [
+          -20.7,
+          -20.8,
+          -20.9,
+          -21.2,
+          -21.1,
+          -21.2
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -20.04,
+          -20.11,
+          -20.21,
+          -20.33,
+          -20.48
+        ],
+        "envelope_early_db_per_s": -35.7,
+        "envelope_late_db_per_s": -21.7,
+        "two_stage_ratio": 1.65,
+        "spectral": {
+          "partials_above_-50db": 39,
+          "centroid_hz": 1434.4
+        }
+      },
+      "label": "e2-low",
+      "file": "e2-low.wav",
+      "wav_peak_factor_applied": 1.25
+    },
+    {
+      "tool": "resonance.studio.waveguide",
+      "spec": {
+        "midi": 76,
+        "duration_s": 2.5,
+        "velocity": 0.8,
+        "pluck_position": 0.25,
+        "t60_s": 3.0,
+        "loss_cutoff_hz": 12000.0,
+        "stiffness": 0.35,
+        "body": {
+          "modes": null,
+          "coupling": 0.3,
+          "level": 0.35,
+          "pol_ratio": 3.0,
+          "pol_b_level": 0.9
+        }
+      },
+      "design": {
+        "f0_hz": 659.2551,
+        "period_samples": 72.8094,
+        "line_lengths": [
+          35,
+          36
+        ],
+        "loss_b": 0.20787957635076193,
+        "loss_phase_delay_at_f0": 0.2618,
+        "dispersion_coeff": 0.35,
+        "dispersion_phase_delay_at_f0": 0.4817,
+        "tuning_allpass_coeff": -0.03195385812401247,
+        "tuning_phase_delay_at_f0": 1.0659,
+        "loop_gain_a": 0.9977411913815899,
+        "loop_gain_b": 0.9907958419787346,
+        "design_decay_db_per_s": {
+          "a": [
+            -20.0,
+            -41.0,
+            -75.48,
+            -122.72,
+            -181.75,
+            -251.41,
+            -330.42,
+            -417.41,
+            -511.0,
+            -609.81,
+            -712.53,
+            -817.9
+          ],
+          "b": [
+            -60.0,
+            -81.0,
+            -115.48,
+            -162.72,
+            -221.75,
+            -291.41,
+            -370.42,
+            -457.41,
+            -551.0,
+            -649.81,
+            -752.53,
+            -857.9
+          ]
+        },
+        "body_modes": [
+          [
+            102.0,
+            1.4,
+            0.9
+          ],
+          [
+            187.0,
+            2.2,
+            0.7
+          ],
+          [
+            263.0,
+            3.0,
+            0.55
+          ],
+          [
+            348.0,
+            3.8,
+            0.4
+          ],
+          [
+            447.0,
+            4.6,
+            0.3
+          ],
+          [
+            560.0,
+            5.5,
+            0.22
+          ],
+          [
+            690.0,
+            6.5,
+            0.16
+          ]
+        ]
+      },
+      "peak_factor_applied": 0.1565,
+      "measured": {
+        "duration_s": 2.5,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -34.33,
+        "fundamental_hz": 659.27,
+        "fundamental_cents_error": 0.0,
+        "partial_decay_measured_db_per_s": [
+          -21.0,
+          -41.9,
+          -76.4,
+          -119.2,
+          -117.8,
+          -86.0
+        ],
+        "partial_decay_design_db_per_s": [
+          -20.0,
+          -41.0,
+          -75.48,
+          -122.72,
+          -181.75,
+          -251.41
+        ],
+        "envelope_early_db_per_s": -38.5,
+        "envelope_late_db_per_s": -20.4,
+        "two_stage_ratio": 1.89,
+        "spectral": {
+          "partials_above_-50db": 6,
+          "centroid_hz": 1079.8
+        }
+      },
+      "label": "e5-high",
+      "file": "e5-high.wav",
+      "wav_peak_factor_applied": 1.25
+    }
+  ]
+}
