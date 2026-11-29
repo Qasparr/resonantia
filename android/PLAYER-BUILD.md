@@ -118,3 +118,52 @@ the granted tree (two files sharing a name seat the first —
 printed here so the law is known); the RG seat reads ID3v2 only
 (FLAC/OGG gain tags are a later seat, by his word); speed/pitch
 is the transport gesture and claims nothing about correction.
+
+---
+
+## Stage B — the EQ seat (29 November 2026)
+
+**The design problem, as it actually stood.** The bus is an
+analog 2nd-order lowpass, H(s) = w0²/(s² + (w0/Q)s + w0²),
+Q = 2.5. The bilinear road reads that curve on a warped
+frequency axis; a single RBJ lowpass misses the proposed
+±0.5 dB bound by up to 7.9 dB at mid poles. Three fit roads
+were walked and printed: per-pole corrector fits (non-identifiable,
+parameters riding their bounds), a global polynomial-in-pole fit
+(1.17 dB at fitted poles, 19.6 dB between them — rejected), and
+the road that held: **the warp error is a function of f/fs, not
+of the pole**, so ONE shared corrector bank serves every pole.
+
+**The seated cascade** (`src/main/jni/eq.hpp`): bus lowpass
+(pole × 1.00040, Q 2.47868) → peaking corrector 9242 Hz,
+Q 0.825, +0.357 dB → peaking corrector 13908 Hz, Q 0.744,
++4.712 dB → high-shelf corrector 16830 Hz, +13.508 dB (corners
+scaled by sr/48000; fitted jointly at 48k and 44.1k, masked grid
+40 Hz–16 kHz, reference floor −60 dB, poles 100 Hz–4 kHz) →
+**his hand:** peaking at the pole, Q 1.2, −12..+12 dB (exact
+identity at 0) → tilt shelves 250 Hz / 4 kHz at ±tilt/2 (exact
+identity at 0). Coefficients swap under a mutex; filter state
+persists across swaps.
+
+**Host proof — `host/eq_host_test.cpp`, 6 checks, 0 failures:**
+the sworn match re-derived from the shipped coefficients —
+worst deviation **0.304 dB at 48 kHz, 0.378 dB at 44.1 kHz**
+(bound ±0.5 dB), full-band worst the same figures; gain/tilt at
+0 are exact identity sections; +12 dB pole gain lifts the pole
+by 12.00 dB; every section stable at every slider-cube corner;
+a live 666.5 Hz sine through the chain measures 7.90 dB against
+the analytic 7.90 dB. Chain battery unregressed (10/10).
+
+**The artifact** — `Resonantia-Player-v0.3-stageB.apk`,
+**1,651,366 bytes**, SHA-256
+`22e9bfb783c319729038547d41eee6f32e2d43171b56f44f9a1aca47c98c4e6d`,
+versionCode 3. The native library grew (46 KB → 1.40 MB) with
+the EQ seat's standard-library use — printed, not hidden.
+**DELIVERY HELD:** the muse.ai upload's approval expired
+unanswered 2026-11-29 evening; the file stands at
+`~/workspace/your_files/Resonantia-Player-v0.3-stageB.apk`
+awaiting his tap. Release and announcements ride with it.
+
+**Boundaries** — the sworn band is 44.1/48 kHz; lower rates run
+the same law outside the proof. The founder's ear is the gate,
+as ever: the machine swears the response, not the sound.

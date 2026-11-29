@@ -105,6 +105,13 @@ public final class PlayerMainActivity extends Activity
     private ArrayAdapter<Entry> queueAdapter;
     private int currentIndex = -1;
 
+    // Stage B seats: the EQ surface — pole, pole gain, tilt.
+    private Button eqButton;
+    private SeekBar poleBar, gainBar, tiltBar;
+    private TextView poleText, gainText, tiltText;
+    private boolean eqOn = true;
+    private double eqPole = 666.5, eqGainDb = 0.0, eqTiltDb = 0.0;
+
     // Stage A2 seats: A–B loop, transport speed, ReplayGain.
     private long abA = -1, abB = -1;
     private Button abButton, speedButton, rgButton, listsButton;
@@ -346,6 +353,44 @@ public final class PlayerMainActivity extends Activity
         row3.addView(rgButton, tp);
         root.addView(row3);
 
+        // Stage B: the EQ surface. Three sliders over the sworn
+        // cascade: the pole (log, 100 Hz-4 kHz), the pole gain and
+        // the tilt (-12..+12 dB each), under an on/off hand.
+        LinearLayout eqRow = new LinearLayout(this);
+        eqRow.setOrientation(LinearLayout.HORIZONTAL);
+        eqButton = transportButton("EQ ON");
+        eqButton.setOnClickListener(v -> {
+            eqOn = !eqOn;
+            eqButton.setText(eqOn ? "EQ ON" : "EQ OFF");
+            applyEq();
+            readout("EQ " + (eqOn ? "seated" : "lifted — the chain runs dry"));
+        });
+        eqRow.addView(eqButton, tp);
+        root.addView(eqRow);
+        poleBar = eqSlider(0, 1000, 514);  // log seat of 666.5 Hz
+        gainBar = eqSlider(0, 240, 120);
+        tiltBar = eqSlider(0, 240, 120);
+        poleText = eqLabel("");
+        gainText = eqLabel("");
+        tiltText = eqLabel("");
+        root.addView(eqLine("POLE", poleBar, poleText));
+        root.addView(eqLine("GAIN", gainBar, gainText));
+        root.addView(eqLine("TILT", tiltBar, tiltText));
+        SeekBar.OnSeekBarChangeListener eqListen =
+                new SeekBar.OnSeekBarChangeListener() {
+            @Override public void onProgressChanged(SeekBar bar,
+                    int progress, boolean fromUser) {
+                readEqSurface();
+                applyEq();
+            }
+            @Override public void onStartTrackingTouch(SeekBar bar) {}
+            @Override public void onStopTrackingTouch(SeekBar bar) {}
+        };
+        poleBar.setOnSeekBarChangeListener(eqListen);
+        gainBar.setOnSeekBarChangeListener(eqListen);
+        tiltBar.setOnSeekBarChangeListener(eqListen);
+        readEqSurface();
+
         ListView list = new ListView(this);
         queueAdapter = new ArrayAdapter<Entry>(this,
                 android.R.layout.simple_list_item_1, queue);
@@ -523,6 +568,7 @@ public final class PlayerMainActivity extends Activity
         abButton.setText("A-B OFF");
         applyReplayGain(e);
         engine.play(e.uri);
+        applyEq();
         if (e.kind == Entry.CUE_TRACK && e.startMs > 0) {
             engine.seekTo(e.startMs);
         }
@@ -709,6 +755,53 @@ public final class PlayerMainActivity extends Activity
         readout("transport rate " + r
                 + " — speed and pitch ride together (the plain "
                 + "transport gesture; the vocalizer is Stage D)");
+    }
+
+    // ---------------- Stage B: the EQ surface ----------------
+
+    private SeekBar eqSlider(int min, int max, int seat) {
+        SeekBar bar = new SeekBar(this);
+        bar.setMax(max - min);
+        bar.setProgress(seat - min);
+        return bar;
+    }
+
+    private TextView eqLabel(String text) {
+        TextView t = new TextView(this);
+        t.setText(text);
+        t.setTextSize(12);
+        return t;
+    }
+
+    private LinearLayout eqLine(String name, SeekBar bar, TextView value) {
+        LinearLayout line = new LinearLayout(this);
+        line.setOrientation(LinearLayout.HORIZONTAL);
+        TextView label = eqLabel(name);
+        label.setMinWidth(110);
+        line.addView(label);
+        line.addView(bar, new LinearLayout.LayoutParams(0,
+                LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        value.setMinWidth(200);
+        line.addView(value);
+        return line;
+    }
+
+    /** Read the three sliders into the EQ state and print them. */
+    private void readEqSurface() {
+        double frac = poleBar.getProgress() / 1000.0;
+        eqPole = 100.0 * Math.pow(40.0, frac);  // 100 Hz .. 4 kHz, log
+        eqGainDb = (gainBar.getProgress() - 120) / 10.0;
+        eqTiltDb = (tiltBar.getProgress() - 120) / 10.0;
+        poleText.setText(String.format("%.0f Hz", eqPole));
+        gainText.setText(String.format("%+.1f dB", eqGainDb));
+        tiltText.setText(String.format("%+.1f dB", eqTiltDb));
+    }
+
+    /** Seat the cascade at the chain's current rate. Called on
+     *  every surface change and at every track seat (the rate can
+     *  change with the track; the design follows it). */
+    private void applyEq() {
+        NativeChain.setEq(eqPole, eqGainDb, eqTiltDb, eqOn);
     }
 
     private String describe(Uri uri) {

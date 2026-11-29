@@ -40,6 +40,11 @@ public final class NativeChain {
     /** Transport rate (Stage A2): 1.0 is the bit-exact road; any
      *  other rate resamples the pull — speed and pitch together. */
     public static native void setRate(float rate);
+    /** The EQ seat (Stage B): design the sworn cascade for the
+     *  chain's current sample rate and seat it. Coefficients are
+     *  computed natively from the fitted law in eq.hpp. */
+    public static native void setEq(double poleHz, double gainDb,
+                                    double tiltDb, boolean enabled);
     /** Frames the output has consumed since init/reset — the
      *  position clock's native seat. */
     public static native long pulledFrames();

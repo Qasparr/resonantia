@@ -90,6 +90,15 @@ Java_com_qasparr_resonantia_player_NativeChain_setRate(
     g_chain.rate.store(rate);
 }
 
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_setEq(
+        JNIEnv* /*env*/, jclass /*cls*/, jdouble poleHz, jdouble gainDb,
+        jdouble tiltDb, jboolean enabled) {
+    eqseat::Coeffs coeffs[eqseat::COUNT];
+    eqseat::design(coeffs, g_chain.sampleRate, poleHz, gainDb, tiltDb);
+    g_chain.setEq(coeffs, enabled == JNI_TRUE);
+}
+
 JNIEXPORT jstring JNICALL
 Java_com_qasparr_resonantia_player_NativeChain_stats(
         JNIEnv* env, jclass /*cls*/) {

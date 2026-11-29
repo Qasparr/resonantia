@@ -40,6 +40,9 @@
 #include <atomic>
 #include <cstdint>
 #include <cstring>
+#include <mutex>
+
+#include "eq.hpp"
 #include <vector>
 
 namespace resplayer {
@@ -107,7 +110,59 @@ struct Chain {
      * (Stage B), the vocalizer after it (Stage D), the analysis
      * tap reading the processed block for the visualizer
      * (Stage C), the master gain last at the door. */
+    /* ---- Stage B: the EQ seat's live state ----
+     * Coefficients are designed on the control thread (a user
+     * gesture, rare) and swapped under a mutex the pull thread
+     * holds only long enough to copy seven small structs when the
+     * version has moved — correctness over cleverness, stated.
+     * Filter STATE persists across swaps (the standard road:
+     * coefficients change, the signal's memory carries). */
+    std::mutex eqMutex;
+    eqseat::Coeffs eqCoeffs[eqseat::COUNT];
+    uint32_t eqVersion = 0;
+    uint32_t eqSeen = 0;
+    std::atomic<bool> eqEnabled{false};
+    eqseat::Section eqL[eqseat::COUNT];
+    eqseat::Section eqR[eqseat::COUNT];
+
+    void setEq(const eqseat::Coeffs coeffs[eqseat::COUNT], bool enabled) {
+        {
+            std::lock_guard<std::mutex> lock(eqMutex);
+            for (int i = 0; i < eqseat::COUNT; i++) {
+                eqCoeffs[i] = coeffs[i];
+            }
+            eqVersion++;
+        }
+        eqEnabled.store(enabled);
+    }
+
+    /* The processing seat: the EQ cascade (Stage B) stands first;
+     * Stage D's vocalizer enters after it; Stage C's tap reads the
+     * block after processing; the master gain (transport /
+     * ReplayGain seat) closes the block. */
     void processInPlace(float* block, uint32_t frames) {
+        if (eqEnabled.load()) {
+            {
+                std::lock_guard<std::mutex> lock(eqMutex);
+                if (eqSeen != eqVersion) {
+                    for (int i = 0; i < eqseat::COUNT; i++) {
+                        eqL[i].c = eqCoeffs[i];
+                        eqR[i].c = eqCoeffs[i];
+                    }
+                    eqSeen = eqVersion;
+                }
+            }
+            for (uint32_t i = 0; i < frames; i++) {
+                float l = block[2 * (size_t)i];
+                float r = block[2 * (size_t)i + 1];
+                for (int s = 0; s < eqseat::COUNT; s++) {
+                    l = eqL[s].step(l);
+                    r = eqR[s].step(r);
+                }
+                block[2 * (size_t)i] = l;
+                block[2 * (size_t)i + 1] = r;
+            }
+        }
         const float g = gain.load();
         for (uint32_t i = 0; i < 2 * (size_t)frames; i++) {
             block[i] *= g;
