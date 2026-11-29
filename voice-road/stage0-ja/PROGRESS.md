@@ -22,10 +22,14 @@ road — Stage 0 Japanese first."*
      `683c00253ee35a62d50de0375bb9d8e003a74338d4ce3495ac3f7ad096abc1ca`.
    - **Lem Singing Corpus** (wik_wav, CC BY 4.0 — licence re-verified
      in the HuggingFace dataset record: "The data has no usage
-     restrictions… the only obligation is attribution"): parquet
-     download in progress at this writing (3,022,930,496 bytes
-     total); the synthetic extension (CC BY-NC-SA) is excluded by
-     the prep script's `synthetic` filter.
+     restrictions… the only obligation is attribution"): train
+     parquet landed complete at exactly 3,022,930,496 bytes (the
+     source's stated size), SHA-256 head `aa120ae69efc657d…`.
+     The synthetic extension (CC BY-NC-SA) is excluded by the prep
+     script's `synthetic` filter. **Prepped: 1,912 Japanese
+     utterances, 7,398.3 s (123.3 min)** across the three voice
+     colours (Civet 646 / Phascogale 633 / Quoll 633).
+     **Combined Stage-0 pool: 8,864.12 s ≈ 2.46 h, 54 phonemes.**
 2. **Data prep built and run** (`prep/prep_stage0.py`, annotated):
    PJS → DiffSinger raw dataset: **91 of 100 utterances seated,
    1,465.83 s (24.43 min)** of phoneme-labelled singing at 44.1 kHz.

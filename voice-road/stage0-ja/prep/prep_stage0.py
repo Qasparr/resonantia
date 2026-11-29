@@ -78,9 +78,10 @@ def midi_name(m):
     return f"{NOTE_NAMES[m % 12]}{m // 12 - 1}"
 
 def write_wav_441(path, audio_f32, sr_in):
-    import librosa, soundfile as sf
+    import soundfile as sf
+    import soxr
     if sr_in != 44100:
-        audio_f32 = librosa.resample(audio_f32, orig_sr=sr_in, target_sr=44100)
+        audio_f32 = soxr.resample(audio_f32, sr_in, 44100)
     sf.write(str(path), audio_f32, 44100, subtype='PCM_16')
     return len(audio_f32) / 44100.0
 
@@ -186,10 +187,10 @@ def prep_lem(parquet_path, out_root, report):
             od = out_root / f"lem-ja-{spk.lower()}" / 'raw'
             (od / 'wavs').mkdir(parents=True, exist_ok=True)
             au = row['audio']
-            samples = np.asarray(au['bytes'] if isinstance(au, dict) else au, dtype=np.uint8)
-            # audio column is a struct {bytes, path} of a wav file
+            # audio column is a struct {bytes, path} holding a whole wav file
+            raw = au['bytes'] if isinstance(au, dict) else au
             import io as _io
-            data, sr = sf.read(_io.BytesIO(samples.tobytes()), dtype='float32')
+            data, sr = sf.read(_io.BytesIO(raw), dtype='float32')
             name = row['take'].replace('/', '_')
             dur = write_wav_441(od / 'wavs' / f'{name}.wav', data, sr)
             ph = row['ph_seq'].replace('SP', 'SP').split()
