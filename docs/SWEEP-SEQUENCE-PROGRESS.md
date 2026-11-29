@@ -93,6 +93,70 @@ A stage that fails its proof stops the sequence at that stage.
 - COMMIT: `0eabfa01d4f8dcdf8bcbb94fd377c74e1311d194` (this
   section's own commit follows it). HIS EAR IS THE GATE on the
   A/B audio, as ever.
-## STEP 2 — P-2 waveguide seat — NOT STARTED
+## STEP 2 — P-2 waveguide seat — COMPLETE (machine gate)
+- BUILT: `resonance/studio/waveguide.py` — the plucked-string
+  seat on the traversal form (Sweep §III.9 driving §III.8):
+  bidirectional delay lines at 48 kHz (two travelling waves
+  per polarisation, d'Alembert form; unequal line lengths when
+  the period's parity requires), bridge reflection carrying
+  allpass DISPERSION (stiffness, coeff 0.35), a one-pole LOSS
+  filter (per-partial decay set by design: loop gain solved
+  so the fundamental meets the spec's t60 exactly under the
+  filter's own magnitude; the design decay table is printed
+  in every report), and a TUNING allpass supplying the
+  fractional period remainder (loop phase at f0 = 2π by
+  construction). Excitation: the plucked initial condition —
+  released triangle + a localised burst at the pluck point,
+  both carrying the sin(nπx/L) mode law; burst weight grows
+  with velocity. BODY: a 7-mode modal resonator bank
+  (102–690 Hz, RBJ bandpass, stated design values) driven by
+  the bridge wave, radiating into the output and feeding back
+  at the bridge (bridge admittance in lumped form); TWO
+  POLARISATIONS — B at t60/3.0 with the stronger feedback —
+  produce the two-stage decay. Output is the BRIDGE FORCE
+  (d/dt of the bridge wave, normalised) plus body radiation.
+- SPEC (dict, house pattern; unknown keys refused by name):
+  midi / note / freq_hz · duration_s · velocity ·
+  pluck_position (0..1) · t60_s · loss_cutoff_hz · stiffness ·
+  body {modes, coupling, level, pol_ratio, pol_b_level}.
+  Door: `strike(spec) -> (audio, report)` / `render(spec)`;
+  engaged only by name — pipeline.py untouched, all existing
+  roads byte-for-byte as before. Pure NumPy, deterministic.
+- STATED BOUNDS (module constants; tests import them):
+  pitch **±15 cents** across MIDI 40–76 (E2–E5); per-partial
+  decay within **max(35% of design, 8 dB/s)**; two-stage
+  ratio in **[1.35, 3.5]**; pluck L/2 partial 2 at least
+  **15 dB** below L/4; centroid across velocities within
+  **±20%** of median; partials count at least **60%** of the
+  SF2 road's count on the same line.
+- MEASURED (the sworn test's own figures): pitch errors
+  **−0.7…+0.7 cents** across the whole range; partial decays
+  at A3 measured −20.8/−22.8/−22.9/−24.7/−27.1/−29.9 dB/s vs
+  design −20.0/−20.8/−22.1/−23.9/−26.3/−29.1 (worst miss
+  2.1 dB/s); two-stage ratio **2.27** at A3 (demo strikes
+  1.65–2.35); pluck law: partial 2 at L/2 is **−26.1 dB**
+  vs L/4; spectral reads on the same line (A3): waveguide
+  **34 partials > −50 dB** vs the SF2 road's **39** (SSO
+  violin via the lab's tsf_render, velocity 92 — the road
+  RAN, no substitution needed), centroid 1755–1940 Hz
+  across velocities 0.45/0.72/1.0 (SF2's own centroid
+  2886 Hz — the comparison charged is count and stability,
+  per the sweep). Killing evidence NOT triggered: the seat
+  measures comparably rich, two-stage decay is present, and
+  the pluck law holds. Bench note, recorded plainly: an
+  autocorrelation pitch read was tried first and proved
+  biased on dispersive strikes (up to +31 cents at E5); the
+  seat's judge is a zero-padded FFT peak, exact on planted
+  sines. Demo E5 strike reads only 6 partials > −50 dB —
+  printed in its report, not hidden (a high stiff string's
+  harmonics space out and die fast; the richness charge is
+  sworn at A3, the sweep's same-line read).
+- TESTS: suite **571 → 579, all OK** (8 new in
+  `tests/test_studio_waveguide.py`). DEMO:
+  `studio-runs/waveguide-p2-demo/` — 8 strikes (A2/A3/E2/E5;
+  pluck 1/8, 1/4, 1/2; velocities 0.45/0.8/1.0) + REPORT.
+- COMMIT: `618949902c83f91615b8d65e8ab0b497c9213018` (this
+  section's own commit follows it). HIS EAR IS THE GATE on
+  the demo strikes, as ever.
 
 93 — Live, Love, and let Love, Live.
