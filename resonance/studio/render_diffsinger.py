@@ -28,6 +28,16 @@
 #              -> mel spectrogram
 #   stage 5    PC-NSF-HiFiGAN vocoder (torch, the lab's DiffSinger
 #              checkpoint) -> waveform at 44.1 kHz
+# P-1 (2026-11-29): a job carrying the "pitch_path" key engages
+# the continuous pitch-path seat (pitch_path.py, loaded by path
+# from this folder) between Stage 3's frame counts and the
+# acoustic call: the staircase F0 is replaced by a continuous
+# path (bounded-slew glides, overshoot, vibrato, scoops) and
+# the variance model hears the continuous pitch. A job without
+# the key runs the staircase road byte-for-byte as before.
+# A job carrying "save_f0" additionally writes the staircase
+# and emitted F0 tracks to out_dir/f0/ for the exam's A/B.
+#
 # Per-line WAVs are written PCM_16 into out_dir/lines/, then the
 # lines are ASSEMBLED onto one canvas at the job's per-line offsets
 # (float sum; overlaps, if the duration model ever returns a line
@@ -47,6 +57,7 @@
 # ---------------------------------------------------------------------
 
 import gc
+import importlib.util
 import json
 import os
 import sys
@@ -56,6 +67,24 @@ from pathlib import Path
 import numpy as np
 import onnxruntime as ort
 import soundfile as sf
+
+
+def _load_pitch_path():
+    """Load the P-1 pitch-path seat from this script's folder.
+
+    MECHANISM: the bridge runs by path in the lab venv and
+    knows no package, so the seat (pure NumPy, deterministic)
+    is loaded from the sibling file pitch_path.py. It is
+    loaded ONLY when a job engages it -- a job without the
+    "pitch_path" key never imports the seat, exactly as a
+    job without it never pays for it.
+    """
+    path = Path(__file__).resolve().with_name("pitch_path.py")
+    spec = importlib.util.spec_from_file_location(
+        "pitch_path", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 SR = 44100                 # The bank and vocoder's native rate.
 HOP = 512                  # Vocoder hop; FPS below is its clock.
@@ -165,6 +194,40 @@ def _run_job(job):
         ln["_f0"] = np.where(
             midi_frames > 0,
             440.0 * 2 ** ((midi_frames - 69) / 12), 0.0)
+        # ---- P-1: the continuous pitch-path seat -----------
+        # Engaged ONLY by the job key "pitch_path" (params dict,
+        # possibly empty). When engaged, the staircase _f0 above
+        # is replaced by the seat's continuous path, and the
+        # variance model below receives the path's continuous
+        # MIDI as its pitch input instead of the forward-filled
+        # staircase. When the key is absent this block does not
+        # run and the road is byte-for-byte the prior one.
+        pp = job.get("pitch_path")
+        if pp is not None:
+            seat = _load_pitch_path()
+            built_path = seat.build_pitch_path(
+                ln["ph_midi"], frames, ln["ph_is_vowel"],
+                ln["ph_is_rest"],
+                params=pp if isinstance(pp, dict) else None)
+            ln["_f0"] = built_path["f0"].astype(np.float32)
+            filled = built_path["midi"].astype(np.float32)
+            ln["_pitch_path"] = built_path["stats"]
+            _log(f"[pitch-path] {ln['id']}: "
+                 f"{built_path['stats']}")
+        if job.get("save_f0"):
+            f0_dir = os.path.join(out_dir, "f0")
+            os.makedirs(f0_dir, exist_ok=True)
+            np.save(os.path.join(
+                f0_dir, f"{ln['id']}.staircase.npy"),
+                np.where(midi_frames > 0,
+                         440.0 * 2 ** ((midi_frames - 69) / 12),
+                         0.0).astype(np.float32))
+            np.save(os.path.join(f0_dir, f"{ln['id']}.f0.npy"),
+                    ln["_f0"].astype(np.float32))
+            ln["_f0_files"] = {
+                "staircase": f"f0/{ln['id']}.staircase.npy",
+                "emitted": f"f0/{ln['id']}.f0.npy"}
+            ln["_ph_frames"] = [int(f) for f in frames]
         spk_fr = np.repeat(spk_emb[ln["speaker"]], T, axis=1)
         ln["_spk_fr"] = spk_fr
         voicing, tension = s_var.run(None, {
@@ -224,12 +287,18 @@ def _run_job(job):
         name = f"{ln['id']}.wav"
         peak, gain = _write_printed(os.path.join(lines_dir, name), wav)
         wavs[ln["id"]] = wav * gain
-        results.append({
+        row = {
             "id": ln["id"], "file": f"lines/{name}",
             "frames": ln["_T"], "samples": int(len(wav)),
             "seconds": round(len(wav) / SR, 4),
             "float_peak": round(peak, 4),
-            "print_gain": round(gain, 4)})
+            "print_gain": round(gain, 4)}
+        if "_pitch_path" in ln:
+            row["pitch_path"] = ln["_pitch_path"]
+        if "_f0_files" in ln:
+            row["f0_files"] = ln["_f0_files"]
+            row["ph_frames"] = ln["_ph_frames"]
+        results.append(row)
         _log(f"[vocoder] {name}: {len(wav)} samples "
              f"(peak {peak:.3f}, gain {gain:.3f})")
         for key in ("_mel", "_spk_fr", "_voicing", "_tension"):

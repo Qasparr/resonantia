@@ -1,0 +1,329 @@
+{
+  "line": "hook-l1",
+  "asked_s": 1.6666666666666667,
+  "staircase": {
+    "wall_seconds": 27.26,
+    "rendered_s": 1.5093,
+    "frames": 130,
+    "pitch_path_stats": null,
+    "judge": {
+      "judge": "pitch_path",
+      "continuity": {
+        "bound_cents_per_frame": 100.0,
+        "n_charged_steps": 117,
+        "n_consonant_steps_excluded": 12,
+        "max_step_cents": 400.0,
+        "n_violations": 3,
+        "pass": false
+      },
+      "vibrato": {
+        "band_hz": [
+          4.0,
+          7.0
+        ],
+        "depth_floor_cents": 10.0,
+        "min_sustain_s": 0.3,
+        "segments": [
+          {
+            "start_frame": 3,
+            "end_frame": 4,
+            "dur_s": 0.0116,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 8,
+            "end_frame": 10,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 13,
+            "end_frame": 16,
+            "dur_s": 0.0348,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 16,
+            "end_frame": 21,
+            "dur_s": 0.058,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 25,
+            "end_frame": 26,
+            "dur_s": 0.0116,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 26,
+            "end_frame": 31,
+            "dur_s": 0.058,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 37,
+            "end_frame": 39,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 43,
+            "end_frame": 47,
+            "dur_s": 0.0464,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 53,
+            "end_frame": 55,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 59,
+            "end_frame": 63,
+            "dur_s": 0.0464,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 63,
+            "end_frame": 71,
+            "dur_s": 0.0929,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 78,
+            "end_frame": 80,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 84,
+            "end_frame": 88,
+            "dur_s": 0.0464,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 88,
+            "end_frame": 96,
+            "dur_s": 0.0929,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 96,
+            "end_frame": 104,
+            "dur_s": 0.0929,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 112,
+            "end_frame": 113,
+            "dur_s": 0.0116,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 118,
+            "end_frame": 121,
+            "dur_s": 0.0348,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 128,
+            "end_frame": 130,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          }
+        ],
+        "pass": false,
+        "state": "UNSUSTAINED"
+      },
+      "pass": false
+    },
+    "n_vowel_segments": 18,
+    "n_consonant_boundaries": 12,
+    "note_slur": "0 0 0 0 0 0 0"
+  },
+  "path": {
+    "wall_seconds": 20.69,
+    "rendered_s": 1.5093,
+    "frames": 130,
+    "pitch_path_stats": {
+      "frames": 130,
+      "glides_vowel_vowel": 3,
+      "glides_consonant": 2,
+      "overshoots": 5,
+      "vibrato_spans": 0,
+      "scoops": 1
+    },
+    "judge": {
+      "judge": "pitch_path",
+      "continuity": {
+        "bound_cents_per_frame": 100.0,
+        "n_charged_steps": 117,
+        "n_consonant_steps_excluded": 12,
+        "max_step_cents": 87.96,
+        "n_violations": 0,
+        "pass": true
+      },
+      "vibrato": {
+        "band_hz": [
+          4.0,
+          7.0
+        ],
+        "depth_floor_cents": 10.0,
+        "min_sustain_s": 0.3,
+        "segments": [
+          {
+            "start_frame": 3,
+            "end_frame": 4,
+            "dur_s": 0.0116,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 8,
+            "end_frame": 10,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 13,
+            "end_frame": 16,
+            "dur_s": 0.0348,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 16,
+            "end_frame": 21,
+            "dur_s": 0.058,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 25,
+            "end_frame": 26,
+            "dur_s": 0.0116,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 26,
+            "end_frame": 31,
+            "dur_s": 0.058,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 37,
+            "end_frame": 39,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 43,
+            "end_frame": 47,
+            "dur_s": 0.0464,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 53,
+            "end_frame": 55,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 59,
+            "end_frame": 63,
+            "dur_s": 0.0464,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 63,
+            "end_frame": 71,
+            "dur_s": 0.0929,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 78,
+            "end_frame": 80,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 84,
+            "end_frame": 88,
+            "dur_s": 0.0464,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 88,
+            "end_frame": 96,
+            "dur_s": 0.0929,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 96,
+            "end_frame": 104,
+            "dur_s": 0.0929,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 112,
+            "end_frame": 113,
+            "dur_s": 0.0116,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 118,
+            "end_frame": 121,
+            "dur_s": 0.0348,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          },
+          {
+            "start_frame": 128,
+            "end_frame": 130,
+            "dur_s": 0.0232,
+            "state": "UNSUSTAINED",
+            "reason": "under the sustain floor, out of track, or not fully voiced"
+          }
+        ],
+        "pass": false,
+        "state": "UNSUSTAINED"
+      },
+      "pass": false
+    },
+    "n_vowel_segments": 18,
+    "n_consonant_boundaries": 12,
+    "note_slur": "0 1 1 1 1 1 1"
+  }
+}

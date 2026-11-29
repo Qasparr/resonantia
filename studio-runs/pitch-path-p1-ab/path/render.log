@@ -1,0 +1,9 @@
+[render_diffsinger] 1 lines, speakers ['Civet']
+[render_diffsinger] [dur] hook-l1: 130 frames (1.51s)
+[render_diffsinger] [pitch-path] hook-l1: {'frames': 130, 'glides_vowel_vowel': 3, 'glides_consonant': 2, 'overshoots': 5, 'vibrato_spans': 0, 'scoops': 1}
+[render_diffsinger] [var] hook-l1: voicing mean -32.65 tension mean -0.03
+[render_diffsinger] [acoustic] hook-l1: mel (1, 130, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] hook-l1.wav: 66560 samples (peak 0.188, gain 1.000)
+[render_diffsinger] [assembly] vocal.wav: 73500 samples (peak 0.188, gain 1.000)

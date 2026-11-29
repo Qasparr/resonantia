@@ -155,6 +155,7 @@ __all__ = [
     "judge_masterlaw",
     "judge_language",
     "judge_coverage",
+    "judge_pitch_path",
     "score_hook_run",
 ]
 
@@ -879,6 +880,132 @@ def judge_coverage(path):
             "n_segments": len(read["segments"]),
             "longest_silence_s": read["longest_silence_s"],
             "segments": read["segments"]}
+
+
+# ---------------------------------------------------------------------
+# Judge 8 — pitch-path continuity and vibrato (P-1, seated
+# 29 November 2026 under the Sweep Sequence, Step 1; additive:
+# Judges 1–7 keep their verdict semantics exactly).
+# ---------------------------------------------------------------------
+
+# The pitch-path law, stated once here and once in
+# studio/pitch_path.py; the tests assert the two statements
+# agree, so a bound loosened silently on either side fails.
+PITCH_PATH_BOUND_CENTS_PER_FRAME = 100.0
+PITCH_PATH_HOP_S = 512.0 / 44100.0
+VIBRATO_BAND_HZ = (4.0, 7.0)
+VIBRATO_DEPTH_FLOOR_CENTS = 10.0
+VIBRATO_MIN_SUSTAIN_S = 0.30
+
+
+def judge_pitch_path(f0, vowel_segments=(), consonant_frames=(),
+                     hop_s=PITCH_PATH_HOP_S,
+                     bound_cents_per_frame=
+                     PITCH_PATH_BOUND_CENTS_PER_FRAME):
+    """Pitch continuity + measured vibrato of an F0 track.
+
+    MECHANISM — CONTINUITY: the track is read in cents
+    (1200*log2 of frame-to-frame ratio) over every step whose
+    two frames are both voiced (F0 > 0). Steps INTO a frame
+    listed in consonant_frames (frame indices at which a
+    consonant phoneme begins — the boundaries the Sweep's
+    sworn test excludes) are counted separately and never
+    charged. The verdict: max charged step, the count of
+    steps beyond bound_cents_per_frame, and pass = no charged
+    violation. A staircase track fails this judge by
+    construction (its boundary steps are whole intervals);
+    that failure is the A/B's control reading.
+
+    MECHANISM — VIBRATO: for each vowel segment (start_frame,
+    end_frame) sustained at least VIBRATO_MIN_SUSTAIN_S, the
+    cents contour is detrended by its own ~150 ms moving
+    average, band-passed to VIBRATO_BAND_HZ by an FFT mask,
+    and its depth read as sqrt(2) * RMS of the band signal
+    (the amplitude a sinusoid of that RMS would carry).
+    Vibrato is MEASURED PRESENT on a segment when the depth
+    reaches VIBRATO_DEPTH_FLOOR_CENTS and at least 40% of
+    the detrended energy sits in the band. Segments under
+    the sustain floor are reported UNSUSTAINED, not failed:
+    the law requires vibrato only where a vowel is held.
+    """
+    f0 = np.asarray(f0, dtype=np.float64)
+    consonant_frames = {int(c) for c in consonant_frames}
+    charged, excluded = [], 0
+    if f0.size >= 2:
+        voiced_pair = (f0[:-1] > 0) & (f0[1:] > 0)
+        steps = np.where(
+            voiced_pair,
+            1200.0 * np.log2(np.where(voiced_pair, f0[1:], 1.0)
+                             / np.where(voiced_pair, f0[:-1],
+                                        1.0)), 0.0)
+        for i, st in enumerate(steps, start=1):
+            if not voiced_pair[i - 1]:
+                continue
+            if i in consonant_frames:
+                excluded += 1
+                continue
+            charged.append(abs(float(st)))
+    continuity = {
+        "bound_cents_per_frame": float(bound_cents_per_frame),
+        "n_charged_steps": len(charged),
+        "n_consonant_steps_excluded": excluded,
+        "max_step_cents": round(max(charged), 2) if charged
+        else 0.0,
+        "n_violations": sum(1 for c in charged
+                            if c > bound_cents_per_frame),
+    }
+    continuity["pass"] = continuity["n_violations"] == 0
+
+    segments = []
+    all_present = True
+    any_sustained = False
+    for (s, e) in vowel_segments:
+        s, e = int(s), int(e)
+        dur_s = (e - s) * hop_s
+        if dur_s < VIBRATO_MIN_SUSTAIN_S or e > f0.size \
+                or not np.all(f0[s:e] > 0):
+            segments.append({
+                "start_frame": s, "end_frame": e,
+                "dur_s": round(dur_s, 4), "state": "UNSUSTAINED",
+                "reason": "under the sustain floor, out of "
+                          "track, or not fully voiced"})
+            continue
+        any_sustained = True
+        cents = 1200.0 * np.log2(f0[s:e] / np.median(f0[s:e]))
+        k = max(3, int(round(0.15 / hop_s)) | 1)
+        trend = np.convolve(cents, np.ones(k) / k, mode="same")
+        detr = (cents - trend) * np.hanning(e - s)
+        spec = np.fft.rfft(detr)
+        freqs = np.fft.rfftfreq(e - s, hop_s)
+        band = (freqs >= VIBRATO_BAND_HZ[0]) \
+            & (freqs <= VIBRATO_BAND_HZ[1])
+        band_spec = np.where(band, spec, 0.0)
+        band_sig = np.fft.irfft(band_spec, e - s)
+        depth = float(np.sqrt(2.0) * np.sqrt(
+            np.mean(band_sig ** 2)))
+        total_e = float(np.sum(np.abs(spec) ** 2)) or 1.0
+        band_frac = float(np.sum(np.abs(band_spec) ** 2)
+                          / total_e)
+        present = bool(depth >= VIBRATO_DEPTH_FLOOR_CENTS
+                       and band_frac >= 0.40)
+        all_present = all_present and present
+        segments.append({
+            "start_frame": s, "end_frame": e,
+            "dur_s": round(dur_s, 4), "state": "MEASURED",
+            "depth_cents": round(depth, 2),
+            "band_energy_fraction": round(band_frac, 4),
+            "present": present})
+    vibrato = {
+        "band_hz": list(VIBRATO_BAND_HZ),
+        "depth_floor_cents": VIBRATO_DEPTH_FLOOR_CENTS,
+        "min_sustain_s": VIBRATO_MIN_SUSTAIN_S,
+        "segments": segments,
+        "pass": bool(any_sustained and all_present),
+        "state": "MEASURED" if any_sustained else "UNSUSTAINED",
+    }
+    return {"judge": "pitch_path", "continuity": continuity,
+            "vibrato": vibrato,
+            "pass": bool(continuity["pass"] and vibrato["pass"])}
 
 
 # ---------------------------------------------------------------------

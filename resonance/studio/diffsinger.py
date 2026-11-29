@@ -360,7 +360,8 @@ def _mora_seat(lang, mora):
     return None
 
 
-def build_line(line, ph, langs, seat_factors=None):
+def build_line(line, ph, langs, seat_factors=None,
+               pitch_path=False):
     """Build one line's DiffSinger sequence from its spec.
 
     The spec line: {id, lang, speaker, text, morae, notes, offset}
@@ -400,13 +401,18 @@ def build_line(line, ph, langs, seat_factors=None):
 
     tokens, languages, ph_midi, word_div, word_dur = [], [], [], [], []
     ph_names, ledger = [], []
+    ph_note = []
     note_rows, mi = [], 0
     calib_applied = {}
-    for note, k in zip(notes, counts):
+    note_edge_rest = []   # (first mora is a rest, last mora is a rest)
+    for ni, (note, k) in enumerate(zip(notes, counts)):
         group = morae[mi:mi + k]
         mi += k
         per_mora = note["dur"] / k
         ph_num = 0
+        note_edge_rest.append(
+            (group[0] in (["SP"], ["AP"]),
+             group[-1] in (["SP"], ["AP"])))
         for mora in group:
             factor = 1.0
             if seat_factors:
@@ -428,20 +434,39 @@ def build_line(line, ph, langs, seat_factors=None):
                 languages.append(lang_id)
                 ph_midi.append(0 if rest else note["midi"])
                 ph_names.append(name)
+                ph_note.append(ni)
                 ledger.append(seat_vowel(lang, name))
                 ph_num += 1
         note_rows.append({"midi": note["midi"], "dur": note["dur"],
                           "morae": k, "ph_num": ph_num})
     asked = sum(n["dur"] for n in notes)
-    return {"id": line["id"], "speaker": line["speaker"],
-            "lang": lang, "text": line["text"],
-            "offset": float(line["offset"]),
-            "tokens": tokens, "languages": languages,
-            "ph_midi": ph_midi, "word_div": word_div,
-            "word_dur": word_dur, "ph_names": ph_names,
-            "notes": note_rows, "ledger": ledger,
-            "calibration_applied": calib_applied,
-            "asked_s": asked}
+    built = {"id": line["id"], "speaker": line["speaker"],
+             "lang": lang, "text": line["text"],
+             "offset": float(line["offset"]),
+             "tokens": tokens, "languages": languages,
+             "ph_midi": ph_midi, "word_div": word_div,
+             "word_dur": word_dur, "ph_names": ph_names,
+             "ph_note": ph_note,
+             "notes": note_rows, "ledger": ledger,
+             "calibration_applied": calib_applied,
+             "asked_s": asked}
+    if pitch_path:
+        # P-1 slur law: a note's flag is 1 when it joins the
+        # PREVIOUS note without a rest -- neither the previous
+        # note's last mora nor this note's first mora is a rest
+        # (SP/AP). The first note of a line never slurs. With
+        # pitch_path disengaged no "note_slur" key is built at
+        # all, and line_to_ds writes the historical all-"0".
+        slur = []
+        for i in range(len(notes)):
+            if i == 0:
+                slur.append(0)
+            else:
+                joined = (not note_edge_rest[i - 1][1]
+                          and not note_edge_rest[i][0])
+                slur.append(1 if joined else 0)
+        built["note_slur"] = slur
+    return built
 
 
 def seat_durations(built_lines, result_rows):
@@ -536,7 +561,9 @@ def line_to_ds(built, ph_dur_s=None):
             note_name(n["midi"]) for n in built["notes"]),
         "note_dur": " ".join(f"{n['dur']:.4f}"
                              for n in built["notes"]),
-        "note_slur": " ".join("0" for _ in built["notes"]),
+        "note_slur": " ".join(
+            str(s) for s in built.get(
+                "note_slur", [0] * len(built["notes"]))),
     }
 
 
@@ -779,6 +806,15 @@ def render(spec, out_dir, log=print):
     speakers = {p.stem for p in bank.glob("*.emb")}
     calib = spec.get("calibration") or {}
     seat_factors = calib.get("factors") or None
+    # P-1 ENGAGEMENT LAW: the continuous pitch-path seat is
+    # engaged only by the spec key "pitch_path" (True, or a
+    # params dict for resonance.studio.pitch_path). With the
+    # key absent, build_line writes no slurs, the bridge job
+    # carries no pitch_path key, and every prior render stays
+    # byte-for-byte what it was -- the staircase road untouched.
+    pp_spec = spec.get("pitch_path")
+    pp_engaged = bool(pp_spec)
+    pp_params = dict(pp_spec) if isinstance(pp_spec, dict) else {}
     built = []
     for line in spec["lines"]:
         if line["speaker"] not in speakers:
@@ -786,24 +822,42 @@ def render(spec, out_dir, log=print):
                 f"line {line['id']}: speaker {line['speaker']!r} "
                 f"has no embedding in the bank ({sorted(speakers)})")
         built.append(build_line(line, ph, langs,
-                                seat_factors=seat_factors))
+                                seat_factors=seat_factors,
+                                pitch_path=pp_engaged))
     write_ds(built, out_dir / "sequence.ds")
 
     total_s = max(b["offset"] + b["asked_s"] for b in built)
+
+    def _job_line(b):
+        row = {"id": b["id"], "speaker": b["speaker"],
+               "tokens": b["tokens"],
+               "languages": b["languages"],
+               "ph_midi": b["ph_midi"],
+               "word_div": b["word_div"],
+               "word_dur": b["word_dur"]}
+        if pp_engaged:
+            vowels = (_JA_VOWELS if b["lang"] == "ja"
+                      else _EN_VOWELS)
+            row["ph_names"] = b["ph_names"]
+            row["ph_note"] = b["ph_note"]
+            row["ph_is_vowel"] = [n in vowels
+                                  for n in b["ph_names"]]
+            row["ph_is_rest"] = [n in ("SP", "AP")
+                                 for n in b["ph_names"]]
+        return row
+
     job = {"bank_dir": str(bank), "vocoder_dir": str(VOC),
            "lab_dir": str(LAB / "DiffSinger"),
            "out_dir": str(out_dir),
            "threads": int(spec.get("threads", 4)),
-           "lines": [{"id": b["id"], "speaker": b["speaker"],
-                      "tokens": b["tokens"],
-                      "languages": b["languages"],
-                      "ph_midi": b["ph_midi"],
-                      "word_div": b["word_div"],
-                      "word_dur": b["word_dur"]} for b in built],
+           "lines": [_job_line(b) for b in built],
            "assembly": {
                "file": spec.get("assembly_file", "vocal.wav"),
                "total_s": total_s,
                "offsets_s": {b["id"]: b["offset"] for b in built}}}
+    if pp_engaged:
+        job["pitch_path"] = pp_params
+        job["save_f0"] = True
     t0 = time.time()
     result = _run_bridge(job, out_dir, log)
     wall = time.time() - t0
@@ -876,6 +930,14 @@ def render(spec, out_dir, log=print):
         "bridge_wall_seconds": result["wall_seconds"],
         "wall_seconds": round(wall, 2),
     }
+    if pp_engaged:
+        manifest["pitch_path"] = {
+            "engaged": True, "params": pp_params,
+            "per_line": {r["id"]: r.get("pitch_path")
+                         for r in result["lines"]},
+            "f0_files": {r["id"]: r.get("f0_files")
+                         for r in result["lines"]},
+        }
     proof_spec = spec.get("proof")
     if proof_spec:
         rec = proofs_mod.append_proof(

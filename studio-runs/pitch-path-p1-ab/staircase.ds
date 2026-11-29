@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "デトロイト生まれ、ブライトムーア育ち",
+    "lang": "ja",
+    "speaker": "Civet",
+    "ph_seq": "ja/d ja/e ja/t ja/o ja/r ja/o ja/i ja/t ja/o ja/u ja/m ja/a ja/r ja/e ja/b ja/u ja/r ja/a ja/i ja/t ja/o ja/m ja/u ja/u ja/a ja/s ja/o ja/d ja/a ja/ch ja/i",
+    "ph_dur": "0.0348 0.0348 0.0348 0.0348 0.0348 0.0348 0.0697 0.0348 0.0348 0.0697 0.0522 0.0522 0.0522 0.0522 0.0522 0.0522 0.0522 0.0522 0.1045 0.0522 0.0522 0.0522 0.0522 0.1045 0.1045 0.0522 0.0522 0.0522 0.0522 0.0522 0.0522",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "6 4 4 4 3 3 7",
+    "note_seq": "G#4 B4 D#5 D#5 B4 G#4 B4",
+    "note_dur": "0.2083 0.2083 0.2083 0.2083 0.2083 0.2083 0.4167",
+    "note_slur": "0 0 0 0 0 0 0"
+  }
+]
