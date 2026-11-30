@@ -24,6 +24,52 @@ the authority of the Living Man.
 
 ---
 
+## AMENDMENT I — THE TTS BOOTSTRAP ROAD (2026-11-30)
+
+*Seated by the founder's order of 2026-11-30 11:17 EST: "Amend
+the scope — verify Google speech coverage tongue by tongue and
+add the bootstrap road." His ground, verbatim: "Nonsense Google
+Translate API can pronounciation and denunciation" —
+*pronunciation / enunciation* is the desk's reading of the last
+word, marked as a reading. Sol in 8° 28' Sagittarius (248° 28'
+ecliptical), Luna in 1° 18' Virgo (151° 18' ecliptical), dies
+lunae, Moon 10 / Day 4 of 28, Anno V:xii e.n. — 93*
+
+**DESK CORRECTIO, the second, printed beside the first.** The
+front matter of this scope corrected the desk's "money-gated"
+framing of 2026-11-29. This amendment corrects the desk again,
+in the same open manner: **the greenfield verdicts of §§IV, V,
+IX and XI underweighted the synthetic road.** The desk weighed
+each tongue by the singing data that exists *recorded*, and
+printed GREENFIELD where no recorded corpus stands. It did not
+weigh the data that can be *synthesized*: Google's speech stack
+pronounces several of the twelve tongues today, in dozens of
+voices, and synthesized speech — aligned, pitch-worked, and
+fine-tuned on — is a road to a first bank that costs time and
+quota, not money and not a singer. The founder's one line named
+the road the desk's survey had walked past. What the
+verification below also shows, and prints with equal plainness:
+his claim has a boundary. Google voices six of the twelve
+tongues in its Cloud stack; it translates two more (Armenian,
+Georgian) and voices them nowhere in the lists checked; Latin
+it voices only at the consumer endpoint, not in the Cloud API;
+and Ge'ez, Coptic, and the Glagolitic tongue it does not carry
+at all. The road is real, and its edges are printed at their
+coordinates, tongue by tongue, in §XVII.
+
+**What this amendment does and does not do.** It adds §XVII
+(the verified coverage table, the bootstrap road specified,
+its fences, and its seating in the staged order) and a
+one-line disposition beside every plate's verdict in
+§§III–XIV. **No original verdict is struck, edited, or
+vanished** — each stands exactly as printed on 2026-11-29,
+with its amendment disposition beside it, per house law. The
+founder already ruled BUILD on the staged road (2026-11-29
+17:06 EST); this amendment poses no new question — the staged
+order as amended in §XVII.6 governs.
+
+---
+
 ## WHAT THIS DOCUMENT IS
 
 A **scope** — a feasibility instrument, not a build. It answers the
@@ -236,6 +282,8 @@ or phonemizer is used.
 that is not greenfield at all: corpus, phoneset, and reclist all
 exist today.
 
+*Amendment I (2026-11-30): STANDS, and gains a scaffold seat — Google Cloud TTS voices Greek (32 voices, §XVII.1); the dictionary is validated against synthesized Greek beside the OGSD road. See §XVII.*
+
 ---
 
 ## IV. PLATE II — HEBREW (עברית)
@@ -278,6 +326,8 @@ G2P gate, usually the hard one, is already open (Phonikud, CC BY);
 the data gate is the whole price, and it is priced in a singer's
 hours, not dollars.
 
+*Amendment I (2026-11-30): AMENDED BESIDE — the created-data road stands entire, and a second road opens beside it: Google Cloud TTS voices Hebrew (38 voices, §XVII.1); the bootstrap seat is seated at Stage 5.5. See §XVII.*
+
 ---
 
 ## V. PLATE III — ARABIC (العربية)
@@ -319,6 +369,8 @@ Every layer is new work, and every layer is priced in time:
 no layer was found that money alone would open faster than the
 desk's own hours, which is the founder's question answered in
 this tongue's own coordinates.
+
+*Amendment I (2026-11-30): AMENDED BESIDE — the created-data road stands entire, and a second road opens beside it: Google Cloud TTS voices Arabic (38 voices, §XVII.1); the bootstrap seat is seated at Stage 5.5. See §XVII.*
 
 ---
 
@@ -366,6 +418,8 @@ and days), then Kaggle quota.
 whose verdict splits, and the split is printed, not smoothed:
 the performance gate is open; the asset gate is a recording
 project.
+
+*Amendment I (2026-11-30): STANDS, with a boundary printed — the consumer Translate endpoint voices Latin (unofficial witness, §XVII.1) but Cloud TTS carries no Latin voice; the bootstrap is fenced to the unofficial road and is NOT seated as a stage. Chiaki remains the road. See §XVII.5.*
 
 ---
 
@@ -415,6 +469,8 @@ house-owned voice in the program is Japanese, because every
 gate — engine, phonemizer, data, licence, house experience —
 already stands open.
 
+*Amendment I (2026-11-30): STANDS — real corpora carry this tongue; Google TTS (41 voices) is augmentation only here. See §XVII.6.*
+
 ---
 
 ## VIII. PLATE VI — GE'EZ (ግእዝ)
@@ -461,6 +517,8 @@ exists, which puts Ge'ez ahead of Armenian and Coptic; its form
 puts it behind every tongue above. It is a Stage 6 tongue, and
 the scope refuses to pretend otherwise.
 
+*Amendment I (2026-11-30): STANDS UNCHANGED — Google voices neither Ge'ez nor its neighbour Amharic in Cloud TTS; the endpoint's Amharic is a neighbour, printed as a neighbour, and seats nothing. See §XVII.1.*
+
 ---
 
 ## IX. PLATE VII — ARMENIAN (Հայերեն)
@@ -496,6 +554,8 @@ ISO 9985 for modern.
 **Verdict: GREENFIELD — buildable later from created data,**
 one seat behind Ge'ez (which at least holds a labelled corpus)
 and one ahead of Coptic (which holds no G2P at all).
+
+*Amendment I (2026-11-30): STANDS, with the founder's claim's boundary printed — Google translates Armenian (`hy`) and, in every list checked 2026-11-30, voices it nowhere. See §XVII.1.*
 
 ---
 
@@ -539,6 +599,8 @@ is exact:** no G2P and no licenced corpus exist to start from.
 The road is charted (G2P first, on the one-to-one Sahidic
 correspondence); it is a Stage 6 tongue, behind even Ge'ez.
 
+*Amendment I (2026-11-30): STANDS UNCHANGED — Coptic is absent from every Google list checked 2026-11-30 (translation, endpoint, Cloud TTS alike); the G2P remains the first artefact. See §XVII.1.*
+
 ---
 
 ## XI. PLATE IX — GEORGIAN (ქართული)
@@ -576,6 +638,8 @@ scores and F0 reference, not a trainable voice), label, train.
 with the best *reference* library of any greenfield tongue:
 Erkomaishvili's seven hours tell the house exactly what
 Georgian singing is, even though they cannot be eaten as-is.
+
+*Amendment I (2026-11-30): STANDS, with the founder's claim's boundary printed — Google translates Georgian (`ka`) and, in every list checked 2026-11-30, voices it nowhere. See §XVII.1.*
 
 ---
 
@@ -628,6 +692,8 @@ est. 1–3 weeks of quota given the 4.32 h pool.
 phoneme-labelled corpus all stand; only the licence weather
 needs watching, and it is watched above in print.
 
+*Amendment I (2026-11-30): STANDS — Russian is voiced richly at Google (18 voices, §XVII.1) and needs no bootstrap; Church Slavonic remains absent from every Google list, as this plate's caveat implies. See §XVII.1.*
+
 ---
 
 ## XIII. PLATE XI — GLAGOLITIC (ⰳⰾⰰⰳⱁⰾⰻⱌⰰ)
@@ -672,6 +738,8 @@ of this plate: the script is served today by its sister
 script's voice, and its own voice waits on a ruling (the
 recension) before it waits on any work.
 
+*Amendment I (2026-11-30): STANDS UNCHANGED — a script, not a tongue; no Google list checked 2026-11-30 carries Glagolitic or its tongue under any name. See §XVII.1.*
+
 ---
 
 ## XIV. PLATE XII — KOREAN (한국어)
@@ -713,6 +781,8 @@ lab authors and to heta-tan for the relabel.
 the depth warning printed: if CSD's single singer and
 children's-song register do not suit a seat, the pool behind
 her is GTSinger's slice and then greenfield.
+
+*Amendment I (2026-11-30): STANDS — the real corpus carries this tongue; Google TTS (41 voices) is augmentation only here. See §XVII.6.*
 
 ---
 
@@ -836,6 +906,322 @@ the credit, always; the gate, never money where time will do.
   (the Nine at the plug point); `resonance/studio/diffsinger.py`
   (the plug as built); the DETROIT MUGETSU calibration record
   (90.38% → 99.52%).
+- Amendment I authorities (retrieved 2026-11-30): Google Cloud
+  Translation, *Language support* —
+  https://cloud.google.com/translate/docs/languages · Google
+  Cloud Text-to-Speech, *Supported voices and languages* (full
+  table parsed row by row) —
+  https://cloud.google.com/text-to-speech/docs/voices · Google
+  Cloud Text-to-Speech, *Pricing* (free tiers; the billing
+  fence) — https://cloud.google.com/text-to-speech/pricing ·
+  gTTS generated language list (UNOFFICIAL witness for the
+  consumer endpoint) —
+  https://github.com/pndurette/gTTS · House record: Stage 0
+  (Japanese), `voice-road/stage0-ja/CREDITS.md` and
+  `PROGRESS.md` (the Lem corpus's synthetic extension and its
+  exclusion, by licence, from the Stage 0 bank).
+
+---
+
+## XVII. AMENDMENT I — THE TTS BOOTSTRAP ROAD
+
+### XVII.1 The verification — Google's own lists, read this day
+
+Three of Google's published lists were read entire on
+**2026-11-30** (retrieval date), and the table below prints
+only what they state:
+
+- **Cloud Translation — Language support**
+  (https://cloud.google.com/translate/docs/languages): the
+  tongues Google Translate *translates*, NMT list and
+  Translation-LLM list both read.
+- **Cloud Text-to-Speech — Supported voices and languages**
+  (https://cloud.google.com/text-to-speech/docs/voices): the
+  full voices table, parsed row by row — counts, tiers and
+  genders below are the table's own, as it stood at retrieval.
+- **The consumer Translate endpoint's language set**, as
+  witnessed by the gTTS project's generated language list
+  (https://github.com/pndurette/gTTS, `gtts/langs.py` —
+  generated from the endpoint itself). This witness is
+  **UNOFFICIAL** — it is a community tool's record of an
+  undocumented endpoint, and §XVII.5 fences it as such. It is
+  printed because it is the only machine-readable record of
+  which tongues the Translate pronunciation endpoint actually
+  voices, and the founder's claim was about that endpoint.
+
+| Plate | Tongue | Translate translates | Endpoint pronounces (unofficial witness) | Cloud TTS voices |
+|---|---|---|---|---|
+| I | Greek | YES (`el`) | YES (`el`) | **32** — el-GR: 30 Chirp 3 HD, 1 Standard, 1 Wavenet; 16 F / 16 M |
+| II | Hebrew | YES (`he` / `iw`) | YES (`iw`) | **38** — he-IL: 30 Chirp 3 HD, 4 Standard, 4 Wavenet; 18 F / 20 M |
+| III | Arabic | YES (`ar`) | YES (`ar`) | **38** — ar-XA: 30 Chirp 3 HD, 4 Standard, 4 Wavenet; 18 F / 20 M |
+| IV | Latin | YES (`la`) | YES (`la`) | **NONE** — no Latin voice in the Cloud table |
+| V | Japanese | YES (`ja`) | YES (`ja`) | **41** — ja-JP: 30 Chirp 3 HD, 3 Neural2, 4 Standard, 4 Wavenet; 19 F / 22 M |
+| VI | Ge'ez | **NO** | **NO** | **NONE** |
+| VII | Armenian | YES (`hy`; LLM list marks it Experimental) | **NO** (`hy` absent) | **NONE** — no hy-AM in the table |
+| VIII | Coptic | **NO** | **NO** | **NONE** |
+| IX | Georgian | YES (`ka`) | **NO** (`ka` absent) | **NONE** — no ka-GE in the table |
+| X | Cyrillic (Russian) | YES (`ru`) | YES (`ru`) | **18** — ru-RU: 8 Chirp 3 HD, 5 Standard, 5 Wavenet; 10 F / 8 M |
+| XI | Glagolitic | **NO** | **NO** | **NONE** |
+| XII | Korean | YES (`ko`) | YES (`ko`) | **41** — ko-KR: 30 Chirp 3 HD, 3 Neural2, 4 Standard, 4 Wavenet; 20 F / 21 M |
+
+**Neighbours, printed as neighbours, never as coverage.**
+Amharic (`am`) — a living Ethiopic tongue, **not Ge'ez** —
+is translated by Google Translate (the LLM list marks it
+Experimental) and pronounced by the consumer endpoint (`am`
+stands in the witness list), but Cloud TTS carries **no
+Amharic voice either** (no am-ET row exists in the table).
+Tigrinya (`ti`) is likewise translated, and is likewise not
+Ge'ez. Ukrainian (`uk-UA`, 32 voices: 30 Chirp 3 HD, 1
+Standard, 1 Wavenet, 16 F / 16 M), Bulgarian and Serbian are
+Cyrillic-*script* neighbours of Plate X — Russian's own seat
+needs none of them, and **Church Slavonic stands in no Google
+list under any name**, exactly as §XII's approximation caveat
+implies. Glagolitic's absence is of the same kind as §XIII
+found everywhere else: it is a script, and its tongue is
+carried by no speech stack checked.
+
+**The founder's claim, weighed at its coordinates.** TRUE,
+and load-bearing, for **Greek, Hebrew, Arabic** — three
+tongues this scope printed greenfield-adjacent or greenfield,
+each voiced by 32–38 Cloud voices today. TRUE for Japanese,
+Korean and Russian, which need it least. TRUE at the consumer
+endpoint only for **Latin**. NOT TRUE for **Armenian and
+Georgian** — Google translates both and, in every list checked
+this day, voices neither; their greenfield verdicts stand
+with this boundary printed beside them. NOT TRUE for Ge'ez,
+Coptic, or Glagolitic, where nothing at Google carries the
+tongue at all. A claim that is true at six coordinates and
+false at five is not nonsense and is not gospel; it is a map,
+and §XVII.2 builds only where the map shows road.
+
+### XVII.2 The road, specified
+
+For each tongue the verification serves with Cloud TTS voices
+— **Greek, Hebrew, Arabic** as new seats; Japanese, Korean,
+Russian as augmentation only (their real corpora already
+carry them) — the bootstrap road is four passes:
+
+1. **SYNTHESIZE.** A phoneme-balanced reclist for the tongue
+   — the same reclists §§III–V and XI already name as the
+   created-data road's first artefact, their texts drawn from
+   the quarries those sections cite (for Hebrew, the Shironet
+   lyric index and Phonikud's phoneme record; for Arabic, the
+   MSA register the G2P tools stand on; for Greek, OGSD's own
+   phoneset sentences) — is rendered by **one** chosen Cloud
+   TTS voice, at the API's published controls (speaking rate,
+   pitch shift), in repeated takes. One voice, because a bank
+   is one singer; the table's depth (38 voices for Hebrew and
+   Arabic) is a casting bench, not a choir.
+2. **ALIGN.** The synthesized audio is phoneme-aligned: the
+   label sequence comes from the house dictionary work
+   (Stage 5's `dsdict` builds — Phonikud for Hebrew, the open
+   G2P tools for Arabic, OGSD's phoneset for Greek), and
+   durations are fitted to the audio on the DiffSinger
+   binarizer's own road — the same pipeline Stage 0 proved
+   end-to-end on CPU. Synthetic audio is *easier* to align
+   than field audio, not harder: it is dry, single-voice, and
+   noise-free by construction.
+3. **PITCH-WORK.** Speech prosody is stripped and sung
+   contours are imposed: F0 is extracted (RMVPE, the house
+   road), flattened to the reclist's target melodies, and the
+   takes are pitch-shifted onto those contours, so the corpus
+   the fine-tune eats is *singing-shaped* — sustained vowels
+   on held pitches — and not merely speech that happens to be
+   labelled. Where a tongue holds an F0 reference library
+   (Erkomaishvili for Georgian — a tongue this road cannot
+   serve; OGSD's real singing for Greek), the contours are
+   drawn from real singing, not invented.
+4. **FINE-TUNE.** The synthetic corpus fine-tunes a community
+   checkpoint exactly as §§VII and XIV fine-tune on real
+   corpora — Kaggle quota, the scope's own settings — and the
+   resulting bank is seated beside the real-data road, not
+   over it. **Every artefact of this road is marked
+   SYNTHETIC-BOOTSTRAPPED on its face, permanently** — the
+   credit rule applied to ourselves (§XVII.5).
+
+**Time prices** (DERIVED desk estimates, labelled as such;
+money price $0 under the fences of §XVII.5): synthesis of a
+27–60 minute corpus is roughly 150k–400k characters of reclist
+text with repeats — inside one month of the published free
+tiers (§XVII.5) and hours of wall-clock; alignment, desk
+hours-to-days per tongue (synthetic audio aligns fast);
+pitch-working, desk days (scripted on the house's pitch
+seats); fine-tune, the scope's standing estimate of 1–2 weeks
+of Kaggle quota. **Per tongue, end to end: an estimated 2–4
+weeks of mixed desk and quota time to a first bootstrapped
+bank** — against the recorded-corpus road's seasons, and
+against its one unpriceable input, a singer.
+
+### XVII.3 The quality ceiling, printed, not hidden
+
+**TTS speaks; it does not sing.** The road's ceiling is stated
+before its promise, in four bounds:
+
+- The seed is a *speech* voice. Its vowels are spoken vowels;
+  sustained phonation, chant register, and a singer's breath
+  are not in it. Pitch-working imposes contour, not
+  musicianship.
+- What the fine-tune can honestly learn from synthetic takes
+  is the tongue's **phonetics in one consistent timbre** —
+  correct phonemes, correct durations, a singable shape.
+  What it cannot learn is what no take contains: a native
+  singer's sung colour. A bootstrapped bank will sound like
+  what it is — a clear, correctly-pronouncing, speech-derived
+  scaffold voice.
+- Its honest offices, in order: **(a)** a *seat-warmer bank*
+  — the tongue sings in the repertoire, marked synthetic,
+  until a recorded corpus replaces it; **(b)** a *validation
+  target* — the Stage 5 dictionaries and phonemizers can be
+  sworn against synthesized audio years before a singer is
+  recorded; **(c)** *augmentation* — synthetic takes mixed
+  under real data where real data exists (the Lem pattern,
+  §XVII.4), never passed off as it.
+- It **never replaces the recorded-corpus road.** §§IV, V, IX
+  and XI's created-data roads stand entire beside it; the
+  bootstrap is the bridge to them, not their substitute, and
+  any seat a bootstrapped bank warms is yielded to a recorded
+  bank the day one exists.
+
+### XVII.4 The precedent in the house's own record — the Lem corpus
+
+Synthetic singing data is not a stranger this amendment
+smuggles in; the house has already handled it, by name, under
+licence. The **Lem Singing Corpus** (wik_wav, CC BY 4.0) —
+Stage 0's own training pool — **itself ships a synthetic
+extension, licensed CC BY-NC-SA 4.0** (Stage 0 record:
+`voice-road/stage0-ja/CREDITS.md` and `PROGRESS.md`). Stage
+0's prep script carries a `synthetic` flag on every take and
+**excluded the synthetic takes from the Stage 0 bank** — for
+licence weather (the extension's NC-SA against the bank's
+commercial seat), not from any doctrine that synthetic data
+is unclean. The precedent read plainly: in this ecosystem a
+respected open corpus names its synthetic component, licences
+it separately, and ships it beside the recorded takes; and
+the house's own pipeline already sorts synthetic from
+recorded as a first-class, printed category. The bootstrap
+road follows that exact discipline — synthetic, named,
+licensed, marked — at corpus scale.
+
+### XVII.5 The fences
+
+- **The official API is behind his hand, and behind billing.**
+  Cloud Text-to-Speech is a Google Cloud API: it requires a
+  Google Cloud account, and Google's pricing page states in
+  so many words that **billing must be enabled to use
+  Text-to-Speech, and usage beyond the free characters is
+  charged automatically**. The account, the terms, the
+  billing enrolment, and every click-agree are **his hand
+  alone**, under the standing signing rule — no click-agree
+  is ever made for him, and the desk does not open Cloud
+  accounts. A billing-enabled account is a risk surface that
+  exists even at $0 usage; the founder accepts or declines it
+  with his own hand, and this road does not start until he
+  does.
+- **The free tiers, as published** (Cloud Text-to-Speech
+  pricing, retrieved 2026-11-30 —
+  https://cloud.google.com/text-to-speech/pricing): Standard
+  voices, **0–4 million characters per month free**; WaveNet
+  voices, **0–4 million characters per month free**; Neural2,
+  Chirp 3 HD and Studio voices, **0–1 million characters per
+  month free** each. The $0 constraint therefore reads
+  precisely: synthesis stays inside the free character tiers,
+  usage is metered as it runs, and **the moment a tier would
+  be exceeded, the road stops rather than bills** — a stopped
+  month resumes at the next month's quota, in the Kaggle
+  pattern of §II.
+- **The consumer endpoint is UNOFFICIAL, and is fenced as
+  such.** The endpoint the gTTS tool speaks to is not a
+  published API. Automating it sits against Google
+  Translate's terms of use; it is rate-limited, it is
+  CAPTCHA-gated under load, and it changes or breaks without
+  notice. This amendment uses its language list as a
+  *witness* for coverage (Latin's only Google voice lives
+  there) and seats **no automation on it**. What the founder
+  does by hand in his own Translate app is his; a pipeline
+  built on an undocumented endpoint is a house built on
+  another man's land without a deed, and the desk does not
+  build it. **Consequence, printed:** Latin's bootstrap road
+  is fenced to that endpoint, and is therefore **not seated
+  as a stage** — Latin's roads remain Chiaki (performance,
+  §VI) and the recorded chant corpus (training, §VI), entire.
+- **Fair use and credit, applied to generated corpora.** The
+  founder's stand governs: the *ability* of the instrument is
+  used, not another's work — a TTS voice is Google's
+  synthetic instrument, no person is cloned, no singer is
+  impersonated, and no recording of any human is taken.
+  Every corpus this road generates is credited on its face —
+  *"Synthesized with Google Cloud Text-to-Speech, voice
+  [voice name], [date]"* — and marked synthetic in every
+  artefact downstream, under the house credit rule. Where
+  the API's own terms, as his account accepts them, speak to
+  output use, those terms govern the artefact; the desk
+  prints this fence rather than presuming the answer.
+
+### XVII.6 The staged order, as amended
+
+§XV stands, with these seats added beside it — nothing
+renumbered, nothing struck:
+
+- **Stage 3 (Greek) gains a parallel scaffold seat.** Before
+  and beside the OGSD fine-tune, a TTS-bootstrapped Greek
+  scaffold (32 voices stand ready) validates the house
+  dictionary against synthesized audio. The OGSD road —
+  corpus, licence, A-MAIN's credit — is unchanged and
+  remains the stage's deliverable; the scaffold is its
+  rehearsal, marked synthetic.
+- **NEW — Stage 5.5, THE BOOTSTRAP SEAT** (after Stage 5's
+  dictionaries, before Stage 6's deep field). Deliverables:
+  **Hebrew** and **Arabic** SYNTHETIC-BOOTSTRAPPED banks —
+  the two greenfield verdicts this amendment most changes —
+  each built on its Stage 5 dictionary, each marked
+  synthetic on its face, each yielding its seat to a
+  recorded-corpus bank when one exists. *Time:* est. 2–4
+  weeks of mixed desk and quota time per tongue (§XVII.2),
+  gated on his hand opening the Cloud account (§XVII.5).
+  *Reasoning:* these are the tongues where the desk printed
+  "no data at any price" and the founder answered with a
+  road that makes data; the seat is placed after the
+  dictionaries because the road eats dictionaries, and
+  before the deep field because it is shallower water.
+- **Latin:** no new seat (fenced, §XVII.5). Stage 4 stands.
+- **Armenian, Georgian:** no seat — verified unserved
+  (§XVII.1). Their Stage 5 / Stage 6 roads stand entire,
+  with the boundary of the founder's claim printed beside
+  their verdicts.
+- **Ge'ez, Coptic, Glagolitic:** untouched by this
+  amendment. The deep field keeps its order, and Amharic's
+  endpoint voice seats nothing for Ge'ez — a neighbour is
+  not a road.
+- **Japanese, Korean, Russian:** augmentation only, at the
+  desk's discretion within their stages; no stage changes.
+
+**Dispositions, gathered** (each also printed beside its
+plate's verdict): Greek — STANDS, scaffold seat added.
+Hebrew — AMENDED BESIDE: created-data road stands, bootstrap
+road seated at Stage 5.5. Arabic — AMENDED BESIDE, the same.
+Latin — STANDS, boundary printed, bootstrap fenced unseated.
+Japanese — STANDS. Ge'ez — STANDS UNCHANGED. Armenian —
+STANDS, boundary printed. Coptic — STANDS UNCHANGED.
+Georgian — STANDS, boundary printed. Cyrillic — STANDS.
+Glagolitic — STANDS UNCHANGED. Korean — STANDS.
+
+*Notes — the traditions at the table, for this amendment:*
+*Law* — the difference between a published API and an
+undocumented endpoint is the difference between a deed and a
+customary path across a field: both are walked, only one is
+built on; §XVII.5's fence is that distinction kept. *The
+classical source* — Latin, the tongue Google translates and
+its Cloud will not voice, stands as this amendment's emblem:
+coverage is a list, not a reputation, and every tongue in
+§XVII.1 was checked against the list itself. *The oral
+tradition of this house* — the founder's correcting line of
+2026-11-30 stands at this amendment's head, as his correcting
+question of 2026-11-29 stands at the scope's: the desk's
+surveys are instruments, and an instrument that cannot be
+corrected by the hand that commissioned it is not an
+instrument but an idol. Twice corrected in two days, twice in
+the open, marked and never vanished — that is the method
+working, and it is printed here so the record shows it.
 
 ---
 
