@@ -225,7 +225,7 @@ program. Three stills (opening / mid / bloom) and the Grok
 register exhibit receipted beside it
 (`EXHIBIT-grok-sphere.jpg`, SHA-256 64235c14…, byte-identical
 with his upload — a picture, not a mechanism, per the rails).
-The render stands UNSTAMPED, as every visualizer render does.
+The render stands UNSTAMPED, as every visualizer render does. — **Disposition updated 2026-12-01 under the founder's sealing word** ("Proof it and Seal it. Then it has been dealt.", 11:14 EST): the independent proof passed 17/17 verified, and the render and the stage stand **SEALED BY THE FOUNDER'S WORD**; the seal's instrument is `docs/THE-PHONE-ROAD-STAGE-C-SEAL.md` + its MAGVS PDF (the ledger holds no kind for a render or an APK, none was invented, and the ledger stands untouched). The original sentence stands above, marked, not vanished.
 
 **The artifact** — `Resonantia-Player-v0.4-stageC.apk`,
 **1,667,750 bytes**, SHA-256
