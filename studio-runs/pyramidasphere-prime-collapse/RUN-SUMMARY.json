@@ -1,0 +1,85 @@
+{
+  "scene": "pyramidasphere-prime-collapse",
+  "title": "LEX STELLARRVM PYRAMIDASPERE PRIME COLLAPSE -- THE VENUS ROSE",
+  "data_sources": {
+    "prime_plot": "the Spiral Prime Reel (Charthaus, 2026-11-30) -- primes at (p, p rad); its published registers recomputed in-house",
+    "reel_url": "https://facebook.com/reel/1840450597397428/",
+    "rose": "Venus geocentric trace, circular coplanar model, standard elements (printed)"
+  },
+  "prime_bound": 2000,
+  "prime_count": 303,
+  "arm_registers": {
+    "close": {
+      "radians": 44,
+      "turns_residual_rad": 0.017702849742896376,
+      "eligible": 20,
+      "totient": 20
+    },
+    "far": {
+      "radians": 710,
+      "turns_residual_rad": 6.028870677710074e-05,
+      "eligible": 280,
+      "totient": 280
+    }
+  },
+  "venus_rose": {
+    "model": "circular coplanar relative orbit",
+    "venus_period_d": 224.701,
+    "earth_period_d": 365.256,
+    "venus_axis_au": 0.723332,
+    "synodic_period_d": 583.9236,
+    "cycles": 5,
+    "petals_counted": 5,
+    "conjunction_step_deg": -144.479,
+    "five_cycles_d": 2919.62,
+    "eight_earth_years_d": 2922.05,
+    "thirteen_venus_years_d": 2921.11
+  },
+  "morph_law": "s = t^2(3-2t); theta walks the shortest turn by s; screen radius, centre height and squash lerp by s; endpoints exact",
+  "frames": 900,
+  "card_frames": 60,
+  "collapse_frames": 720,
+  "hold_frames": 120,
+  "fps": 30,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 30.0,
+  "node_count_drawn": 31,
+  "sphere_seat": {
+    "cx": 640.0,
+    "cy": 403.20000000000005,
+    "r": 190.8
+  },
+  "abc_face_used": true,
+  "master_face_used": true,
+  "audio": "none -- a computed morph; no source master exists to copy and no rung is claimed",
+  "mp4_profile": "resonance/studio/mp4profile.py video tail (libx264, yuv420p, CRF 18, +faststart)",
+  "stills": {
+    "still-floor": "/home/hatch/workspace/resonance/studio-runs/pyramidasphere-prime-collapse/still-floor.png",
+    "still-collapse": "/home/hatch/workspace/resonance/studio-runs/pyramidasphere-prime-collapse/still-collapse.png",
+    "still-rose": "/home/hatch/workspace/resonance/studio-runs/pyramidasphere-prime-collapse/still-rose.png"
+  },
+  "proof": "UNSTAMPED -- no ledger kind covers a visualizer render; the ledger is untouched",
+  "wall_time_s": 18.02,
+  "output_probe": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "format": {
+      "duration": "30.000000",
+      "size": "2954230"
+    }
+  },
+  "output_duration_delta_vs_nominal_s": 0.0,
+  "frame_variance_6s_vs_26s": {
+    "mean_abs_diff_per_channel": 2.0225,
+    "pct_pixels_materially_changed": 2.04
+  },
+  "driver_wall_time_s": 19.45
+}
