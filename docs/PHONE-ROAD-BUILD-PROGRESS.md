@@ -69,3 +69,43 @@ phone, and every delivery says so.
 
 *(This ledger is updated at every stage boundary, with commit hashes,
 APK hashes, and the delivery links, as the stages land.)*
+
+---
+
+## 2026-12-01 — THE OWNER'S INSTALL ROAD (repository advancement)
+
+*Appended 2026-12-01, marked, nothing struck, nothing vanished.
+The stages above stand exactly as they stood.*
+
+The owner's install road has matured into the repository. The
+production installer — v2, set-once and self-rewriting: pair via
+`adb` over wireless debugging, install the newest
+`Resonantia-Player-*.apk` in `/sdcard/Download`, prove it on the
+device via `pm`/`dumpsys`, then rewrite itself into UPDATE mode
+(`sed` to a temp file + atomic `mv`, connect port baked in) —
+now stands at `android/installer/install-resonantia-player.sh`
+as its source of record, beside `android/PLAYER-BUILD.md` and
+the player build it serves. The phone copy continues to live in
+`/sdcard/Download`; that is its running seat, not its home. A
+`README.md` in the same folder prints the justification for the
+seat, in house style.
+
+Beside it stands its simulation battery,
+`android/installer/test_installer_sim.sh`: stub `adb`/`pkg`
+shims first on `PATH`, a per-scenario sandbox, the installer's
+`/sdcard/Download` paths redirected by `sed` on a test copy
+only (the production script is never edited for the test).
+Six scenarios, each asserted — S1 setup end-to-end (pair →
+connect → install → `PROVEN ON DEVICE` → rewrite to
+`MODE="UPDATE"` with the port baked in) · S2 update flow on the
+rewritten script, already connected, no pairing prompts
+consumed · S3 port-change re-bake · S4 missing APK (exit 1,
+NOT FOUND) · S5 failed pairing (exit 1, no rewrite) · S6 proof
+failure (package does not stand, exit 1, no rewrite).
+
+**Battery result: SIMULATION BATTERY: 6/6 PASS, 0 FAIL.**
+
+The battery swears the script's logic at the bench. It is not a
+device install: **the live install-and-play on the founder's
+A16 remains the founder's gate, unchanged** — as it stands for
+Stages A–C above, so it stands for the road that carries them.
