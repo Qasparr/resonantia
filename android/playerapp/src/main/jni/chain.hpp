@@ -43,6 +43,7 @@
 #include <mutex>
 
 #include "eq.hpp"
+#include "viztap.hpp"
 #include <vector>
 
 namespace resplayer {
@@ -68,6 +69,14 @@ struct Chain {
     float peak = 0.0f;                    // loudest post-chain |sample|
     int sampleRate = 48000;
 
+    /* ---- Stage C: the analysis tap's seat ----
+     * The tap (viztap.hpp) reads each processed block on its way
+     * out — the seat this header named at Stage A — and publishes
+     * the three folds' dBFS for the visualizer. It reads the
+     * chain's own rate, so a track at another rate is weighed on
+     * its own axis. */
+    viztap::Tap tap;
+
     Chain() : ring(2 * (size_t)kCapacityFrames, 0.0f) {}
 
     void reset() {
@@ -75,7 +84,12 @@ struct Chain {
         underruns.store(0); dropped.store(0);
         peak = 0.0f;
         std::fill(ring.begin(), ring.end(), 0.0f);
+        tap.sampleRate = sampleRate;
+        tap.reset();
     }
+
+    /* The visualizer's door: the latest fold weighing. */
+    viztap::Bands bands() const { return tap.bands(); }
 
     uint64_t available() const {
         return pushed.load() - pulled.load();
@@ -222,6 +236,9 @@ struct Chain {
             float a = out[i] < 0 ? -out[i] : out[i];
             if (a > peak) { peak = a; }
         }
+        /* Stage C: the tap reads the processed block — read-only;
+         * the samples that leave are the samples that entered. */
+        tap.feed(out, frames);
         return real;
     }
 

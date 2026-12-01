@@ -1,0 +1,38 @@
+{
+  "scene": "player-visualizer-demo",
+  "source": "studio-runs/step0-sworn-pass/preview.mp3",
+  "source_rate": 48000,
+  "frames": 402,
+  "fps": 30,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_measured_s": 13.4,
+  "s_range": [
+    0.0,
+    0.7491
+  ],
+  "audio_mode": "copy",
+  "audio": "the master's own stream under pyramidasphere's ladder (copy first; AAC 320,000 bps the fallback)",
+  "law": "viztap weighing (4096 Hann, hop 2048, strongest bin) -> VisualizerLaw (program mean -> collapse; HIGH -> bloom; MID -> light; LOW -> flow)",
+  "stills": {
+    "still-opening": {
+      "frame": 0,
+      "s": 0.0,
+      "path": "studio-runs/player-visualizer-demo/still-opening.png"
+    },
+    "still-bloom": {
+      "frame": 179,
+      "s": 0.7490643114927726,
+      "path": "studio-runs/player-visualizer-demo/still-bloom.png"
+    },
+    "still-mid": {
+      "frame": 101,
+      "s": 0.5017723663433642,
+      "path": "studio-runs/player-visualizer-demo/still-mid.png"
+    }
+  },
+  "proof": "UNSTAMPED -- no ledger kind covers a visualizer render; the ledger is untouched",
+  "wall_time_s": 13.91
+}

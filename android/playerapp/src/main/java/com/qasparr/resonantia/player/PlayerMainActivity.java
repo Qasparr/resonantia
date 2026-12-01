@@ -105,6 +105,15 @@ public final class PlayerMainActivity extends Activity
     private ArrayAdapter<Entry> queueAdapter;
     private int currentIndex = -1;
 
+    // Stage C seats: the visualizer — the sphere view and its
+    // mapping law. The law is an activity field so a theme
+    // rebuild (which re-strikes the face) never resets the
+    // figure's state.
+    private SphereVisualizerView vizView;
+    private VisualizerLaw vizLaw;
+    private Button vizButton;
+    private boolean vizOn = true;
+
     // Stage B seats: the EQ surface — pole, pole gain, tilt.
     private Button eqButton;
     private SeekBar poleBar, gainBar, tiltBar;
@@ -143,10 +152,44 @@ public final class PlayerMainActivity extends Activity
         super.onCreate(savedInstanceState);
         engine = new PlaybackEngine(this, this);
         loadThemes();
+        seatVizLaw();
         buildUi();
         applyThemeToUi();
         restoreLibrary();
         ui.post(poll);
+    }
+
+    /** Stage C: seat the mapping law under the standing theme's
+     *  visualizer table (floor/ceiling dB, attack, release, peak
+     *  hold — read from the table, the printed fallbacks the
+     *  shipped MAGVS values). The splash's hand-off (the
+     *  founder's addition) births the law AT THE ROSE; a direct
+     *  seat births it at the floor. */
+    private void seatVizLaw() {
+        double floorDb = -80.0, ceilingDb = 0.0;
+        double attack = 1.0, release = 0.82;
+        int peakHold = 18;
+        if (theme != null) {
+            floorDb = theme.numberToken("visualizer", "floorDb", floorDb);
+            ceilingDb = theme.numberToken("visualizer", "ceilingDb",
+                    ceilingDb);
+            attack = theme.numberToken("visualizer", "smoothing.attack",
+                    attack);
+            release = theme.numberToken("visualizer", "smoothing.release",
+                    release);
+            peakHold = (int) theme.numberToken("visualizer",
+                    "peakHoldFrames", peakHold);
+        }
+        boolean fromRose = getIntent() != null && getIntent()
+                .getBooleanExtra(SplashActivity.EXTRA_FROM_ROSE, false);
+        vizLaw = new VisualizerLaw(floorDb, ceilingDb, attack, release,
+                peakHold, fromRose);
+        pendingReadout.add("visualizer law seated: floor " + floorDb
+                + " dB, ceiling " + ceilingDb + " dB, attack " + attack
+                + ", release " + release + ", peak hold " + peakHold
+                + (fromRose
+                        ? " — born AT THE ROSE (the splash hand-off)"
+                        : " — born at the floor"));
     }
 
     // ---------------- themes ----------------
@@ -279,6 +322,19 @@ public final class PlayerMainActivity extends Activity
         metaText = label("", 12, colour("text.dim", 0xFF9A86B8));
         root.addView(metaText);
 
+        // Stage C: the visualizer — the prime-collapse sphere,
+        // live during playback. A mode, not a must (the scope's
+        // law): VIZ seats and lifts it; the audio never waits.
+        vizView = new SphereVisualizerView(this);
+        if (houseFace != null) { vizView.setFace(houseFace); }
+        vizView.seatLaw(vizLaw);
+        int vizHeight = (int) (330 * getResources()
+                .getDisplayMetrics().density);
+        root.addView(vizView, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, vizHeight));
+        vizView.setVisibility(vizOn ? View.VISIBLE : View.GONE);
+        if (vizOn) { vizView.runLive(); }
+
         seekBar = new SeekBar(this);
         seekBar.setMax(1000);
         seekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
@@ -366,6 +422,19 @@ public final class PlayerMainActivity extends Activity
             readout("EQ " + (eqOn ? "seated" : "lifted — the chain runs dry"));
         });
         eqRow.addView(eqButton, tp);
+        vizButton = transportButton(vizOn ? "VIZ ON" : "VIZ OFF");
+        vizButton.setOnClickListener(v -> {
+            vizOn = !vizOn;
+            vizButton.setText(vizOn ? "VIZ ON" : "VIZ OFF");
+            if (vizView != null) {
+                vizView.setVisibility(vizOn ? View.VISIBLE : View.GONE);
+                if (vizOn) { vizView.runLive(); } else { vizView.stopLoop(); }
+            }
+            readout("visualizer " + (vizOn
+                    ? "seated — the sphere stands over the queue"
+                    : "lifted — the player runs dark, audio untouched"));
+        });
+        eqRow.addView(vizButton, tp);
         root.addView(eqRow);
         poleBar = eqSlider(0, 1000, 514);  // log seat of 666.5 Hz
         gainBar = eqSlider(0, 240, 120);
@@ -965,8 +1034,21 @@ public final class PlayerMainActivity extends Activity
     }
 
     @Override
+    protected void onPause() {
+        super.onPause();
+        if (vizView != null) { vizView.stopLoop(); }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (vizView != null && vizOn) { vizView.runLive(); }
+    }
+
+    @Override
     protected void onDestroy() {
         super.onDestroy();
+        if (vizView != null) { vizView.stopLoop(); }
         engine.stop();
         ui.removeCallbacks(poll);
     }

@@ -51,6 +51,12 @@ public final class NativeChain {
     /** Frames waiting in the ring (pushed − pulled) — the decode
      *  thread's throttle reads it so the ring never overruns. */
     public static native long availableFrames();
+    /** The analysis tap's latest weighing (Stage C): {lowDb,
+     *  midDb, highDb, frame} — the three folds in dBFS from the
+     *  player's own processed stream (viztap.hpp; no permission,
+     *  no system Visualizer API), frame counting weighings so the
+     *  reader can tell fresh from stale. */
+    public static native float[] bands();
     /** "pushed=… pulled=… underruns=… dropped=… peak=…" — the chain's
      *  own counters, formatted on the native side. */
     public static native String stats();

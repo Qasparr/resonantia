@@ -167,3 +167,81 @@ awaiting his tap. Release and announcements ride with it.
 **Boundaries** — the sworn band is 44.1/48 kHz; lower rates run
 the same law outside the proof. The founder's ear is the gate,
 as ever: the machine swears the response, not the sound.
+
+---
+
+## Stage C — the visualizer + the splash (1 December 2026)
+
+*The founder's order (10:42 EST): "I want a visualizer for it
+to use during media player use" — "it" the prime-collapse
+figure struck that morning — and his addition (10:43 EST):
+"Also the full cycle to be the splash screen that animates
+boot." The full record stands in
+`docs/THE-PHONE-ROAD-STAGE-C-REPORT.md`; this is the ledger
+form.*
+
+**What landed**
+
+| File | What it is |
+|---|---|
+| `src/main/jni/viztap.hpp` | The analysis tap, seated where the Stage A chain header named it: `processInPlace()` → the tap → out. It reads the processed block (read-only) into a 4096-sample mono history and weighs it every 2048 samples — Hann window, an iterative radix-2 FFT struck in the header, coherent gain divided out, the three folds (LOW 30–240 / MID 240–1920 / HIGH 1920–15360 Hz) by their **strongest bin** (the scope §VI law), published as dBFS atomics with a frame counter. **The permission decision, printed:** the system Visualizer API demands RECORD_AUDIO; the house does not take it. The tap analyses only the player's own decoded stream — zero manifest permissions, as ever. |
+| `src/main/java/.../PrimeRoseFigure.java` | The figure, ported line-for-line from `resonance/studio/primecollapse.py`'s pure core — sieve, the reel's registers, the Venus rose from its orbital elements, the pairing, the morph law, the layout, the 31-node frame with its watch numerals. Pure Java; the host battery holds it against the studio's sworn numbers. |
+| `.../VisualizerLaw.java` | THE MAPPING LAW, stated entire in its header: folds normalised on the theme table's dB law (−80 → 0); program energy = the folds' mean under the one dBFS reference; **collapse ← program energy · bloom ← HIGH · stream light ← MID · flow drive ← LOW**; smoothing by the table's attack 1.0 / peak hold 18 / release 0.82, with the snap that makes endpoints seats. Can be **born at the rose** — the splash hand-off seat. |
+| `.../SphereVisualizerView.java` | The Canvas view, two drivings of one figure: LIVE (a ~30 fps loop reading `NativeChain.bands()`, the view's own thread — audio never waits) and SPLASH (SplashCycle's timing). The field drawn as **streams** — the Grok register translated: trails behind each point along its morph path, turned by the flow phase × path distance (zero at the floor, so the floor state is the sworn field entire). Bloom is light, never geometry. The static layer (frame, lattice tile register, green field, gold rim) is struck once per size into a bitmap, the studio tile's road. |
+| `.../SplashCycle.java` + `.../SplashActivity.java` | The boot splash: the launcher activity animates **the full cycle** — 3.6 s (0.5 s the field stands, 2.4 s the collapse, 0.7 s the rose stands) — then hands off to the player with the law born at the rose. A tap shortens the road, never the destination. The player activity is no longer exported; the splash is its only door. |
+| `.../PlayerMainActivity.java` (C wiring) | The view seated over the queue under a VIZ ON/OFF hand; the law seated from the standing theme's visualizer table at onCreate and kept across theme rebuilds; the loop stops on pause, resumes on resume. |
+| `resonance/studio/playerviz.py` | The bench mirror + demo driver: viztap's weighing and the law ported to the studio, driving primecollapse's own painter with a house master. Battery `tests/test_studio_playerviz.py`. |
+
+**Host proofs (run before the strike)**
+
+- Tap battery (`host/viz_host_test.cpp`): **10 checks,
+  0 failures** — silence weighs exactly −120.0 on all folds;
+  planted 100 / 1000 / 8000 Hz tones at 0.5 read −7.26 /
+  −6.65 / −6.65 dB in their own folds and stay under −35 dB
+  in the others; a three-tone program lights all three folds
+  at ~−12.7 dB; the stereo roundtrip stays bit-exact with the
+  tap live; reset returns the floor.
+- Figure + law + cycle battery (`host/VizLawHostTest.java`):
+  **22 checks, 0 failures** — 303 primes; φ(44) = 20 and
+  φ(710) = 280 by both roads; residuals +0.017703 /
+  +0.0000603 rad; synodic 583.9236 d; step −144.479°; petals
+  counted 5; 31 nodes; morph endpoints exact (worst 0.0 at
+  t = 0, 2.7e-11 at t = 1); the figure inside the sphere's
+  disc at every sworn t (worst 211.93 of 222.60 px); silence
+  → the exact floor; full drive → the bloomed rose in one
+  weighing; the peak holds 18 weighings, then falls to the
+  exact floor; a rose-born law starts at s = 1 and settles
+  under silence; the shipped MAGVS table's constants are the
+  law's defaults.
+- Unregressed: chain battery **10/10**, EQ battery **6/6**,
+  studio primecollapse battery **21/21**, the mirror's own
+  studio battery **10/10**.
+
+**The demo** — `studio-runs/player-visualizer-demo/`: the
+Step 0 sworn master's preview driving the mirror: 402 frames,
+13.4 s measured, the master's own stream copied (the ladder's
+first rung), the collapse state ranging 0.000 → 0.749 with the
+program. Three stills (opening / mid / bloom) and the Grok
+register exhibit receipted beside it
+(`EXHIBIT-grok-sphere.jpg`, SHA-256 64235c14…, byte-identical
+with his upload — a picture, not a mechanism, per the rails).
+The render stands UNSTAMPED, as every visualizer render does.
+
+**The artifact** — `Resonantia-Player-v0.4-stageC.apk`,
+**1,667,750 bytes**, SHA-256
+`f2e3313efead41ebc3bbce02eb982a472a0a4c74d3524b0afdff5c97f0bdf391`,
+versionCode 4 — carries A + A2 + B + C in one strike and
+**supersedes the held v0.3-stageB** (whose file stands in
+`~/workspace/your_files/`, marked, not vanished). Badging:
+launchable activity `SplashActivity`; **no uses-permission
+lines**; the library exports eleven JNI entries (the ten of
+Stage B plus `bands`).
+
+**Boundaries** — no device or emulator exists on this box:
+install-and-play is the founder's gate on his A16, and the
+visualizer's beauty is his eye's, as the scope leaves it. The
+phone's green-field grid is coarser than the studio tile's
+(step r/12 both, fewer pixels to spend) — the register is the
+same, the grain is the phone's. The splash's first frame rides
+the platform's starting window until the view draws; the cycle
+itself is the view's, entire.

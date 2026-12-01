@@ -32,13 +32,21 @@
     <application
         android:label="Resonantia Player — MAGVS"
         android:extractNativeLibs="true">
+        <!-- Stage C (the founder's addition, 2026-12-01): the
+             launcher is the splash — the full cycle animated at
+             boot — which hands off to the player from the rose
+             state. The player activity itself is not exported;
+             the splash is its only door. Still zero permissions. -->
         <activity
-            android:name=".PlayerMainActivity"
+            android:name=".SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".PlayerMainActivity"
+            android:exported="false" />
     </application>
 </manifest>

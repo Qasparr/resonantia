@@ -99,6 +99,25 @@ Java_com_qasparr_resonantia_player_NativeChain_setEq(
     g_chain.setEq(coeffs, enabled == JNI_TRUE);
 }
 
+/* Stage C: the analysis tap's latest weighing — {lowDb, midDb,
+ * highDb, frame} as floats (the frame count rides as a float; it
+ * is exact to 2^24 weighings, ~8 days of continuous play, and the
+ * reader only compares it for freshness). */
+JNIEXPORT jfloatArray JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_bands(
+        JNIEnv* env, jclass /*cls*/) {
+    viztap::Bands b = g_chain.bands();
+    jfloat out[4];
+    out[0] = b.db[viztap::LOW];
+    out[1] = b.db[viztap::MID];
+    out[2] = b.db[viztap::HIGH];
+    out[3] = (jfloat)b.frame;
+    jfloatArray arr = env->NewFloatArray(4);
+    if (arr == nullptr) { return nullptr; }
+    env->SetFloatArrayRegion(arr, 0, 4, out);
+    return arr;
+}
+
 JNIEXPORT jstring JNICALL
 Java_com_qasparr_resonantia_player_NativeChain_stats(
         JNIEnv* env, jclass /*cls*/) {
