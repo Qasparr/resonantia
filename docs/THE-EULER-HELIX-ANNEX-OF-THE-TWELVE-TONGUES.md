@@ -264,6 +264,25 @@ It does not re-verdict the base audit: E1–E5 and H1–H2 stand as struck there
 
 **Colophon.** This annex was generated at the desk under the founder's commission of 2026-12-01 17:55 EST, in the Teacher's Edition format: header and Flagpole as seated, Roman sections, Wells inserts, reasoning inline with every assignment, tier labels on everything, dispositions marked never vanished (the two build corrections stand at §III), the four-element content test at §IX. Set entire in the Lex Stellarrvm Familia — the Family-66 master face for the body, and the Familia's own tongue members for the words of §IV, routed by script in the builder, composition printed honestly: supplementary faces are renamed copies under the one family name, per the founder's font directive. Font audit, struck before the build (fontTools over all fourteen Familia members): the annex spends 245 non-ASCII codepoints, and every one is held by the member its script routes to — 0 missing, no silent glyph drops; the kanji glosses ride the Japanese member and the Hangul compatibility jamo the Korean member, as their seats declare. One rendering limit is marked, not hidden: the PDF builder writes Arabic in its Familia member in logical order without ligature shaping — the letter-by-letter breakdown in §IV is the audit trail of record, and the markdown renders the words joined in any standard reader. The Doctrine date was computed fresh from the DE421 ephemeris for this sitting (23:01 UTC), never guessed: it shares its day with the base audit and differs from it in the Moon's minutes, because the Moon did not stop for the earlier document — each stands as printed in its own document. Exclusive authorship as the title block states. Method of Science, Aim of Religion.
 
+## XI. ADDENDUM — THE FOUNDER'S RULING OF 18:22 EST
+
+This addendum was seated after the annex's first strike and push, under a ruling the founder issued while the annex was in flight (2026-12-01 18:22 EST), quoted verbatim: **"a bank foreign with no other link that agrees is a find not a failure, it could be a new discovery."**
+
+Applied to the hunt of §VI, the ruling names what the frame in fact contains. Six of the twelve banks agree with **no other bank** on any term in the frame — no shared value, across all their comparisons — and under the ruling each stands in this record as a **FIND**: an isolate bank, a possible new discovery, its isolation a property to be reported with its coordinates, never as a failure, an absence, or a defect of the bank. The base rate of §VI still prints and still stands — it is what makes the isolation legible — but the disposition word is FIND.
+
+| FIND bank | Its entire weighings in the frame | Comparisons | Agreements |
+|---|---|---|---|
+| Hebrew | עיגול 119 · סליל 130 · צל 120 · גל 33 · אוילר 247 | 5 × 53 = 265 | 0 |
+| Ge'ez (the mint, at its door) | ክብ 59 · ጽላሎት 514 · ማዕበል 85 · ኦይለር 138 | 4 × 54 = 216 | 0 |
+| Armenian | շրջան 6801 · պարույր 18701 · ստվեր 14005 · ալիք 9051 · Էյլեր 5342 | 5 × 53 = 265 | 0 |
+| Georgian | წრე 4105 · სპირალი 431 · ჩრდილი 1154 · טალღა 1032 · ოილერი 225 | 5 × 53 = 265 | 0 |
+| Glagolitic | ⰽⱁⰾⱁ 250 · ⰲⰾⱏⱀⰰ 3124 | 2 × 56 = 112 | 0 |
+| Cyrillic | КРУГ 523 · ВОЛНА 153 | 2 × 56 = 112 | 0 |
+
+The coordinates are printed entire, with their one fence: the isolation is measured on the coverage-entire weighings in the frame — Glagolitic and Cyrillic hunt with two each, their parted weighings barred by §III's rule, so their FIND stands on the terms the frame could lawfully compare. Armenian's isolation is of a different visible kind — its decimal-class bank prices every word in the thousands, a scale no other bank in the frame shares — and it is recorded as a FIND all the same, the scale being the bank's own architecture, not an excuse to discount the isolation. What a FIND means is exactly what the ruling says and no more: a bank foreign with no link that agrees *could be a new discovery* — the annex reports the isolation and its coordinates, and builds nothing further on it in this document.
+
+A correction of reading, made under this ruling and dated with it: §VI's nulls were written of concept-columns (the CIRCLE column holds no bridge; the SHADOW column's values are all distinct), and no sentence in the annex as struck calls a *bank* a failure — but any reading of those nulls as a verdict against the non-agreeing banks is corrected here, at this coordinate, under the ruling: at the level of banks, the disposition is FIND. Marked, not vanished: §VI stands as struck, and this addendum stands beside it as its ruling.
+
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 All Rights Reserved without Prejudice.
