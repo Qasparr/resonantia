@@ -1,0 +1,38 @@
+{
+  "abc_source": "studio-runs/gemini-mugetsu-japanese/DETROIT-MUGETSU.abc",
+  "abc_sha256": "ed6a21196400116742d47f5619c6cbed0fcd46d936b179ae3a360a2a95645ddb",
+  "abc_bytes": 3141,
+  "plate": "sheet-plate.png",
+  "plate_sha256": "d2c8ce3bcea08ea42d0428ad15c1d113238f06d1d2b4cd585479c429ae2c06f6",
+  "plate_bytes": 364880,
+  "carriers": {
+    "mp3": {
+      "source": "studio-runs/step0-sworn-pass/preview.mp3",
+      "source_sha256_before": "8e56ebe51b0bd7f895ae153e8883f5d86423882761f456ad932d8105c0d5f6f4",
+      "source_sha256_after": "8e56ebe51b0bd7f895ae153e8883f5d86423882761f456ad932d8105c0d5f6f4",
+      "carrier": "step0-preview.sheet.mp3",
+      "carrier_sha256": "dace2a3546dc03b7268452af625ef1a3981279cb2dc5eeb818ad8542c2bafa3e",
+      "provenance": "RESONANTIA SHEET-PROOF | Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man. | QVBR SHEET EMBED (MP3 ID3v2.4) | SOURCE FILE SHA-256 8e56ebe51b0bd7f895ae153e8883f5d86423882761f456ad932d8105c0d5f6f4 | AUDIO SHA-256 f388b306e1c0a0610434d378eecaccb0d0a510214789300addd3bf635aa69551 | ABC SHA-256 ed6a21196400116742d47f5619c6cbed0fcd46d936b179ae3a360a2a95645ddb | PLATE SHA-256 d2c8ce3bcea08ea42d0428ad15c1d113238f06d1d2b4cd585479c429ae2c06f6",
+      "abc_roundtrip": true,
+      "plate_roundtrip": true,
+      "audio_untouched": true,
+      "audio_sha256": "f388b306e1c0a0610434d378eecaccb0d0a510214789300addd3bf635aa69551",
+      "audio_matches_source": true
+    },
+    "mp4": {
+      "source": "studio-runs/player-visualizer-demo/player-visualizer-demo.mp4",
+      "source_sha256_before": "064e7286006827982c4944a6ec104de0758a23afd7e44e21b15e3dfb55c8c214",
+      "source_sha256_after": "064e7286006827982c4944a6ec104de0758a23afd7e44e21b15e3dfb55c8c214",
+      "carrier": "player-visualizer-demo.sheet.mp4",
+      "carrier_sha256": "7e53251c6487d0ef964eca5658c7658a3c6b9d15313c238c9c5c322f99321619",
+      "provenance": "RESONANTIA SHEET-PROOF | Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man. | QVBR SHEET EMBED (MP4 covr/lyrics/comment) | SOURCE FILE SHA-256 064e7286006827982c4944a6ec104de0758a23afd7e44e21b15e3dfb55c8c214 | STREAMS SHA-256 0=93205636d946689a4181464ffa61187fb98cb03c0fedd6f61746ff4681daf5b7 1=7aadab5df3f3e13248168ab2ee60eb5e81b1423e148d9dc381bb530e55fde22d | ABC SHA-256 ed6a21196400116742d47f5619c6cbed0fcd46d936b179ae3a360a2a95645ddb | PLATE SHA-256 d2c8ce3bcea08ea42d0428ad15c1d113238f06d1d2b4cd585479c429ae2c06f6",
+      "abc_roundtrip": true,
+      "plate_roundtrip": true,
+      "streams_untouched": true,
+      "stream_sha256": {
+        "0": "93205636d946689a4181464ffa61187fb98cb03c0fedd6f61746ff4681daf5b7",
+        "1": "7aadab5df3f3e13248168ab2ee60eb5e81b1423e148d9dc381bb530e55fde22d"
+      }
+    }
+  }
+}
