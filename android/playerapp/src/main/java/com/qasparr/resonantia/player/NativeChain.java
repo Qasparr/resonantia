@@ -51,6 +51,17 @@ public final class NativeChain {
     /** Frames waiting in the ring (pushed − pulled) — the decode
      *  thread's throttle reads it so the ring never overruns. */
     public static native long availableFrames();
+    /** The vocalizer seat (Stage D): key root pitch class
+     *  (0 = C), scale mask (one bit per pitch class relative to
+     *  the root), strength 0..1, retune glide in ms, and the
+     *  on/off hand. Disabled is the dry road — bit-exact. */
+    public static native void setVocalizer(int rootPitchClass,
+            int scaleMask, double strength, double retuneMs,
+            boolean enabled);
+    /** The vocalizer's latest weighing (Stage D): {detectedHz,
+     *  targetHz, appliedCents, clarity, voiced} — measured on
+     *  the native side, printed by the readout. */
+    public static native float[] vocalizerState();
     /** The analysis tap's latest weighing (Stage C): {lowDb,
      *  midDb, highDb, frame} — the three folds in dBFS from the
      *  player's own processed stream (viztap.hpp; no permission,

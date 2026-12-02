@@ -121,6 +121,25 @@ public final class PlayerMainActivity extends Activity
     private boolean eqOn = true;
     private double eqPole = 666.5, eqGainDb = 0.0, eqTiltDb = 0.0;
 
+    // Stage D seats: the vocalizer surface — the on/off hand,
+    // key + scale, strength, retune — and the figure hand that
+    // seats the Twin Rails beside the Stage C sphere. The seat
+    // ships OFF (a desk decision, printed in the build
+    // instrument): the founder's hand seats it, with the
+    // scope's conservative defaults standing in the surface —
+    // strength 50%, retune 80 ms, chromatic over C.
+    private Button vocButton, keyButton, scaleButton, figureButton;
+    private SeekBar strengthBar, retuneBar;
+    private TextView strengthText, retuneText, vocText;
+    private boolean vocOn = false;
+    private int vocRoot = 0;             // pitch class, 0 = C
+    private int vocScale = 0;            // 0 chromatic, 1 major, 2 minor
+    private static final String[] NOTE_NAMES = {
+            "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"};
+    private static final String[] SCALE_NAMES = {
+            "CHROMATIC", "MAJOR", "MINOR"};
+    private static final int[] SCALE_MASKS = {0xFFF, 0xAB5, 0x5AD};
+
     // Stage A2 seats: A–B loop, transport speed, ReplayGain.
     private long abA = -1, abB = -1;
     private Button abButton, speedButton, rgButton, listsButton;
@@ -435,6 +454,24 @@ public final class PlayerMainActivity extends Activity
                     : "lifted — the player runs dark, audio untouched"));
         });
         eqRow.addView(vizButton, tp);
+        figureButton = transportButton("FIGURE SPHERE");
+        figureButton.setOnClickListener(v -> {
+            if (vizView == null) { return; }
+            int nextMode = vizView.figureMode()
+                    == SphereVisualizerView.FIGURE_SPHERE
+                    ? SphereVisualizerView.FIGURE_RAILS
+                    : SphereVisualizerView.FIGURE_SPHERE;
+            vizView.setFigureMode(nextMode);
+            figureButton.setText(nextMode
+                    == SphereVisualizerView.FIGURE_RAILS
+                    ? "FIGURE RAILS" : "FIGURE SPHERE");
+            readout(nextMode == SphereVisualizerView.FIGURE_RAILS
+                    ? "figure: the Twin Rails stand around the sphere "
+                            + "— the sealed geometry, on the render's "
+                            + "24-second clock"
+                    : "figure: the prime-collapse sphere stands");
+        });
+        eqRow.addView(figureButton, tp);
         root.addView(eqRow);
         poleBar = eqSlider(0, 1000, 514);  // log seat of 666.5 Hz
         gainBar = eqSlider(0, 240, 120);
@@ -459,6 +496,75 @@ public final class PlayerMainActivity extends Activity
         gainBar.setOnSeekBarChangeListener(eqListen);
         tiltBar.setOnSeekBarChangeListener(eqListen);
         readEqSurface();
+
+        // Stage D: the vocalizer surface. Key + scale choose the
+        // tones the correction may land on; PULL is the strength
+        // (how far a detected pitch is drawn toward its tone,
+        // the pull itself capped at ±100 cents by the seat's
+        // law); RETUNE is the glide time of the correction,
+        // floored by P-1's slew law on the native side.
+        LinearLayout vocRow = new LinearLayout(this);
+        vocRow.setOrientation(LinearLayout.HORIZONTAL);
+        vocButton = transportButton("VOC OFF");
+        vocButton.setOnClickListener(v -> {
+            vocOn = !vocOn;
+            vocButton.setText(vocOn ? "VOC ON" : "VOC OFF");
+            applyVocalizer();
+            readout(vocOn
+                    ? "vocalizer seated — detector, correction under "
+                            + "P-1's law, shifter; the whole signal "
+                            + "rides with the voice (the limits stand "
+                            + "below the surface)"
+                    : "vocalizer lifted — the chain runs dry, bit-exact");
+        });
+        vocRow.addView(vocButton, tp);
+        keyButton = transportButton("KEY C");
+        keyButton.setOnClickListener(v -> {
+            vocRoot = (vocRoot + 1) % 12;
+            keyButton.setText("KEY " + NOTE_NAMES[vocRoot]);
+            applyVocalizer();
+            readout("vocalizer key: " + NOTE_NAMES[vocRoot]);
+        });
+        vocRow.addView(keyButton, tp);
+        scaleButton = transportButton("CHROMATIC");
+        scaleButton.setOnClickListener(v -> {
+            vocScale = (vocScale + 1) % SCALE_NAMES.length;
+            scaleButton.setText(SCALE_NAMES[vocScale]);
+            applyVocalizer();
+            readout("vocalizer scale: " + SCALE_NAMES[vocScale]);
+        });
+        vocRow.addView(scaleButton, tp);
+        root.addView(vocRow);
+        strengthBar = eqSlider(0, 100, 50);
+        retuneBar = eqSlider(0, 300, 80);
+        strengthText = eqLabel("");
+        retuneText = eqLabel("");
+        root.addView(eqLine("PULL", strengthBar, strengthText));
+        root.addView(eqLine("RETUNE", retuneBar, retuneText));
+        SeekBar.OnSeekBarChangeListener vocListen =
+                new SeekBar.OnSeekBarChangeListener() {
+            @Override public void onProgressChanged(SeekBar bar,
+                    int progress, boolean fromUser) {
+                readVocSurface();
+                applyVocalizer();
+            }
+            @Override public void onStartTrackingTouch(SeekBar bar) {}
+            @Override public void onStopTrackingTouch(SeekBar bar) {}
+        };
+        strengthBar.setOnSeekBarChangeListener(vocListen);
+        retuneBar.setOnSeekBarChangeListener(vocListen);
+        readVocSurface();
+        // The standing limits, printed in the app itself (the
+        // scope §III's order): what this seat is, and is not.
+        TextView vocLimits = label("VOCALIZER — a listening instrument "
+                + "with a correction hand. On a finished mix it bends "
+                + "the whole signal with the voice; formants shift "
+                + "with the pitch. It does not separate stems, and a "
+                + "corrected playback is not the singer's performance.",
+                10, colour("text.dim", 0xFF9A86B8));
+        root.addView(vocLimits);
+        vocText = label("", 11, colour("text.dim", 0xFF9A86B8));
+        root.addView(vocText);
 
         ListView list = new ListView(this);
         queueAdapter = new ArrayAdapter<Entry>(this,
@@ -638,6 +744,7 @@ public final class PlayerMainActivity extends Activity
         applyReplayGain(e);
         engine.play(e.uri);
         applyEq();
+        applyVocalizer();
         if (e.kind == Entry.CUE_TRACK && e.startMs > 0) {
             engine.seekTo(e.startMs);
         }
@@ -823,7 +930,8 @@ public final class PlayerMainActivity extends Activity
         speedButton.setText("SPEED " + r);
         readout("transport rate " + r
                 + " — speed and pitch ride together (the plain "
-                + "transport gesture; the vocalizer is Stage D)");
+                + "transport gesture — not the vocalizer, whose "
+                + "seat stands below)");
     }
 
     // ---------------- Stage B: the EQ surface ----------------
@@ -871,6 +979,26 @@ public final class PlayerMainActivity extends Activity
      *  change with the track; the design follows it). */
     private void applyEq() {
         NativeChain.setEq(eqPole, eqGainDb, eqTiltDb, eqOn);
+    }
+
+    // ---------------- Stage D: the vocalizer surface ----------------
+
+    /** Read the two sliders into the vocalizer's figures and
+     *  print them beside their seats. */
+    private void readVocSurface() {
+        strengthText.setText(strengthBar.getProgress() + " %");
+        retuneText.setText(retuneBar.getProgress() + " ms");
+    }
+
+    /** Seat the vocalizer's parameters at the chain. Called on
+     *  every surface change and at every track seat, as the EQ's
+     *  design is — the parameters are the surface's, the law is
+     *  the seat's (the pull's cap and the glide's floor stand on
+     *  the native side, out of the surface's reach). */
+    private void applyVocalizer() {
+        NativeChain.setVocalizer(vocRoot, SCALE_MASKS[vocScale],
+                strengthBar.getProgress() / 100.0,
+                retuneBar.getProgress(), vocOn);
     }
 
     private String describe(Uri uri) {
@@ -1008,6 +1136,25 @@ public final class PlayerMainActivity extends Activity
                     + (dur > 0 ? fmtTime(dur) : "--:--"));
             if (!seeking && dur > 0) {
                 seekBar.setProgress((int) (pos * 1000L / dur));
+            }
+            // Stage D: the vocalizer's weighing, printed live
+            // while its seat stands (the Vestigator habit —
+            // measured on the native side, never estimated here).
+            if (vocText != null) {
+                if (vocOn) {
+                    float[] vs = NativeChain.vocalizerState();
+                    if (vs != null && vs.length >= 5) {
+                        vocText.setText(vs[4] > 0
+                                ? String.format(java.util.Locale.US,
+                                        "VOC %.1f → %.1f Hz · %+.0f cents "
+                                                + "· clarity %.2f",
+                                        vs[0], vs[1], vs[2], vs[3])
+                                : "VOC listening — no pitch stands "
+                                        + "(unvoiced passes uncorrected)");
+                    }
+                } else if (vocText.getText().length() > 0) {
+                    vocText.setText("");
+                }
             }
             // Stage A2 laws, judged on the position clock: a CUE
             // track ends at its seat; an A–B loop returns to A.

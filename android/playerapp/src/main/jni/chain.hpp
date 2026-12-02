@@ -44,6 +44,7 @@
 
 #include "eq.hpp"
 #include "viztap.hpp"
+#include "vocalizer.hpp"
 #include <vector>
 
 namespace resplayer {
@@ -86,6 +87,7 @@ struct Chain {
         std::fill(ring.begin(), ring.end(), 0.0f);
         tap.sampleRate = sampleRate;
         tap.reset();
+        vox.reset();
     }
 
     /* The visualizer's door: the latest fold weighing. */
@@ -139,6 +141,35 @@ struct Chain {
     eqseat::Section eqL[eqseat::COUNT];
     eqseat::Section eqR[eqseat::COUNT];
 
+    /* ---- Stage D: the vocalizer seat's live state ----
+     * Parameters are set on the control thread (a user gesture,
+     * rare) and swapped under the same discipline as the EQ's:
+     * a mutex, a version, the pull thread copying the small
+     * struct when the version has moved. The seat's DSP state
+     * (detector history, the delay line, the correction's
+     * glide) persists across swaps — the signal's memory
+     * carries, as the EQ's filter state does. With the seat
+     * disabled the pull never calls it: the dry road is
+     * bit-exact, the Stage A law. */
+    std::mutex voxMutex;
+    vocseat::Params voxParams;
+    uint32_t voxVersion = 0;
+    uint32_t voxSeen = 0;
+    std::atomic<bool> voxEnabled{false};
+    vocseat::Vocalizer vox;
+
+    void setVocalizer(const vocseat::Params& p) {
+        {
+            std::lock_guard<std::mutex> lock(voxMutex);
+            voxParams = p;
+            voxVersion++;
+        }
+        voxEnabled.store(p.enabled);
+    }
+
+    /* The vocalizer's latest weighing, for the readout. */
+    vocseat::Readout voxReadout() const { return vox.readout(); }
+
     void setEq(const eqseat::Coeffs coeffs[eqseat::COUNT], bool enabled) {
         {
             std::lock_guard<std::mutex> lock(eqMutex);
@@ -176,6 +207,19 @@ struct Chain {
                 block[2 * (size_t)i] = l;
                 block[2 * (size_t)i + 1] = r;
             }
+        }
+        /* Stage D: the vocalizer stands after the EQ (the
+         * scope §I chain order) — detect, correct under P-1's
+         * law, shift — on the block as the EQ leaves it. */
+        if (voxEnabled.load()) {
+            {
+                std::lock_guard<std::mutex> lock(voxMutex);
+                if (voxSeen != voxVersion) {
+                    vox.setParams(voxParams);
+                    voxSeen = voxVersion;
+                }
+            }
+            vox.process(block, frames, sampleRate);
         }
         const float g = gain.load();
         for (uint32_t i = 0; i < 2 * (size_t)frames; i++) {

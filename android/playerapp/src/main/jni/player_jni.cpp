@@ -99,6 +99,42 @@ Java_com_qasparr_resonantia_player_NativeChain_setEq(
     g_chain.setEq(coeffs, enabled == JNI_TRUE);
 }
 
+/* Stage D: the vocalizer's surface — key root (pitch class),
+ * scale mask (pitch classes, bit per class relative to the
+ * root), strength (0..1), retune (ms), and the on/off hand. */
+JNIEXPORT void JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_setVocalizer(
+        JNIEnv* /*env*/, jclass /*cls*/, jint rootPitchClass,
+        jint scaleMask, jdouble strength, jdouble retuneMs,
+        jboolean enabled) {
+    vocseat::Params p;
+    p.enabled = enabled == JNI_TRUE;
+    p.rootMidi = (int)rootPitchClass;
+    p.scaleMask = (uint16_t)scaleMask;
+    p.strength = (double)strength;
+    p.retuneMs = (double)retuneMs;
+    g_chain.setVocalizer(p);
+}
+
+/* Stage D: the vocalizer's latest weighing — {detectedHz,
+ * targetHz, appliedCents, clarity, voiced} as floats, for the
+ * readout (the Vestigator habit: measured, printed). */
+JNIEXPORT jfloatArray JNICALL
+Java_com_qasparr_resonantia_player_NativeChain_vocalizerState(
+        JNIEnv* env, jclass /*cls*/) {
+    vocseat::Readout r = g_chain.voxReadout();
+    jfloat out[5];
+    out[0] = r.detectedHz;
+    out[1] = r.targetHz;
+    out[2] = r.appliedCents;
+    out[3] = r.clarity;
+    out[4] = (jfloat)r.voiced;
+    jfloatArray arr = env->NewFloatArray(5);
+    if (arr == nullptr) { return nullptr; }
+    env->SetFloatArrayRegion(arr, 0, 5, out);
+    return arr;
+}
+
 /* Stage C: the analysis tap's latest weighing — {lowDb, midDb,
  * highDb, frame} as floats (the frame count rides as a float; it
  * is exact to 2^24 weighings, ~8 days of continuous play, and the

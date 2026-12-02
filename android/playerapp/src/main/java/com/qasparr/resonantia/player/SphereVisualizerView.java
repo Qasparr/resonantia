@@ -120,6 +120,47 @@ public final class SphereVisualizerView extends View {
     private long lastFrame = -1;
     private double lastLowDb = -120, lastMidDb = -120, lastHighDb = -120;
 
+    // Stage D: the second figure — the Twin Rails around the
+    // same sphere (TwinRailsFigure, the sealed studio geometry).
+    // FIGURE_SPHERE is the Stage C figure; FIGURE_RAILS draws
+    // the rails, their gems, and the travelling key on the
+    // render's own clock (the 24 s grand cycle), not the tap's:
+    // the sealed scene's cycle is time's, and the phone keeps
+    // the same clock. The depth split governs brightness (far
+    // side dimmer), as the studio's draw splits by depth; the
+    // static layer stands under both halves — the app's layer
+    // is struck once per size, where the studio re-strikes its
+    // tile per frame; the geometry is the figure's own either
+    // way, and the build instrument prints the difference.
+    public static final int FIGURE_SPHERE = 0;
+    public static final int FIGURE_RAILS = 1;
+    private int figureMode = FIGURE_SPHERE;
+    private long railsStartMs = -1;
+    private static final int COLOUR_RAIL_PURPLE = 0xFF9E5CF0;
+    private static final int COLOUR_RAIL_PURPLE_DIM = 0xFF683AA8;
+    private static final int COLOUR_GOLD_DIM = 0xFFA88A14;
+
+    /** Seat the figure the live view draws. Entering the rails
+     *  restarts their cycle clock at t = 0. */
+    public void setFigureMode(int mode) {
+        figureMode = mode;
+        if (mode == FIGURE_RAILS) {
+            railsStartMs = SystemClock.uptimeMillis();
+        }
+        invalidate();
+    }
+
+    public int figureMode() { return figureMode; }
+
+    /** The rails' cycle phase on the render's clock. */
+    private double railsT() {
+        if (railsStartMs < 0) { return 0.0; }
+        double elapsed = (SystemClock.uptimeMillis() - railsStartMs)
+                / 1000.0;
+        double t = (elapsed / TwinRailsFigure.CYCLE_SECONDS) % 1.0;
+        return t < 0 ? t + 1.0 : t;
+    }
+
     // SPLASH driving.
     private boolean splash = false;
     private long splashStart = -1;
@@ -355,6 +396,11 @@ public final class SphereVisualizerView extends View {
         if (w == 0 || h == 0) { return; }
         if (staticLayer != null) { c.drawBitmap(staticLayer, 0, 0, null); }
 
+        if (figureMode == FIGURE_RAILS && !splash) {
+            drawRails(c, w, h);
+            return;
+        }
+
         double t = morphT();
         double s = PrimeRoseFigure.smoothstep(t);
         double bloom = splash ? s : (law != null ? law.bloom() : 0.0);
@@ -478,6 +524,102 @@ public final class SphereVisualizerView extends View {
                     lastLowDb, lastMidDb, lastHighDb);
             if (!caption.isEmpty()) { line = caption + " — " + line; }
         }
+        float tw = paint.measureText(line);
+        c.drawText(line, (w - tw) / 2f, h - 10f, paint);
+    }
+
+    /** The Twin Rails, drawn live (Stage D): the three rails as
+     *  depth-split polylines around the standing sphere, the
+     *  gems riding their rings at the filed rates, the key
+     *  travelling the equatorial road between the rails' radii
+     *  — TwinRailsFigure's geometry entire, on the render's
+     *  24-second clock. */
+    private void drawRails(Canvas c, int w, int h) {
+        double t = railsT();
+        double[] seat = PrimeRoseFigure.sphereSeat(w, h);
+        double cx = seat[0], cy = seat[1];
+        double[] radii = TwinRailsFigure.railRadii(w, h);
+
+        String[] rails = {"outer", "inner", "equatorial"};
+        int[] nearColour = {COLOUR_GOLD, COLOUR_RAIL_PURPLE, COLOUR_GREEN};
+        int[] farColour = {COLOUR_GOLD_DIM, COLOUR_RAIL_PURPLE_DIM,
+                COLOUR_GREEN_DEEP};
+        paint.setStyle(Paint.Style.STROKE);
+        for (int r = 0; r < 3; r++) {
+            double[][] pts3 = TwinRailsFigure.ringSamples(rails[r], w, h, 180);
+            double[][] proj = new double[pts3.length][];
+            for (int i = 0; i < pts3.length; i++) {
+                proj[i] = TwinRailsFigure.project(pts3[i], cx, cy);
+            }
+            for (int half = 0; half < 2; half++) {
+                boolean far = half == 0;
+                paint.setColor(far ? farColour[r] : nearColour[r]);
+                paint.setStrokeWidth(far ? 1.2f : 2.2f);
+                android.graphics.Path path = new android.graphics.Path();
+                boolean pen = false;
+                for (int i = 0; i <= proj.length; i++) {
+                    double[] a = proj[i % proj.length];
+                    double[] b = proj[(i + 1) % proj.length];
+                    boolean segFar = (a[2] + b[2]) < 0;
+                    if (segFar != far) { pen = false; continue; }
+                    if (!pen) {
+                        path.moveTo((float) a[0], (float) a[1]);
+                        pen = true;
+                    }
+                    path.lineTo((float) b[0], (float) b[1]);
+                }
+                c.drawPath(path, paint);
+            }
+        }
+
+        // The gems: gold on the outer rail, light purple on the
+        // inner, at the filed counts and rates.
+        paint.setStyle(Paint.Style.FILL);
+        double[][] gemsOut = TwinRailsFigure.gemPositions(t, w, h, true);
+        double[][] gemsIn = TwinRailsFigure.gemPositions(t, w, h, false);
+        paint.setColor(COLOUR_GOLD);
+        for (double[] g : gemsOut) {
+            double[] p = TwinRailsFigure.project(g, cx, cy);
+            c.drawCircle((float) p[0], (float) p[1], 3.6f, paint);
+        }
+        paint.setColor(COLOUR_RAIL_PURPLE);
+        for (double[] g : gemsIn) {
+            double[] p = TwinRailsFigure.project(g, cx, cy);
+            c.drawCircle((float) p[0], (float) p[1], 3.2f, paint);
+        }
+
+        // The key: green with a white heart, on the equatorial
+        // road at the slide law's radius.
+        double[] key = TwinRailsFigure.keyPoint(t, w, h);
+        double[] kp = TwinRailsFigure.project(key, cx, cy);
+        paint.setColor(COLOUR_GREEN);
+        c.drawCircle((float) kp[0], (float) kp[1], 5.2f, paint);
+        paint.setColor(0xFFE8FFF2);
+        c.drawCircle((float) kp[0], (float) kp[1], 2.2f, paint);
+
+        // The 31 nodes over all, the family's precedent.
+        paint.setStyle(Paint.Style.FILL);
+        if (face != null) { paint.setTypeface(face); }
+        paint.setTextSize(11f * getResources().getDisplayMetrics().density
+                / 2f);
+        for (double[] node : PrimeRoseFigure.nodeNumerals(w, h)) {
+            int numeral = (int) node[0];
+            float nx = (float) node[1], ny = (float) node[2];
+            paint.setColor(numeral == 31 ? COLOUR_GOLD : COLOUR_DIM);
+            c.drawCircle(nx, ny, numeral == 31 ? 4.5f : 3f, paint);
+            paint.setColor(numeral == 31 ? COLOUR_GOLD : COLOUR_FAINT);
+            c.drawText(Integer.toString(numeral), nx + 7, ny - 5, paint);
+        }
+
+        // The caption: the cycle's own figures, measured from
+        // the figure (the Vestigator habit).
+        double rho = TwinRailsFigure.keyRadius(t, radii[1], radii[2]);
+        paint.setColor(COLOUR_FAINT);
+        paint.setTextSize(12f * getResources().getDisplayMetrics().density
+                / 2f);
+        String line = String.format(java.util.Locale.US,
+                "TWIN RAILS · CYCLE %.3f · KEY %.3f R · TURNS 40/42/39",
+                t, rho / seat[2]);
         float tw = paint.measureText(line);
         c.drawText(line, (w - tw) / 2f, h - 10f, paint);
     }

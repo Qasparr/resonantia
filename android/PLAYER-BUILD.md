@@ -245,3 +245,99 @@ phone's green-field grid is coarser than the studio tile's
 same, the grain is the phone's. The splash's first frame rides
 the platform's starting window until the view draws; the cycle
 itself is the view's, entire.
+
+## Stage D — the vocalizer + the Twin Rails figure (2 December 2026)
+
+The founder's word of 2026-12-02 08:31 EST ("Both in Synergy not
+Argument") started the stage the scope left waiting: **D — the
+vocalizer**, carrying its second seat by the Twin Rails seal's
+assignment ("player integration = Stage D, his word"). The
+build instrument stands at `docs/THE-PHONE-ROAD-STAGE-D-REPORT.md`
++ its MAGVS PDF (6 pp); this section is the ledger's summary.
+
+**The vocalizer** (`src/main/jni/vocalizer.hpp`, namespace
+vocseat) seats in `chain.hpp`'s `processInPlace` after the EQ,
+before the master gain — the seat the spine named at Stage A:
+
+- **Detection** — a YIN-class seat on the chain's own block
+  (2048 frames): difference function + CMND, first period under
+  the 0.15 threshold, parabolic refinement, an octave guard
+  (the half-period rule; the filed hook's octave-down read is
+  its witness). The lab's discipline restated for one block: a
+  weighing is voiced only when clarity passes, RMS stands over
+  −50 dBFS, and both half-frames support the same period —
+  else UNVOICED, never guessed.
+- **Correction** — nearest tone of key + scale; pull = error ×
+  strength, capped at ±100 cents (the cap's seat is the scale's
+  widest gap; the battery plants it on a root-only mask). The
+  applied correction glides under P-1's slew bound restated per
+  block (367.5 cents/block at 48 kHz, 400 at 44.1 kHz); the
+  retune glide runs under the bound. Unvoiced blocks target
+  zero pull.
+- **Shifting** — a dual delay-line overlap-add shifter: two
+  taps half a grain (2048) apart, complementary sin²/cos²
+  weights, one delay state for both channels. Latency
+  **measured 3072 frames = 64.0 ms at 48 kHz** — inside the
+  scope's 60–120 ms estimate.
+- **The surface** — VOC on/off (ships OFF, a printed desk
+  decision; defaults strength 50%, retune 80 ms, chromatic/C),
+  KEY (12 roots), scale (CHROMATIC/MAJOR/MINOR), PULL, RETUNE,
+  a live weighing line, and the scope's standing limits printed
+  in the app itself. Bypass is the dry road: bit-exact, re-sworn
+  with the seat in the code.
+
+**The parting, printed** (report §II): the commissioning
+brief's gloss — the neural DiffSinger engine singing a seated
+score on-device — parts at the model's lab-side runtime and
+weights and the hand build's lack of a neural road. What ships
+is the scope §III vocalizer, whose correction law is P-1, the
+plug point's own law. The Divine Nine is untouched.
+
+**The Twin Rails figure** (`TwinRailsFigure.java`) — a pure
+port of `twinrails.py`'s geometry (fractions 10/6 · 7/4 · 13/8,
+cycle 24, turns 40/42/39, gems 10/7, radii 1.08/1.16/×404/356,
+tilts +52° / −52°+24°, key slide law, elevation 24°), drawn in
+`SphereVisualizerView` as a second figure on the render's own
+24 s clock: depth-split rails, gems at the filed rates, the key
+on the equatorial road, the cycle's figures in the caption.
+The sphere seat is `PrimeRoseFigure`'s, shared. **Parting
+printed:** the app's standing static layer keeps Stage C's
+frame register; the studio scene's in-sphere frame is not
+re-struck.
+
+**Host proofs, re-run fresh at the strike** — vocalizer
+battery (`host/vocalizer_host_test.cpp` + the filed-material
+fixture by `host/make_hook_fixture.py`): **12 checks,
+0 failures** (planted tones worst 0.01 cents; the hook render
+against its realized sequence **33/54 within 50 cents = 61%**
+at the lab's 60% discipline, worst standing median 6 cents;
+correction +30.01 applied / −0.20 out; cap −100.00; slew worst
+step 100.00 against the 367.5 bound; noise uncorrected, level
++0.01 dB). Rails battery (`host/RailsHostTest.java`): **14/14**.
+Studio mirror (`tests/test_studio_playerrails.py`): **5/5**.
+Unregressed: chain **10/10**, EQ **6/6**, tap **10/10**, theme
+**18/18**, playlist **15/15**, figure+law+cycle **22/22**.
+Full studio suite: **852 tests, OK** (847 + 5; the upscale
+module's pyloudnorm import is the known environment coordinate,
+printed in the report).
+
+**The artifact** — `Resonantia-Player-v0.5-stageD.apk`,
+**1,680,038 bytes**, SHA-256
+`8987ad49f58692ca3d9ed54896576108009fdf5f83a315efab6338bb49e3710b`,
+versionCode 5 — carries A + A2 + B + C + D in one strike.
+Badging: launchable activity `SplashActivity`; **no
+uses-permission lines**; the library exports thirteen JNI
+entries (Stage C's eleven plus `setVocalizer`,
+`vocalizerState`); certificate digest
+`9a4a776834dab6dae5660b87836b4435294b7c317a5b334a81d9c00e2a2c7723`,
+identical across the road's five strikes. Delivery: muse.ai
+link (exp. 2026-12-04T14:03:24Z) + Release
+`resonantia-player-v0.5-stageD` (asset digest read back entire);
+the set-once installer takes it as newest with nothing redone.
+
+**Boundaries** — no device or emulator exists on this box:
+install-and-play is the founder's gate, the vocalizer's sound
+his ear's, the rails figure his eye's. **No seal is struck
+under this word** — the stage stands built, proofed, pushed,
+and announced; the seal waits for his word, as the report's
+§VII states. Stage F untouched.
