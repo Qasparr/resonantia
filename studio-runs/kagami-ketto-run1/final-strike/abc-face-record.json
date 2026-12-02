@@ -1,0 +1,29 @@
+{
+  "abc": {
+    "file": "sheet.abc",
+    "sha256": "00b7eef1f78f2ecb3adc16f40bb33936e8a1acf0e4411c149da0bdae8770e036",
+    "lines": 229
+  },
+  "face": {
+    "file": "/home/hatch/workspace/pontifex/fonts/lex-stellarrvm-family-66/LexStellarrvm-ABC.ttf",
+    "sha256": "c5d9ee543258f72c513e6975c7e0e741c8b66769f797ed6461d3ac0e9b1e0e1d",
+    "build_data_record": null
+  },
+  "codepoint_audit": {
+    "LexJP": [
+      "決",
+      "鏡",
+      "闘"
+    ],
+    "LexABC": [
+      "—"
+    ]
+  },
+  "point_size": 8.0,
+  "pages": 6,
+  "pdf": {
+    "file": "kagami-kettou-abc-face.pdf",
+    "bytes": 144837,
+    "sha256": "3c5f39c369f45d9176093f02b0b798fca0b92823d4ee80719f1cc11f370bb5d4"
+  }
+}

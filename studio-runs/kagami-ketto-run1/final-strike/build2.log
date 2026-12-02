@@ -1,0 +1,239 @@
+{
+  "commission": "founder's tap 2026-12-01 19:25 EST",
+  "vocal_stem": {
+    "file": "v3-render/vocal-stem-v3.wav",
+    "sha256": "a90c7aa8bedc9054a6b16cf0f87594cb53bba8bc28e153eab2b382e61c61a5e0",
+    "verified": true
+  },
+  "events": {
+    "VLN": 216,
+    "RH": 340,
+    "LH": 173,
+    "B808": 173
+  },
+  "midi": {
+    "piano_notes": 513,
+    "violin_solo_notes": 202,
+    "violin_long_tone_notes": 14
+  },
+  "balance_gains": {
+    "piano": {
+      "modeled_rms": 0.1732523800340565,
+      "sampled_rms": 0.05652207887660258,
+      "gain": 3.065215991299546,
+      "gain_db": 9.729221652289315
+    },
+    "violin": {
+      "modeled_rms": 0.052040804502427256,
+      "sampled_rms": 0.029978232238084886,
+      "gain": 1.7359530771902447,
+      "gain_db": 4.790759640395146
+    }
+  },
+  "bed": {
+    "duration_s": 255.00002083333334,
+    "grid_s": 251.875,
+    "ring_out_tail_s": 3.1250208333333376
+  },
+  "vocal": {
+    "resample": "44100 -> 48000 by 160/147",
+    "seat": "dual-mono, one gain, no ride",
+    "law": "verse ratio 1.05 (RECEIPT-V3); gain computed from the verses against this bed",
+    "raw_verse_ratio_vs_this_bed": 0.11360847534535719,
+    "gain": 9.242268209375368,
+    "gain_db": 19.315571350655578,
+    "counterfactual_flat_v3_gain": {
+      "gain_db": 13.29,
+      "verse_ratio_it_would_read": 0.5246995980900945,
+      "note": "+13.29 dB was the law's computed gain against the v2 mastered bed (raw 0.227); against this bed it buries the voice at half the law's seat"
+    }
+  },
+  "balance_premaster": {
+    "per_section": {
+      "verse_a": {
+        "voice_rms": 0.38908532788684863,
+        "bed_rms": 0.3625932960128991,
+        "ratio": 1.0730626632242177,
+        "windows": 43
+      },
+      "verse_b": {
+        "voice_rms": 0.40485893623943464,
+        "bed_rms": 0.39307864201834436,
+        "ratio": 1.0299693062960682,
+        "windows": 43
+      },
+      "shion": {
+        "voice_rms": 0.48487714261487924,
+        "bed_rms": 0.20862161264834966,
+        "ratio": 2.324194202410768,
+        "windows": 21
+      },
+      "close": {
+        "voice_rms": 0.747148216344367,
+        "bed_rms": 0.19231106696029346,
+        "ratio": 3.88510254845932,
+        "windows": 13
+      }
+    },
+    "overall": {
+      "voice_rms": 0.4632497448510012,
+      "bed_rms": 0.33778828999681937,
+      "ratio": 1.3714203794790019,
+      "windows": 120
+    }
+  },
+  "verse_ratio_pooled": 1.0499999999999998,
+  "premaster_raw": {
+    "lufs": -5.007156852242785,
+    "true_peak_dbtp": 14.14761897403912
+  },
+  "premaster_conditioned": {
+    "seat": "pipeline.soft_limit at -1.35 dBTP, premaster stage",
+    "lufs": -6.7207534973778555,
+    "true_peak_dbtp": 0.9663093380966115
+  },
+  "full_render": {
+    "wav": "01-full-render-kagami-kettou-final-strike.wav",
+    "mp3": "01-full-render-kagami-kettou-final-strike.mp3",
+    "mastering": {
+      "lufs_before": -6.72,
+      "gain_applied_db": -7.28,
+      "trim_db": 0.0,
+      "lufs_after": -14.0,
+      "sample_peak_db": -8.63,
+      "true_peak_dbtp": -6.31,
+      "ceiling_overrode_loudness": false,
+      "target_lufs": -14.0,
+      "ceiling_dbtp": -1.35
+    },
+    "verdict": {
+      "judge": "masterlaw",
+      "path": "/home/hatch/workspace/resonance/studio-runs/kagami-ketto-run1/final-strike/01-full-render-kagami-kettou-final-strike.mp3",
+      "sample_rate_hz": 48000,
+      "checks": [
+        {
+          "check": "integrated loudness",
+          "value": -14.0,
+          "unit": "LUFS",
+          "law": "-14.0 +/- 0.5 LUFS",
+          "ok": true
+        },
+        {
+          "check": "decoded true peak",
+          "value": -5.99,
+          "unit": "dBTP",
+          "law": "<= -1.0 dBTP",
+          "ok": true
+        },
+        {
+          "check": "bitrate (sworn)",
+          "value": 320000,
+          "unit": "bps",
+          "law": "exactly 320000 bps",
+          "ok": true
+        }
+      ],
+      "compliant": true
+    }
+  },
+  "bed_render": {
+    "wav": "02-instrumental-kagami-kettou-final-strike.wav",
+    "mp3": "02-instrumental-kagami-kettou-final-strike.mp3",
+    "mastering": {
+      "lufs_before": -10.82,
+      "gain_applied_db": -3.18,
+      "trim_db": 0.0,
+      "lufs_after": -14.0,
+      "sample_peak_db": -4.53,
+      "true_peak_dbtp": -2.22,
+      "ceiling_overrode_loudness": false,
+      "target_lufs": -14.0,
+      "ceiling_dbtp": -1.35
+    },
+    "verdict": {
+      "judge": "masterlaw",
+      "path": "/home/hatch/workspace/resonance/studio-runs/kagami-ketto-run1/final-strike/02-instrumental-kagami-kettou-final-strike.mp3",
+      "sample_rate_hz": 48000,
+      "checks": [
+        {
+          "check": "integrated loudness",
+          "value": -14.0,
+          "unit": "LUFS",
+          "law": "-14.0 +/- 0.5 LUFS",
+          "ok": true
+        },
+        {
+          "check": "decoded true peak",
+          "value": -2.15,
+          "unit": "dBTP",
+          "law": "<= -1.0 dBTP",
+          "ok": true
+        },
+        {
+          "check": "bitrate (sworn)",
+          "value": 320000,
+          "unit": "bps",
+          "law": "exactly 320000 bps",
+          "ok": true
+        }
+      ],
+      "compliant": true
+    }
+  },
+  "balance_delivered_diff": {
+    "per_section": {
+      "verse_a": {
+        "voice_rms": 0.17808577187517688,
+        "bed_rms": 0.23328301553024838,
+        "ratio": 0.7633893597885423,
+        "windows": 43
+      },
+      "verse_b": {
+        "voice_rms": 0.17716154180020677,
+        "bed_rms": 0.22271426716908174,
+        "ratio": 0.7954656163347993,
+        "windows": 43
+      },
+      "shion": {
+        "voice_rms": 0.19479349631415974,
+        "bed_rms": 0.14198325414850063,
+        "ratio": 1.3719469770035326,
+        "windows": 21
+      },
+      "close": {
+        "voice_rms": 0.22667942042876188,
+        "bed_rms": 0.1304277017328968,
+        "ratio": 1.7379699052964928,
+        "windows": 13
+      }
+    },
+    "overall": {
+      "voice_rms": 0.18659567093356133,
+      "bed_rms": 0.20650795746149658,
+      "ratio": 0.9035761780189613,
+      "windows": 120
+    }
+  },
+  "files": {
+    "01-full-render-kagami-kettou-final-strike.wav": {
+      "bytes": 73440050,
+      "sha256": "7780c8988ee9908f7b6624218a6e1ac01029971be3b89edb75e7512982a27152"
+    },
+    "01-full-render-kagami-kettou-final-strike.mp3": {
+      "bytes": 10202925,
+      "sha256": "05a8881c14b95aa3227dbe6252b021f9ae6ef7b9868614cc532b86b168b89d27"
+    },
+    "02-instrumental-kagami-kettou-final-strike.wav": {
+      "bytes": 73440050,
+      "sha256": "0f6f9626c95782e447f6af8218da9b37b945a4cfc171838e2555700b32024544"
+    },
+    "02-instrumental-kagami-kettou-final-strike.mp3": {
+      "bytes": 10202925,
+      "sha256": "77a2f1f8980b0a74b8d3b2d577560b1ac3e932a6ed32b981e59a6f379388beee"
+    },
+    "bed-premaster.wav": {
+      "bytes": 97920096,
+      "sha256": "5cf90febbd62a1b9d48c71909f5eec1250269e7db0d3ebafc122f842f55c34c8"
+    }
+  }
+}

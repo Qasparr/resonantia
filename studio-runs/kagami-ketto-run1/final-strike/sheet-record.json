@@ -1,0 +1,88 @@
+{
+  "abc_of_record": {
+    "file": "sheet.abc",
+    "sha256": "00b7eef1f78f2ecb3adc16f40bb33936e8a1acf0e4411c149da0bdae8770e036"
+  },
+  "face": {
+    "file": "/home/hatch/workspace/pontifex/fonts/lex-stellarrvm-family-66/LexStellarrvm-ABC.ttf",
+    "sha256": "c5d9ee543258f72c513e6975c7e0e741c8b66769f797ed6461d3ac0e9b1e0e1d",
+    "build_data_sha256": "see ABC-BUILD-DATA.json"
+  },
+  "negative_duration_events": {
+    "SHI": [
+      {
+        "start_eighths": 560.0,
+        "dur_eighths": -1.0,
+        "midi": 65
+      },
+      {
+        "start_eighths": 575.0,
+        "dur_eighths": -3.0,
+        "midi": 65
+      },
+      {
+        "start_eighths": 624.0,
+        "dur_eighths": 0.0,
+        "midi": 65
+      }
+    ]
+  },
+  "strands_per_voice": {
+    "VLN": 1,
+    "RH": 1,
+    "LH": 1,
+    "B808": 1,
+    "KUR": 1,
+    "MIR": 1,
+    "SHI": 2
+  },
+  "note_audit": {
+    "VLN": {
+      "engraved": 230,
+      "expected": 230,
+      "exact": true
+    },
+    "RH": {
+      "engraved": 340,
+      "expected": 340,
+      "exact": true
+    },
+    "LH": {
+      "engraved": 173,
+      "expected": 173,
+      "exact": true
+    },
+    "B808": {
+      "engraved": 173,
+      "expected": 173,
+      "exact": true
+    },
+    "KUR": {
+      "engraved": 253,
+      "expected": 253,
+      "exact": true
+    },
+    "MIR": {
+      "engraved": 239,
+      "expected": 239,
+      "exact": true
+    },
+    "SHI": {
+      "engraved": 145,
+      "expected": 145,
+      "exact": true
+    }
+  },
+  "pitched_notes_total": 1553,
+  "lilypond_returncode": 0,
+  "engraved_pdf": {
+    "bytes": 1072144,
+    "sha256": "5c857df20fa2780682a99a4d629325eae369657d5470302538151faa05dbea7b",
+    "pages": 7
+  },
+  "plate": {
+    "file": "sheet-plate.png",
+    "bytes": 129445,
+    "sha256": "6d4943be71912eb329688b7b561effd5c23a1f4f5ff1aeab55709f1e8c3c985b"
+  }
+}

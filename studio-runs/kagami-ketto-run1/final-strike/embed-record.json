@@ -1,0 +1,23 @@
+{
+ "source_mp3_sha256_now": "05a8881c14b95aa3227dbe6252b021f9ae6ef7b9868614cc532b86b168b89d27",
+ "embedded_file": {
+  "bytes": 10347101,
+  "sha256": "e3f25667a87dbfc486ba6610bee25b87ca5c16ac3aeb96c07f4038a93fc41558"
+ },
+ "extract": {
+  "refusal": null,
+  "audio_untouched": true,
+  "abc_intact": true,
+  "plate_intact": true,
+  "provenance": "RESONANTIA SHEET-PROOF | Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man. | QVBR SHEET EMBED (MP3 ID3v2.4) | SOURCE FILE SHA-256 05a8881c14b95aa3227dbe6252b021f9ae6ef7b9868614cc532b86b168b89d27 | AUDIO SHA-256 a922b04c6741779bb8938f9a70bfa8957f199fe787a2ac20fa999d0240fcc454 | ABC SHA-256 00b7eef1f78f2ecb3adc16f40bb33936e8a1acf0e4411c149da0bdae8770e036 | PLATE SHA-256 6d4943be71912eb329688b7b561effd5c23a1f4f5ff1aeab55709f1e8c3c985b"
+ },
+ "round_trip": {
+  "abc_byte_identical": true,
+  "plate_byte_identical": true
+ },
+ "audio_stream_identity": {
+  "source_audio_sha256": "a922b04c6741779bb8938f9a70bfa8957f199fe787a2ac20fa999d0240fcc454",
+  "embedded_audio_sha256": "a922b04c6741779bb8938f9a70bfa8957f199fe787a2ac20fa999d0240fcc454",
+  "identical": true
+ }
+}
