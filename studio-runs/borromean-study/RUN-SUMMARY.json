@@ -1,0 +1,174 @@
+{
+  "scene": "pyramidasphere-borromean-link",
+  "title": "LEX STELLARRVM THE BORROMEAN LINK",
+  "occasion": "Occasion: the Borromean Surface post of Omar M. Eamiguel (Facebook, 2026-11-30), seated as an exhibit in pontifex",
+  "honesty": "The configuration is rigid; the rotation is a rigid motion -- no component ever passes through another",
+  "configuration": {
+    "source": "resonance/studio/borromean.py -- borromean_components imported, never re-derived",
+    "model": "three congruent rectangle perimeters, one per coordinate plane, cyclically",
+    "p_half": 2.0,
+    "q_half": 1.0,
+    "samples_per_component_drawn": 360,
+    "min_distance_overall": 1.0,
+    "min_distance_measured": {
+      "AB": 1.0,
+      "BC": 1.0,
+      "AC": 1.0
+    }
+  },
+  "pairwise_linking": {
+    "n360": {
+      "AB": 7.067899292141149e-17,
+      "BC": 0.0,
+      "AC": 7.067899292141149e-17
+    },
+    "n720": {
+      "AB": -3.202641866751458e-17,
+      "BC": -2.208718528794109e-18,
+      "AC": 7.951386703658792e-17
+    }
+  },
+  "pairwise_headline": {
+    "max_abs_n720": 7.951386703658792e-17,
+    "reading": "0 -- every pair unlinked"
+  },
+  "removals": {
+    "A": {
+      "removed": "A",
+      "pair": [
+        "B",
+        "C"
+      ],
+      "linking": -2.208718528794109e-18,
+      "moved": "C",
+      "axis": "y",
+      "path_min_distance": 1.0,
+      "path_min_at_s": 0.0,
+      "s_max": 8.0
+    },
+    "B": {
+      "removed": "B",
+      "pair": [
+        "A",
+        "C"
+      ],
+      "linking": 7.951386703658792e-17,
+      "moved": "A",
+      "axis": "z",
+      "path_min_distance": 1.0,
+      "path_min_at_s": 0.0,
+      "s_max": 8.0
+    },
+    "C": {
+      "removed": "C",
+      "pair": [
+        "A",
+        "B"
+      ],
+      "linking": -3.202641866751458e-17,
+      "moved": "B",
+      "axis": "x",
+      "path_min_distance": 1.0,
+      "path_min_at_s": 0.0,
+      "s_max": 8.0
+    }
+  },
+  "obstruction": {
+    "moved": "C",
+    "axis": "y",
+    "obstacles": [
+      "A",
+      "B"
+    ],
+    "path_min_distance": 0.0,
+    "path_min_at_s": 1.0,
+    "s_max": 8.0
+  },
+  "milnor": {
+    "mu_bar_123_abs": 1,
+    "sign": "DESCRIBED \u2014 the sign of mu_bar(123) follows the components' orientations and ordering (the corner walks of component(), A B C in that order); it is named here, not computed: the computed witnesses are the removal and obstruction tests, from which |mu_bar(123)| = 1 for this configuration",
+    "computed_by_integral": false
+  },
+  "controls_headline": {
+    "hopf_abs_linking": 1.0000126925294248,
+    "hopf_expected_abs": 1.0,
+    "trivial_unlink_max_abs_linking": 0.0,
+    "twin_rails_max_abs_linking": 7.067899292141149e-17
+  },
+  "rotation": {
+    "axis": "the (1, 1, 1) body diagonal, unit",
+    "turn": "one full 360 deg turn across the rotation segment; rigid motion (Rodrigues)",
+    "still_phases_deg": [
+      0,
+      120,
+      240
+    ]
+  },
+  "colours": {
+    "A": {
+      "plane": "z = 0",
+      "rgb": [
+        158,
+        92,
+        240
+      ],
+      "seat": "purple -- twinrails' rail purple"
+    },
+    "B": {
+      "plane": "x = 0",
+      "rgb": [
+        255,
+        215,
+        0
+      ],
+      "seat": "gold -- the family's gold"
+    },
+    "C": {
+      "plane": "y = 0",
+      "rgb": [
+        36,
+        205,
+        122
+      ],
+      "seat": "green -- pyramidasphere's green"
+    },
+    "note": "desk decision under the pen threshold, revisable by the founder's pen"
+  },
+  "geometry": {
+    "sphere_seat": {
+      "cx": 640.0,
+      "cy": 403.20000000000005,
+      "r": 190.8
+    },
+    "figure_scale_px_per_unit": 68.26268321711359,
+    "view": {
+      "yaw_deg": 24.0,
+      "elev_deg": 24.0
+    },
+    "frame_nodes_drawn": 31
+  },
+  "frames": 840,
+  "card_frames": 60,
+  "rotation_frames": 720,
+  "hold_frames": 60,
+  "fps": 30,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 28.0,
+  "mp4_bytes": 2046815,
+  "mp4_sha256": "15f328248fad00bc14371c9e1703f05abadc778f3a12bf030ecf110d20860e39",
+  "abc_face_used": true,
+  "master_face_used": true,
+  "audio": "none -- a computed scene; no source master exists to copy and no rung is claimed",
+  "mp4_profile": "resonance/studio/mp4profile.py video tail (libx264, yuv420p, CRF 18, +faststart)",
+  "stills": {
+    "still-card": "studio-runs/borromean-study/stills/still-card.png",
+    "still-phase-000": "studio-runs/borromean-study/stills/still-phase-000.png",
+    "still-phase-120": "studio-runs/borromean-study/stills/still-phase-120.png",
+    "still-phase-240": "studio-runs/borromean-study/stills/still-phase-240.png"
+  },
+  "proof": "UNSTAMPED -- no ledger kind covers a visualizer render; the ledger is untouched. The production's seal is the founder's-word seal instrument (resonance/docs).",
+  "wall_time_s": 36.79
+}
