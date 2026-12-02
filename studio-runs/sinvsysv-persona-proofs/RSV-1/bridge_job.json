@@ -1,0 +1,239 @@
+{
+  "bank_dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+  "vocoder_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02",
+  "lab_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger",
+  "out_dir": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-1",
+  "threads": 4,
+  "lines": [
+    {
+      "id": "sworn-l1",
+      "speaker": "Quoll",
+      "tokens": [
+        58,
+        76,
+        74,
+        82,
+        85,
+        98,
+        94,
+        58
+      ],
+      "languages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ph_midi": [
+        57,
+        60,
+        60,
+        59,
+        59,
+        62,
+        60,
+        60
+      ],
+      "word_div": [
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "word_dur": [
+        47,
+        47,
+        47,
+        47,
+        47
+      ],
+      "ph_names": [
+        "a",
+        "k",
+        "i",
+        "n",
+        "o",
+        "u",
+        "t",
+        "a"
+      ],
+      "ph_note": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "ph_is_vowel": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "sworn-l2",
+      "speaker": "Quoll",
+      "tokens": [
+        98,
+        80,
+        74,
+        82,
+        85,
+        76,
+        85,
+        66
+      ],
+      "languages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ph_midi": [
+        55,
+        57,
+        57,
+        59,
+        59,
+        60,
+        60,
+        59
+      ],
+      "word_div": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "word_dur": [
+        47,
+        47,
+        47,
+        47,
+        47
+      ],
+      "ph_names": [
+        "u",
+        "m",
+        "i",
+        "n",
+        "o",
+        "k",
+        "o",
+        "e"
+      ],
+      "ph_note": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "ph_is_vowel": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "sworn-l3",
+      "speaker": "Quoll",
+      "tokens": [
+        66,
+        74
+      ],
+      "languages": [
+        2,
+        2
+      ],
+      "ph_midi": [
+        57,
+        57
+      ],
+      "word_div": [
+        2
+      ],
+      "word_dur": [
+        131
+      ],
+      "ph_names": [
+        "e",
+        "i"
+      ],
+      "ph_note": [
+        0,
+        0
+      ],
+      "ph_is_vowel": [
+        true,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false
+      ]
+    }
+  ],
+  "assembly": {
+    "file": "vocal.wav",
+    "total_s": 7.391304347826087,
+    "offsets_s": {
+      "sworn-l1": 0.0,
+      "sworn-l2": 2.9347826086956523,
+      "sworn-l3": 5.869565217391305
+    }
+  },
+  "pitch_path": {
+    "vibrato_depth_cents": 20,
+    "vibrato_rate_hz": 5.0,
+    "scoop_cents": 50,
+    "overshoot_frac": 0.04
+  },
+  "save_f0": true
+}

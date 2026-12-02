@@ -1,0 +1,14 @@
+X:1
+T:Sworn Phrase -- SINVSYSV Persona Proofs
+C:REBIS SINVSYSV (persona layer, resonance.studio.persona)
+M:4/4
+L:1/4
+Q:1/4=120
+K:C
+V:1
+% L1 aki no uta -- midis 69 72 71 74 72, quarters of 0.5 s at Q=120
+A c' B d' c' |
+% L2 umi no koe -- midis 67 69 71 72 71
+G A B c' B |
+% L3 ei -- one note, midi 69, held 1.4 s = 2.8 quarters (14/5)
+A14/5 z7/5 |

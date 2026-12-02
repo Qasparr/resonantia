@@ -1,0 +1,136 @@
+{
+  "bank_dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+  "vocoder_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02",
+  "lab_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger",
+  "out_dir": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T1",
+  "threads": 4,
+  "lines": [
+    {
+      "id": "sworn-l1",
+      "speaker": "Civet",
+      "tokens": [
+        58,
+        76,
+        74,
+        82,
+        85,
+        98,
+        94,
+        58
+      ],
+      "languages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ph_midi": [
+        57,
+        60,
+        60,
+        59,
+        59,
+        62,
+        60,
+        60
+      ],
+      "word_div": [
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "word_dur": [
+        43,
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "id": "sworn-l2",
+      "speaker": "Civet",
+      "tokens": [
+        98,
+        80,
+        74,
+        82,
+        85,
+        76,
+        85,
+        66
+      ],
+      "languages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ph_midi": [
+        55,
+        57,
+        57,
+        59,
+        59,
+        60,
+        60,
+        59
+      ],
+      "word_div": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "word_dur": [
+        43,
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "id": "sworn-l3",
+      "speaker": "Civet",
+      "tokens": [
+        66,
+        74
+      ],
+      "languages": [
+        2,
+        2
+      ],
+      "ph_midi": [
+        57,
+        57
+      ],
+      "word_div": [
+        2
+      ],
+      "word_dur": [
+        121
+      ]
+    }
+  ],
+  "assembly": {
+    "file": "vocal.wav",
+    "total_s": 6.800000000000001,
+    "offsets_s": {
+      "sworn-l1": 0.0,
+      "sworn-l2": 2.7,
+      "sworn-l3": 5.4
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "title": "SINVSYSV persona RSV-T1 VESTIGATOR -- sworn phrase",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "sworn-l1",
+      "text": "あきのうた",
+      "lang": "ja",
+      "speaker": "Civet",
+      "offset_s": 0.0,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.5,
+      "rendered_s": 2.1478,
+      "frames": 185,
+      "seats": {
+        "VV": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4296,
+          "phonemes": 1
+        },
+        "Α": {
+          "asked_s": 0.7488,
+          "realized_s": 0.6444,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2148,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2148,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/sworn-l1.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T1/lines/sworn-l1.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 94720,
+        "duration_s": 2.1478,
+        "peak": 0.3079,
+        "peak_dbfs": -10.23,
+        "rms": 0.0561,
+        "rms_dbfs": -25.02
+      }
+    },
+    {
+      "id": "sworn-l2",
+      "text": "うみのこえ",
+      "lang": "ja",
+      "speaker": "Civet",
+      "offset_s": 2.7,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.5,
+      "rendered_s": 2.1246,
+      "frames": 183,
+      "seats": {
+        "VV": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4249,
+          "phonemes": 1
+        },
+        "Ε": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4249,
+          "phonemes": 1
+        },
+        "Ι": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2125,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4249,
+          "phonemes": 2
+        }
+      },
+      "file": "lines/sworn-l2.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T1/lines/sworn-l2.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 93696,
+        "duration_s": 2.1246,
+        "peak": 0.1883,
+        "peak_dbfs": -14.5,
+        "rms": 0.0545,
+        "rms_dbfs": -25.27
+      }
+    },
+    {
+      "id": "sworn-l3",
+      "text": "えい",
+      "lang": "ja",
+      "speaker": "Civet",
+      "offset_s": 5.4,
+      "morae": 1,
+      "phonemes": 2,
+      "notes": 1,
+      "asked_s": 1.4,
+      "rendered_s": 2.2872,
+      "frames": 197,
+      "seats": {
+        "Ε": {
+          "asked_s": 0.7024,
+          "realized_s": 1.1436,
+          "phonemes": 1
+        },
+        "Ι": {
+          "asked_s": 0.7024,
+          "realized_s": 1.1436,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/sworn-l3.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T1/lines/sworn-l3.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 100864,
+        "duration_s": 2.2872,
+        "peak": 0.3015,
+        "peak_dbfs": -10.42,
+        "rms": 0.0815,
+        "rms_dbfs": -21.77
+      }
+    }
+  ],
+  "assembly": {
+    "file": "vocal.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T1/vocal.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 339004,
+      "duration_s": 7.6872,
+      "peak": 0.3079,
+      "peak_dbfs": -10.23,
+      "rms": 0.0607,
+      "rms_dbfs": -24.34
+    }
+  },
+  "nine": {
+    "stations": {
+      "Α": 2,
+      "Ι": 3,
+      "Ο": 3,
+      "VV": 2,
+      "Ε": 2
+    },
+    "dispositions": {
+      "SEATED": 12,
+      "PASS_NATIVE": 6
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 0.9985,
+      "realized_s": 0.8545,
+      "phonemes": 2
+    },
+    "Α": {
+      "asked_s": 0.7488,
+      "realized_s": 0.6444,
+      "phonemes": 2
+    },
+    "Ε": {
+      "asked_s": 1.2016,
+      "realized_s": 1.5685,
+      "phonemes": 2
+    },
+    "Ι": {
+      "asked_s": 1.2016,
+      "realized_s": 1.5708,
+      "phonemes": 3
+    },
+    "Ο": {
+      "asked_s": 0.7488,
+      "realized_s": 0.6397,
+      "phonemes": 3
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "sworn-l1": {},
+      "sworn-l2": {},
+      "sworn-l3": {}
+    }
+  },
+  "walls": [
+    "line sworn-l3: rendered 2.287s against a 1.400s slot -- overhang 0.887s past its bar line, summed into the assembly, not trimmed"
+  ],
+  "bridge_wall_seconds": 55.26,
+  "wall_seconds": 59.1
+}

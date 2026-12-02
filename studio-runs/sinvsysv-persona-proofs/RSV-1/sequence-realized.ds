@@ -1,0 +1,41 @@
+[
+  {
+    "offset": 0.0,
+    "text": "あきのうた",
+    "lang": "ja",
+    "speaker": "Quoll",
+    "ph_seq": "ja/a ja/k ja/i ja/n ja/o ja/u ja/t ja/a",
+    "ph_dur": "0.4644 0.2322 0.2322 0.2322 0.2322 0.4644 0.2322 0.2322",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "1 2 2 1 2",
+    "note_seq": "A3 C4 B3 D4 C4",
+    "note_dur": "0.5435 0.5435 0.5435 0.5435 0.5435",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 2.9347826086956523,
+    "text": "うみのこえ",
+    "lang": "ja",
+    "speaker": "Quoll",
+    "ph_seq": "ja/u ja/m ja/i ja/n ja/o ja/k ja/o ja/e",
+    "ph_dur": "0.4598 0.2299 0.2299 0.2299 0.2299 0.2299 0.2299 0.4598",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "1 2 2 2 1",
+    "note_seq": "G3 A3 B3 C4 B3",
+    "note_dur": "0.5435 0.5435 0.5435 0.5435 0.5435",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 5.869565217391305,
+    "text": "えい",
+    "lang": "ja",
+    "speaker": "Quoll",
+    "ph_seq": "ja/e ja/i",
+    "ph_dur": "1.2365 1.2365",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "2",
+    "note_seq": "A3",
+    "note_dur": "1.5217",
+    "note_slur": "0"
+  }
+]

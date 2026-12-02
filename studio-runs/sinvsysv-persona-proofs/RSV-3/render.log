@@ -1,0 +1,19 @@
+[render_diffsinger] 3 lines, speakers ['Quoll']
+[render_diffsinger] [dur] sworn-l1: 205 frames (2.38s)
+[render_diffsinger] [dur] sworn-l2: 202 frames (2.35s)
+[render_diffsinger] [dur] sworn-l3: 218 frames (2.53s)
+[render_diffsinger] [pitch-path] sworn-l1: {'frames': 205, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] sworn-l1: voicing mean -27.54 tension mean 1.68
+[render_diffsinger] [pitch-path] sworn-l2: {'frames': 202, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] sworn-l2: voicing mean -27.53 tension mean 2.07
+[render_diffsinger] [pitch-path] sworn-l3: {'frames': 218, 'glides_vowel_vowel': 0, 'glides_consonant': 0, 'overshoots': 0, 'vibrato_spans': 2, 'scoops': 1}
+[render_diffsinger] [var] sworn-l3: voicing mean -19.54 tension mean 4.79
+[render_diffsinger] [acoustic] sworn-l1: mel (1, 205, 128)
+[render_diffsinger] [acoustic] sworn-l2: mel (1, 202, 128)
+[render_diffsinger] [acoustic] sworn-l3: mel (1, 218, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] sworn-l1.wav: 104960 samples (peak 0.252, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l2.wav: 103424 samples (peak 0.145, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l3.wav: 111616 samples (peak 0.201, gain 1.000)
+[render_diffsinger] [assembly] vocal.wav: 376216 samples (peak 0.252, gain 1.000)

@@ -1,0 +1,36 @@
+[sinvsysv-persona-proofs] sheet: sworn-phrase.abc written (347 B)
+[sinvsysv-persona-proofs] sheet: STRUCK: abc2ly + lilypond, 52968 bytes
+[sinvsysv-persona-proofs] BANK RSV-1: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (48.63s wall)
+[sinvsysv-persona-proofs] manifest: 3 lines, assembly 8.3425s, peak -12.21 dBFS, RMS -25.19 dBFS; walls: 1
+[sinvsysv-persona-proofs] BANK RSV-1: asked 7.3913s realized 8.3425s median| cents| 6.43 register -1200.71
+[sinvsysv-persona-proofs] BANK RSV-2: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (58.2s wall)
+[sinvsysv-persona-proofs] manifest: 3 lines, assembly 7.1246s, peak -11.65 dBFS, RMS -23.75 dBFS; walls: 1
+[sinvsysv-persona-proofs] BANK RSV-2: asked 6.2963s realized 7.1246s median| cents| 9.87 register -0.59
+[sinvsysv-persona-proofs] BANK RSV-3: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (73.15s wall)
+[sinvsysv-persona-proofs] manifest: 3 lines, assembly 8.531s, peak -11.96 dBFS, RMS -25.85 dBFS; walls: 1
+[sinvsysv-persona-proofs] BANK RSV-3: asked 7.5556s realized 8.531s median| cents| 12.43 register -1209.8
+[sinvsysv-persona-proofs] BANK RSV-4: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (81.72s wall)
+[sinvsysv-persona-proofs] manifest: 3 lines, assembly 8.1223s, peak -9.93 dBFS, RMS -23.1 dBFS; walls: 1
+[sinvsysv-persona-proofs] BANK RSV-4: asked 7.1579s realized 8.1223s median| cents| 9.99 register -4.99
+[sinvsysv-persona-proofs] BANK RSV-5: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (59.54s wall)
+[sinvsysv-persona-proofs] manifest: 3 lines, assembly 7.6872s, peak -11.26 dBFS, RMS -25.28 dBFS; walls: 1
+[sinvsysv-persona-proofs] BANK RSV-5: asked 6.8s realized 7.6872s median| cents| 13.57 register -1199.2
+[sinvsysv-persona-proofs] BANK RSV-T1: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (55.26s wall)
+[sinvsysv-persona-proofs] manifest: 3 lines, assembly 7.6872s, peak -10.23 dBFS, RMS -24.34 dBFS; walls: 1
+[sinvsysv-persona-proofs] BANK RSV-T1: asked 6.8s realized 7.6872s median| cents| 0.1 register -1199.99
+[sinvsysv-persona-proofs] BANK RSV-T2: building spec
+[sinvsysv-persona-proofs] bridge result: vocal.wav (269.4s wall)
+[sinvsysv-persona-proofs] manifest: 6 lines, assembly 15.0104s, peak -6.16 dBFS, RMS -23.75 dBFS; walls: 2
+[sinvsysv-persona-proofs] BANK RSV-T2: asked 14.1s realized 15.0104s median| cents| 9.9 register -0.69
+[sinvsysv-persona-proofs] PIECED fetch 노: 6720 B sha 3d8be5e7e777
+[sinvsysv-persona-proofs] PIECED fetch 래: 6912 B sha eebca2d8248e
+[sinvsysv-persona-proofs] PIECED fetch 해: 7104 B sha d9cb48f09455
+[sinvsysv-persona-proofs] PIECED: STRUCK 1.47s; per-unit cents [-0.2, -13.76, 'UNMEASURABLE']
+[sinvsysv-persona-proofs] report: RUN-REPORT.md + measurements.json written
+[sinvsysv-persona-proofs] DONE

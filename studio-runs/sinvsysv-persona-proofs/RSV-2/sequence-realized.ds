@@ -1,0 +1,41 @@
+[
+  {
+    "offset": 0.0,
+    "text": "あきのうた",
+    "lang": "ja",
+    "speaker": "Phascogale",
+    "ph_seq": "ja/a ja/k ja/i ja/n ja/o ja/u ja/t ja/a",
+    "ph_dur": "0.3994 0.1997 0.1997 0.1997 0.1997 0.3994 0.1997 0.1997",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "1 2 2 1 2",
+    "note_seq": "A4 C5 B4 D5 C5",
+    "note_dur": "0.4630 0.4630 0.4630 0.4630 0.4630",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 2.5,
+    "text": "うみのこえ",
+    "lang": "ja",
+    "speaker": "Phascogale",
+    "ph_seq": "ja/u ja/m ja/i ja/n ja/o ja/k ja/o ja/e",
+    "ph_dur": "0.3971 0.1985 0.1985 0.1985 0.1985 0.1985 0.1985 0.3971",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "1 2 2 2 1",
+    "note_seq": "G4 A4 B4 C5 B4",
+    "note_dur": "0.4630 0.4630 0.4630 0.4630 0.4630",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 5.0,
+    "text": "えい",
+    "lang": "ja",
+    "speaker": "Phascogale",
+    "ph_seq": "ja/e ja/i",
+    "ph_dur": "1.0623 1.0623",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "2",
+    "note_seq": "A4",
+    "note_dur": "1.2963",
+    "note_slur": "0"
+  }
+]

@@ -1,0 +1,1313 @@
+{
+  "run": "sinvsysv-persona-proofs",
+  "sheet": {
+    "abc": "sworn-phrase.abc",
+    "tempo": "Q:1/4=120 (quarter = 0.5 s; L3 hold 14/5 quarters = 1.4 s)",
+    "pdf": "sworn-phrase-sheet.pdf",
+    "engraving": "STRUCK: abc2ly + lilypond, 52968 bytes"
+  },
+  "bank": {
+    "RSV-1": {
+      "seat": "RSV-1",
+      "name": "AUDITVS",
+      "road": "BANK",
+      "speaker": "Quoll",
+      "gender": "M",
+      "register_offset_semitones": -12,
+      "tempo_factor": 0.92,
+      "pitch_path_applied": {
+        "vibrato_depth_cents": 20,
+        "vibrato_rate_hz": 5.0,
+        "scoop_cents": 50,
+        "overshoot_frac": 0.04
+      },
+      "asked_s": 7.3913,
+      "realized_s": 8.3425,
+      "n_notes": 11,
+      "n_aligned": 11,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 221.3907,
+          "conf": 0.983,
+          "cents": 10.91
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 260.307,
+          "conf": 0.959,
+          "cents": -8.75
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 246.8401,
+          "conf": 0.976,
+          "cents": -0.71
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 62,
+          "target_hz": 293.6648,
+          "measured_hz": 295.7706,
+          "conf": 0.992,
+          "cents": 12.37
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 259.9948,
+          "conf": 0.981,
+          "cents": -10.83
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 55,
+          "target_hz": 195.9977,
+          "measured_hz": 197.2093,
+          "conf": 0.981,
+          "cents": 10.67
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 219.4101,
+          "conf": 0.951,
+          "cents": -4.65
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 246.3196,
+          "conf": 0.976,
+          "cents": -4.37
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 260.655,
+          "conf": 0.986,
+          "cents": -6.43
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 247.7239,
+          "conf": 0.976,
+          "cents": 5.48
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.2008,
+          "conf": 0.972,
+          "cents": 1.58
+        }
+      ],
+      "median_abs_cents": 6.43,
+      "register_offset_cents_measured": -1200.71,
+      "vibrato": {
+        "line": "sworn-l3",
+        "state": "MEASURED",
+        "depth_cents_band": 7.71,
+        "depth_cents_p2p_half": 16.17,
+        "rate_hz": 5.63,
+        "steady_frames": 107,
+        "steady_s": 1.2423
+      },
+      "staircase": null,
+      "nine": {
+        "stations": {
+          "Α": 2,
+          "Ι": 3,
+          "Ο": 3,
+          "VV": 2,
+          "Ε": 2
+        },
+        "dispositions": {
+          "SEATED": 12,
+          "PASS_NATIVE": 6
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.473s against a 1.522s slot -- overhang 0.951s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-1/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 367904,
+        "duration_s": 8.3425,
+        "peak": 0.2451,
+        "peak_dbfs": -12.21,
+        "rms": 0.055,
+        "rms_dbfs": -25.19
+      },
+      "state": "STRUCK"
+    },
+    "RSV-2": {
+      "seat": "RSV-2",
+      "name": "VISVS",
+      "road": "BANK",
+      "speaker": "Phascogale",
+      "gender": "F",
+      "register_offset_semitones": 0,
+      "tempo_factor": 1.08,
+      "pitch_path_applied": {
+        "vibrato_depth_cents": 25,
+        "vibrato_rate_hz": 6.0,
+        "scoop_cents": 90,
+        "overshoot_frac": 0.08
+      },
+      "asked_s": 6.2963,
+      "realized_s": 7.1246,
+      "n_notes": 11,
+      "n_aligned": 11,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 443.4797,
+          "conf": 0.967,
+          "cents": 13.64
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 519.2702,
+          "conf": 0.983,
+          "cents": -13.22
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 493.3141,
+          "conf": 0.973,
+          "cents": -2.0
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 74,
+          "target_hz": 587.3295,
+          "measured_hz": 592.5067,
+          "conf": 0.991,
+          "cents": 15.19
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 520.2774,
+          "conf": 0.98,
+          "cents": -9.87
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 67,
+          "target_hz": 391.9954,
+          "measured_hz": 395.2965,
+          "conf": 0.987,
+          "cents": 14.52
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 438.7233,
+          "conf": 0.947,
+          "cents": -5.03
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 492.3362,
+          "conf": 0.972,
+          "cents": -5.43
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 523.0715,
+          "conf": 0.996,
+          "cents": -0.59
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 496.8282,
+          "conf": 0.977,
+          "cents": 10.29
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 440.6359,
+          "conf": 0.967,
+          "cents": 2.5
+        }
+      ],
+      "median_abs_cents": 9.87,
+      "register_offset_cents_measured": -0.59,
+      "vibrato": {
+        "line": "sworn-l3",
+        "state": "MEASURED",
+        "depth_cents_band": 12.13,
+        "depth_cents_p2p_half": 23.23,
+        "rate_hz": 6.48,
+        "steady_frames": 93,
+        "steady_s": 1.0797
+      },
+      "staircase": null,
+      "nine": {
+        "stations": {
+          "Α": 2,
+          "Ι": 3,
+          "Ο": 3,
+          "VV": 2,
+          "Ε": 2
+        },
+        "dispositions": {
+          "SEATED": 12,
+          "PASS_NATIVE": 6
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.125s against a 1.296s slot -- overhang 0.828s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-2/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 314196,
+        "duration_s": 7.1246,
+        "peak": 0.2617,
+        "peak_dbfs": -11.65,
+        "rms": 0.0649,
+        "rms_dbfs": -23.75
+      },
+      "state": "STRUCK"
+    },
+    "RSV-3": {
+      "seat": "RSV-3",
+      "name": "ODORATVS",
+      "road": "BANK",
+      "speaker": "Quoll",
+      "gender": "M",
+      "register_offset_semitones": -12,
+      "tempo_factor": 0.9,
+      "pitch_path_applied": {
+        "vibrato_depth_cents": 35,
+        "vibrato_rate_hz": 4.5,
+        "scoop_cents": 110,
+        "overshoot_frac": 0.05
+      },
+      "asked_s": 7.5556,
+      "realized_s": 8.531,
+      "n_notes": 11,
+      "n_aligned": 11,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 221.5847,
+          "conf": 0.944,
+          "cents": 12.43
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 258.4453,
+          "conf": 0.957,
+          "cents": -21.17
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 245.491,
+          "conf": 0.97,
+          "cents": -10.2
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 62,
+          "target_hz": 293.6648,
+          "measured_hz": 296.7869,
+          "conf": 0.974,
+          "cents": 18.31
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 258.757,
+          "conf": 0.97,
+          "cents": -19.09
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 55,
+          "target_hz": 195.9977,
+          "measured_hz": 197.2068,
+          "conf": 0.961,
+          "cents": 10.65
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 217.9052,
+          "conf": 0.954,
+          "cents": -16.56
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 243.9444,
+          "conf": 0.962,
+          "cents": -21.14
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 260.1492,
+          "conf": 0.967,
+          "cents": -9.8
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 247.2767,
+          "conf": 0.928,
+          "cents": 2.35
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.0835,
+          "conf": 0.896,
+          "cents": 0.66
+        }
+      ],
+      "median_abs_cents": 12.43,
+      "register_offset_cents_measured": -1209.8,
+      "vibrato": {
+        "line": "sworn-l3",
+        "state": "MEASURED",
+        "depth_cents_band": 11.65,
+        "depth_cents_p2p_half": 25.57,
+        "rate_hz": 4.7,
+        "steady_frames": 110,
+        "steady_s": 1.2771
+      },
+      "staircase": null,
+      "nine": {
+        "stations": {
+          "Α": 2,
+          "Ι": 3,
+          "Ο": 3,
+          "VV": 2,
+          "Ε": 2
+        },
+        "dispositions": {
+          "SEATED": 12,
+          "PASS_NATIVE": 6
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.531s against a 1.556s slot -- overhang 0.975s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-3/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 376216,
+        "duration_s": 8.531,
+        "peak": 0.2522,
+        "peak_dbfs": -11.96,
+        "rms": 0.051,
+        "rms_dbfs": -25.85
+      },
+      "state": "STRUCK"
+    },
+    "RSV-4": {
+      "seat": "RSV-4",
+      "name": "GVSTVS",
+      "road": "BANK",
+      "speaker": "Phascogale",
+      "gender": "F",
+      "register_offset_semitones": 0,
+      "tempo_factor": 0.95,
+      "pitch_path_applied": {
+        "vibrato_depth_cents": 40,
+        "vibrato_rate_hz": 5.0,
+        "scoop_cents": 80,
+        "overshoot_frac": 0.1
+      },
+      "asked_s": 7.1579,
+      "realized_s": 8.1223,
+      "n_notes": 11,
+      "n_aligned": 11,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 445.372,
+          "conf": 0.95,
+          "cents": 21.01
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 517.2782,
+          "conf": 0.963,
+          "cents": -19.88
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 491.0415,
+          "conf": 0.951,
+          "cents": -9.99
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 74,
+          "target_hz": 587.3295,
+          "measured_hz": 594.9778,
+          "conf": 0.988,
+          "cents": 22.4
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 518.1493,
+          "conf": 0.967,
+          "cents": -16.96
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 67,
+          "target_hz": 391.9954,
+          "measured_hz": 396.6763,
+          "conf": 0.973,
+          "cents": 20.55
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 438.7334,
+          "conf": 0.881,
+          "cents": -4.99
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 491.055,
+          "conf": 0.961,
+          "cents": -9.94
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 521.2216,
+          "conf": 0.976,
+          "cents": -6.73
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 495.3844,
+          "conf": 0.937,
+          "cents": 5.25
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 440.7202,
+          "conf": 0.906,
+          "cents": 2.83
+        }
+      ],
+      "median_abs_cents": 9.99,
+      "register_offset_cents_measured": -4.99,
+      "vibrato": {
+        "line": "sworn-l3",
+        "state": "MEASURED",
+        "depth_cents_band": 15.49,
+        "depth_cents_p2p_half": 32.92,
+        "rate_hz": 5.69,
+        "steady_frames": 106,
+        "steady_s": 1.2307
+      },
+      "staircase": null,
+      "nine": {
+        "stations": {
+          "Α": 2,
+          "Ι": 3,
+          "Ο": 3,
+          "VV": 2,
+          "Ε": 2
+        },
+        "dispositions": {
+          "SEATED": 12,
+          "PASS_NATIVE": 6
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.438s against a 1.474s slot -- overhang 0.964s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-4/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 358194,
+        "duration_s": 8.1223,
+        "peak": 0.3187,
+        "peak_dbfs": -9.93,
+        "rms": 0.07,
+        "rms_dbfs": -23.1
+      },
+      "state": "STRUCK"
+    },
+    "RSV-5": {
+      "seat": "RSV-5",
+      "name": "VOCALIS",
+      "road": "BANK",
+      "speaker": "Civet",
+      "gender": "M",
+      "register_offset_semitones": -12,
+      "tempo_factor": 1.0,
+      "pitch_path_applied": "True (house defaults)",
+      "asked_s": 6.8,
+      "realized_s": 7.6872,
+      "n_notes": 11,
+      "n_aligned": 11,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 222.236,
+          "conf": 0.951,
+          "cents": 17.51
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 259.4278,
+          "conf": 0.908,
+          "cents": -14.6
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 246.6706,
+          "conf": 0.955,
+          "cents": -1.9
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 62,
+          "target_hz": 293.6648,
+          "measured_hz": 296.6805,
+          "conf": 0.99,
+          "cents": 17.69
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 259.5072,
+          "conf": 0.97,
+          "cents": -14.08
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 55,
+          "target_hz": 195.9977,
+          "measured_hz": 197.9945,
+          "conf": 0.971,
+          "cents": 17.55
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.1021,
+          "conf": 0.929,
+          "cents": 0.8
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 245.9002,
+          "conf": 0.95,
+          "cents": -7.32
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 261.0509,
+          "conf": 0.971,
+          "cents": -3.81
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 248.8846,
+          "conf": 0.947,
+          "cents": 13.57
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.6916,
+          "conf": 0.949,
+          "cents": 5.43
+        }
+      ],
+      "median_abs_cents": 13.57,
+      "register_offset_cents_measured": -1199.2,
+      "vibrato": {
+        "line": "sworn-l3",
+        "state": "MEASURED",
+        "depth_cents_band": 13.26,
+        "depth_cents_p2p_half": 25.52,
+        "rate_hz": 6.09,
+        "steady_frames": 99,
+        "steady_s": 1.1494
+      },
+      "staircase": null,
+      "nine": {
+        "stations": {
+          "Α": 2,
+          "Ι": 3,
+          "Ο": 3,
+          "VV": 2,
+          "Ε": 2
+        },
+        "dispositions": {
+          "SEATED": 12,
+          "PASS_NATIVE": 6
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.287s against a 1.400s slot -- overhang 0.887s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-5/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 339004,
+        "duration_s": 7.6872,
+        "peak": 0.2735,
+        "peak_dbfs": -11.26,
+        "rms": 0.0545,
+        "rms_dbfs": -25.28
+      },
+      "state": "STRUCK"
+    },
+    "RSV-T1": {
+      "seat": "RSV-T1",
+      "name": "VESTIGATOR",
+      "road": "BANK",
+      "speaker": "Civet",
+      "gender": "M",
+      "register_offset_semitones": -12,
+      "tempo_factor": 1.0,
+      "pitch_path_applied": "omitted (staircase)",
+      "asked_s": 6.8,
+      "realized_s": 7.6872,
+      "n_notes": 11,
+      "n_aligned": 11,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.0118,
+          "conf": 0.99,
+          "cents": 0.09
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 261.6412,
+          "conf": 0.994,
+          "cents": 0.1
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 246.9425,
+          "conf": 0.987,
+          "cents": 0.01
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 62,
+          "target_hz": 293.6648,
+          "measured_hz": 293.6662,
+          "conf": 0.997,
+          "cents": 0.01
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 261.532,
+          "conf": 0.992,
+          "cents": -0.62
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 55,
+          "target_hz": 195.9977,
+          "measured_hz": 196.0446,
+          "conf": 0.995,
+          "cents": 0.41
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.0021,
+          "conf": 0.994,
+          "cents": 0.02
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 246.8606,
+          "conf": 0.984,
+          "cents": -0.57
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 60,
+          "target_hz": 261.6256,
+          "measured_hz": 261.6274,
+          "conf": 0.995,
+          "cents": 0.01
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 59,
+          "target_hz": 246.9417,
+          "measured_hz": 246.9197,
+          "conf": 0.992,
+          "cents": -0.15
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 57,
+          "target_hz": 220.0,
+          "measured_hz": 220.1249,
+          "conf": 0.993,
+          "cents": 0.98
+        }
+      ],
+      "median_abs_cents": 0.1,
+      "register_offset_cents_measured": -1199.99,
+      "vibrato": null,
+      "staircase": [
+        {
+          "text": "あきのうた",
+          "note_seq": "A3 C4 B3 D4 C4",
+          "midis": [
+            57,
+            60,
+            59,
+            62,
+            60
+          ],
+          "steps_semitones": [
+            3,
+            -1,
+            3,
+            -2
+          ]
+        },
+        {
+          "text": "うみのこえ",
+          "note_seq": "G3 A3 B3 C4 B3",
+          "midis": [
+            55,
+            57,
+            59,
+            60,
+            59
+          ],
+          "steps_semitones": [
+            2,
+            2,
+            1,
+            -1
+          ]
+        },
+        {
+          "text": "えい",
+          "note_seq": "A3",
+          "midis": [
+            57
+          ],
+          "steps_semitones": []
+        }
+      ],
+      "nine": {
+        "stations": {
+          "Α": 2,
+          "Ι": 3,
+          "Ο": 3,
+          "VV": 2,
+          "Ε": 2
+        },
+        "dispositions": {
+          "SEATED": 12,
+          "PASS_NATIVE": 6
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.287s against a 1.400s slot -- overhang 0.887s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T1/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 339004,
+        "duration_s": 7.6872,
+        "peak": 0.3079,
+        "peak_dbfs": -10.23,
+        "rms": 0.0607,
+        "rms_dbfs": -24.34
+      },
+      "state": "STRUCK"
+    },
+    "RSV-T2": {
+      "seat": "RSV-T2",
+      "name": "JANVS",
+      "road": "BANK",
+      "speaker": "Phascogale",
+      "gender": "F",
+      "register_offset_semitones": 0,
+      "tempo_factor": 1.0,
+      "pitch_path_applied": {
+        "scoop_cents": 120,
+        "overshoot_frac": 0.1,
+        "vibrato_depth_cents": 30
+      },
+      "asked_s": 14.1,
+      "realized_s": 15.0104,
+      "n_notes": 22,
+      "n_aligned": 22,
+      "per_note": [
+        {
+          "line": "sworn-l1",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 444.5429,
+          "conf": 0.972,
+          "cents": 17.78
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 518.9098,
+          "conf": 0.973,
+          "cents": -14.42
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 491.5215,
+          "conf": 0.968,
+          "cents": -8.3
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 74,
+          "target_hz": 587.3295,
+          "measured_hz": 593.6753,
+          "conf": 0.996,
+          "cents": 18.6
+        },
+        {
+          "line": "sworn-l1",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 518.7417,
+          "conf": 0.983,
+          "cents": -14.98
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 67,
+          "target_hz": 391.9954,
+          "measured_hz": 395.5792,
+          "conf": 0.989,
+          "cents": 15.76
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 439.8743,
+          "conf": 0.957,
+          "cents": -0.49
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 491.8441,
+          "conf": 0.981,
+          "cents": -7.16
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 72,
+          "target_hz": 523.2511,
+          "measured_hz": 521.618,
+          "conf": 0.988,
+          "cents": -5.41
+        },
+        {
+          "line": "sworn-l2",
+          "midi": 71,
+          "target_hz": 493.8833,
+          "measured_hz": 496.9654,
+          "conf": 0.967,
+          "cents": 10.77
+        },
+        {
+          "line": "sworn-l3",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 440.4856,
+          "conf": 0.95,
+          "cents": 1.91
+        },
+        {
+          "line": "sworn-l1b",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 442.3012,
+          "conf": 0.955,
+          "cents": 9.03
+        },
+        {
+          "line": "sworn-l1b",
+          "midi": 66,
+          "target_hz": 369.9944,
+          "measured_hz": 367.063,
+          "conf": 0.952,
+          "cents": -13.77
+        },
+        {
+          "line": "sworn-l1b",
+          "midi": 67,
+          "target_hz": 391.9954,
+          "measured_hz": 391.3888,
+          "conf": 0.965,
+          "cents": -2.68
+        },
+        {
+          "line": "sworn-l1b",
+          "midi": 64,
+          "target_hz": 329.6276,
+          "measured_hz": 333.1713,
+          "conf": 0.991,
+          "cents": 18.51
+        },
+        {
+          "line": "sworn-l1b",
+          "midi": 66,
+          "target_hz": 369.9944,
+          "measured_hz": 366.9177,
+          "conf": 0.976,
+          "cents": -14.46
+        },
+        {
+          "line": "sworn-l2b",
+          "midi": 67,
+          "target_hz": 391.9954,
+          "measured_hz": 395.9054,
+          "conf": 0.992,
+          "cents": 17.18
+        },
+        {
+          "line": "sworn-l2b",
+          "midi": 65,
+          "target_hz": 349.2282,
+          "measured_hz": 349.0483,
+          "conf": 0.943,
+          "cents": -0.89
+        },
+        {
+          "line": "sworn-l2b",
+          "midi": 63,
+          "target_hz": 311.127,
+          "measured_hz": 310.3715,
+          "conf": 0.959,
+          "cents": -4.21
+        },
+        {
+          "line": "sworn-l2b",
+          "midi": 62,
+          "target_hz": 293.6648,
+          "measured_hz": 292.7208,
+          "conf": 0.973,
+          "cents": -5.57
+        },
+        {
+          "line": "sworn-l2b",
+          "midi": 63,
+          "target_hz": 311.127,
+          "measured_hz": 313.1479,
+          "conf": 0.948,
+          "cents": 11.21
+        },
+        {
+          "line": "sworn-l3b",
+          "midi": 69,
+          "target_hz": 440.0,
+          "measured_hz": 440.7822,
+          "conf": 0.953,
+          "cents": 3.07
+        }
+      ],
+      "median_abs_cents": 9.9,
+      "register_offset_cents_measured": -0.69,
+      "vibrato": {
+        "face_a_l3": {
+          "line": "sworn-l3",
+          "state": "MEASURED",
+          "depth_cents_band": 13.58,
+          "depth_cents_p2p_half": 26.91,
+          "rate_hz": 5.97,
+          "steady_frames": 101,
+          "steady_s": 1.1726
+        },
+        "face_b_l3b": {
+          "line": "sworn-l3b",
+          "state": "MEASURED",
+          "depth_cents_band": 13.58,
+          "depth_cents_p2p_half": 26.91,
+          "rate_hz": 5.97,
+          "steady_frames": 101,
+          "steady_s": 1.1726
+        },
+        "headline": {
+          "line": "sworn-l3",
+          "state": "MEASURED",
+          "depth_cents_band": 13.58,
+          "depth_cents_p2p_half": 26.91,
+          "rate_hz": 5.97,
+          "steady_frames": 101,
+          "steady_s": 1.1726
+        }
+      },
+      "staircase": null,
+      "nine": {
+        "stations": {
+          "Α": 4,
+          "Ι": 6,
+          "Ο": 6,
+          "VV": 4,
+          "Ε": 4
+        },
+        "dispositions": {
+          "SEATED": 24,
+          "PASS_NATIVE": 12
+        }
+      },
+      "walls": [
+        "line sworn-l3: rendered 2.310s against a 1.400s slot -- overhang 0.910s past its bar line, summed into the assembly, not trimmed",
+        "line sworn-l3b: rendered 2.310s against a 1.400s slot -- overhang 0.910s past its bar line, summed into the assembly, not trimmed"
+      ],
+      "assembly_file": "vocal.wav",
+      "assembly_measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-T2/vocal.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 661958,
+        "duration_s": 15.0104,
+        "peak": 0.492,
+        "peak_dbfs": -6.16,
+        "rms": 0.0649,
+        "rms_dbfs": -23.75
+      },
+      "state": "STRUCK"
+    }
+  },
+  "pieced": {
+    "road": "PIECED",
+    "state": "STRUCK",
+    "phrase": "노래해",
+    "inventory": [
+      {
+        "syllable": "노",
+        "target_midi": 69,
+        "url": "https://translate.google.com/translate_tts?ie=UTF-8&q=%EB%85%B8&tl=ko&client=tw-ob",
+        "bytes": 6720,
+        "sha256_12": "3d8be5e7e777",
+        "decoded_s": 0.84,
+        "trim_bounds_s": [
+          0.1,
+          0.58
+        ],
+        "measured_f0_hz": 102.85,
+        "target_hz": 440.0,
+        "rate_ratio": 0.2338
+      },
+      {
+        "syllable": "래",
+        "target_midi": 72,
+        "url": "https://translate.google.com/translate_tts?ie=UTF-8&q=%EB%9E%98&tl=ko&client=tw-ob",
+        "bytes": 6912,
+        "sha256_12": "5f66597cacb8",
+        "decoded_s": 0.864,
+        "trim_bounds_s": [
+          0.08,
+          0.62
+        ],
+        "measured_f0_hz": 104.1,
+        "target_hz": 523.2511,
+        "rate_ratio": 0.199
+      },
+      {
+        "syllable": "해",
+        "target_midi": 71,
+        "url": "https://translate.google.com/translate_tts?ie=UTF-8&q=%ED%95%B4&tl=ko&client=tw-ob",
+        "bytes": 7104,
+        "sha256_12": "f9201fe7812e",
+        "decoded_s": 0.888,
+        "trim_bounds_s": [
+          0.24,
+          0.62
+        ],
+        "measured_f0_hz": 90.79,
+        "target_hz": 493.8833,
+        "rate_ratio": 0.1838
+      }
+    ],
+    "file": "pieced-vocalis-ko.wav",
+    "rms_target": 0.1,
+    "duration_s": 1.47,
+    "per_unit": [
+      {
+        "syllable": "노",
+        "target_midi": 69,
+        "target_hz": 440.0,
+        "realized_hz": 439.95,
+        "conf": 0.917,
+        "cents": -0.2
+      },
+      {
+        "syllable": "래",
+        "target_midi": 72,
+        "target_hz": 523.2511,
+        "realized_hz": 519.06,
+        "conf": 0.806,
+        "cents": -13.93
+      },
+      {
+        "syllable": "해",
+        "target_midi": 71,
+        "target_hz": 493.8833,
+        "state": "UNMEASURABLE",
+        "reason": "read-back autocorr confidence 0.25 under the 0.30 gate"
+      }
+    ],
+    "seams": [
+      {
+        "join": 1,
+        "at_s": 0.485,
+        "max_abs_delta": 0.0
+      },
+      {
+        "join": 2,
+        "at_s": 0.97,
+        "max_abs_delta": 0.0
+      }
+    ],
+    "median_interior_abs_delta": 0.026611,
+    "voiced_runs_s": [
+      [
+        0.1939,
+        0.306
+      ],
+      [
+        0.682,
+        0.7887
+      ],
+      [
+        1.1851,
+        1.2549
+      ]
+    ],
+    "ceiling_samples": 2,
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/pieced-vocalis-ko.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 64828,
+      "duration_s": 1.47,
+      "peak": 1.0,
+      "peak_dbfs": -0.0,
+      "rms": 0.1,
+      "rms_dbfs": -20.0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[render_diffsinger] 6 lines, speakers ['Phascogale']
+[render_diffsinger] [dur] sworn-l1: 185 frames (2.15s)
+[render_diffsinger] [dur] sworn-l2: 183 frames (2.12s)
+[render_diffsinger] [dur] sworn-l3: 199 frames (2.31s)
+[render_diffsinger] [dur] sworn-l1b: 186 frames (2.16s)
+[render_diffsinger] [dur] sworn-l2b: 183 frames (2.12s)
+[render_diffsinger] [dur] sworn-l3b: 199 frames (2.31s)
+[render_diffsinger] [pitch-path] sworn-l1: {'frames': 185, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] sworn-l1: voicing mean -22.40 tension mean 1.17
+[render_diffsinger] [pitch-path] sworn-l2: {'frames': 183, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] sworn-l2: voicing mean -24.47 tension mean 0.63
+[render_diffsinger] [pitch-path] sworn-l3: {'frames': 199, 'glides_vowel_vowel': 0, 'glides_consonant': 0, 'overshoots': 0, 'vibrato_spans': 2, 'scoops': 1}
+[render_diffsinger] [var] sworn-l3: voicing mean -18.88 tension mean 1.79
+[render_diffsinger] [pitch-path] sworn-l1b: {'frames': 186, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] sworn-l1b: voicing mean -26.04 tension mean 1.19
+[render_diffsinger] [pitch-path] sworn-l2b: {'frames': 183, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] sworn-l2b: voicing mean -26.99 tension mean 1.07
+[render_diffsinger] [pitch-path] sworn-l3b: {'frames': 199, 'glides_vowel_vowel': 0, 'glides_consonant': 0, 'overshoots': 0, 'vibrato_spans': 2, 'scoops': 1}
+[render_diffsinger] [var] sworn-l3b: voicing mean -19.60 tension mean 1.67
+[render_diffsinger] [acoustic] sworn-l1: mel (1, 185, 128)
+[render_diffsinger] [acoustic] sworn-l2: mel (1, 183, 128)
+[render_diffsinger] [acoustic] sworn-l3: mel (1, 199, 128)
+[render_diffsinger] [acoustic] sworn-l1b: mel (1, 186, 128)
+[render_diffsinger] [acoustic] sworn-l2b: mel (1, 183, 128)
+[render_diffsinger] [acoustic] sworn-l3b: mel (1, 199, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] sworn-l1.wav: 94720 samples (peak 0.309, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l2.wav: 93696 samples (peak 0.223, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l3.wav: 101888 samples (peak 0.300, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l1b.wav: 95232 samples (peak 0.310, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l2b.wav: 93696 samples (peak 0.159, gain 1.000)
+[render_diffsinger] [vocoder] sworn-l3b.wav: 101888 samples (peak 0.303, gain 1.000)
+[render_diffsinger] [assembly] vocal.wav: 661958 samples (peak 0.492, gain 1.000)

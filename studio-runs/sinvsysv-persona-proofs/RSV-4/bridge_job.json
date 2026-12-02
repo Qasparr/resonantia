@@ -1,0 +1,239 @@
+{
+  "bank_dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+  "vocoder_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02",
+  "lab_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger",
+  "out_dir": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-4",
+  "threads": 4,
+  "lines": [
+    {
+      "id": "sworn-l1",
+      "speaker": "Phascogale",
+      "tokens": [
+        58,
+        76,
+        74,
+        82,
+        85,
+        98,
+        94,
+        58
+      ],
+      "languages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ph_midi": [
+        69,
+        72,
+        72,
+        71,
+        71,
+        74,
+        72,
+        72
+      ],
+      "word_div": [
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      "word_dur": [
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "ph_names": [
+        "a",
+        "k",
+        "i",
+        "n",
+        "o",
+        "u",
+        "t",
+        "a"
+      ],
+      "ph_note": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "ph_is_vowel": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "sworn-l2",
+      "speaker": "Phascogale",
+      "tokens": [
+        98,
+        80,
+        74,
+        82,
+        85,
+        76,
+        85,
+        66
+      ],
+      "languages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "ph_midi": [
+        67,
+        69,
+        69,
+        71,
+        71,
+        72,
+        72,
+        71
+      ],
+      "word_div": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "word_dur": [
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "ph_names": [
+        "u",
+        "m",
+        "i",
+        "n",
+        "o",
+        "k",
+        "o",
+        "e"
+      ],
+      "ph_note": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "ph_is_vowel": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "sworn-l3",
+      "speaker": "Phascogale",
+      "tokens": [
+        66,
+        74
+      ],
+      "languages": [
+        2,
+        2
+      ],
+      "ph_midi": [
+        69,
+        69
+      ],
+      "word_div": [
+        2
+      ],
+      "word_dur": [
+        127
+      ],
+      "ph_names": [
+        "e",
+        "i"
+      ],
+      "ph_note": [
+        0,
+        0
+      ],
+      "ph_is_vowel": [
+        true,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false
+      ]
+    }
+  ],
+  "assembly": {
+    "file": "vocal.wav",
+    "total_s": 7.157894736842106,
+    "offsets_s": {
+      "sworn-l1": 0.0,
+      "sworn-l2": 2.842105263157895,
+      "sworn-l3": 5.68421052631579
+    }
+  },
+  "pitch_path": {
+    "vibrato_depth_cents": 40,
+    "vibrato_rate_hz": 5.0,
+    "scoop_cents": 80,
+    "overshoot_frac": 0.1
+  },
+  "save_f0": true
+}

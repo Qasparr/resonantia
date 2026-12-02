@@ -1,0 +1,262 @@
+{
+  "title": "SINVSYSV persona RSV-4 GVSTVS -- sworn phrase",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "sworn-l1",
+      "text": "あきのうた",
+      "lang": "ja",
+      "speaker": "Phascogale",
+      "offset_s": 0.0,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.6316,
+      "rendered_s": 2.2291,
+      "frames": 192,
+      "seats": {
+        "VV": {
+          "asked_s": 0.5224,
+          "realized_s": 0.4458,
+          "phonemes": 1
+        },
+        "Α": {
+          "asked_s": 0.7837,
+          "realized_s": 0.6687,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.2612,
+          "realized_s": 0.2229,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.2612,
+          "realized_s": 0.2229,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/sworn-l1.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-4/lines/sworn-l1.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 98304,
+        "duration_s": 2.2291,
+        "peak": 0.3187,
+        "peak_dbfs": -9.93,
+        "rms": 0.0779,
+        "rms_dbfs": -22.17
+      }
+    },
+    {
+      "id": "sworn-l2",
+      "text": "うみのこえ",
+      "lang": "ja",
+      "speaker": "Phascogale",
+      "offset_s": 2.842105263157895,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.6316,
+      "rendered_s": 2.2407,
+      "frames": 193,
+      "seats": {
+        "VV": {
+          "asked_s": 0.5224,
+          "realized_s": 0.4481,
+          "phonemes": 1
+        },
+        "Ε": {
+          "asked_s": 0.5224,
+          "realized_s": 0.4481,
+          "phonemes": 1
+        },
+        "Ι": {
+          "asked_s": 0.2612,
+          "realized_s": 0.2241,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.5224,
+          "realized_s": 0.4481,
+          "phonemes": 2
+        }
+      },
+      "file": "lines/sworn-l2.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-4/lines/sworn-l2.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 98816,
+        "duration_s": 2.2407,
+        "peak": 0.2193,
+        "peak_dbfs": -13.18,
+        "rms": 0.0618,
+        "rms_dbfs": -24.18
+      }
+    },
+    {
+      "id": "sworn-l3",
+      "text": "えい",
+      "lang": "ja",
+      "speaker": "Phascogale",
+      "offset_s": 5.68421052631579,
+      "morae": 1,
+      "phonemes": 2,
+      "notes": 1,
+      "asked_s": 1.4737,
+      "rendered_s": 2.4381,
+      "frames": 210,
+      "seats": {
+        "Ε": {
+          "asked_s": 0.7372,
+          "realized_s": 1.219,
+          "phonemes": 1
+        },
+        "Ι": {
+          "asked_s": 0.7372,
+          "realized_s": 1.219,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/sworn-l3.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-4/lines/sworn-l3.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 107520,
+        "duration_s": 2.4381,
+        "peak": 0.2695,
+        "peak_dbfs": -11.39,
+        "rms": 0.0851,
+        "rms_dbfs": -21.4
+      }
+    }
+  ],
+  "assembly": {
+    "file": "vocal.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/sinvsysv-persona-proofs/RSV-4/vocal.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 358194,
+      "duration_s": 8.1223,
+      "peak": 0.3187,
+      "peak_dbfs": -9.93,
+      "rms": 0.07,
+      "rms_dbfs": -23.1
+    }
+  },
+  "nine": {
+    "stations": {
+      "Α": 2,
+      "Ι": 3,
+      "Ο": 3,
+      "VV": 2,
+      "Ε": 2
+    },
+    "dispositions": {
+      "SEATED": 12,
+      "PASS_NATIVE": 6
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 1.0449,
+      "realized_s": 0.894,
+      "phonemes": 2
+    },
+    "Α": {
+      "asked_s": 0.7837,
+      "realized_s": 0.6687,
+      "phonemes": 2
+    },
+    "Ε": {
+      "asked_s": 1.2597,
+      "realized_s": 1.6672,
+      "phonemes": 2
+    },
+    "Ι": {
+      "asked_s": 1.2597,
+      "realized_s": 1.666,
+      "phonemes": 3
+    },
+    "Ο": {
+      "asked_s": 0.7837,
+      "realized_s": 0.6711,
+      "phonemes": 3
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "sworn-l1": {},
+      "sworn-l2": {},
+      "sworn-l3": {}
+    }
+  },
+  "walls": [
+    "line sworn-l3: rendered 2.438s against a 1.474s slot -- overhang 0.964s past its bar line, summed into the assembly, not trimmed"
+  ],
+  "bridge_wall_seconds": 81.72,
+  "wall_seconds": 86.69,
+  "pitch_path": {
+    "engaged": true,
+    "params": {
+      "vibrato_depth_cents": 40,
+      "vibrato_rate_hz": 5.0,
+      "scoop_cents": 80,
+      "overshoot_frac": 0.1
+    },
+    "per_line": {
+      "sworn-l1": {
+        "frames": 192,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 3,
+        "overshoots": 4,
+        "vibrato_spans": 5,
+        "scoops": 1
+      },
+      "sworn-l2": {
+        "frames": 193,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 3,
+        "overshoots": 4,
+        "vibrato_spans": 5,
+        "scoops": 1
+      },
+      "sworn-l3": {
+        "frames": 210,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 0,
+        "overshoots": 0,
+        "vibrato_spans": 2,
+        "scoops": 1
+      }
+    },
+    "f0_files": {
+      "sworn-l1": {
+        "staircase": "f0/sworn-l1.staircase.npy",
+        "emitted": "f0/sworn-l1.f0.npy"
+      },
+      "sworn-l2": {
+        "staircase": "f0/sworn-l2.staircase.npy",
+        "emitted": "f0/sworn-l2.f0.npy"
+      },
+      "sworn-l3": {
+        "staircase": "f0/sworn-l3.staircase.npy",
+        "emitted": "f0/sworn-l3.f0.npy"
+      }
+    }
+  }
+}

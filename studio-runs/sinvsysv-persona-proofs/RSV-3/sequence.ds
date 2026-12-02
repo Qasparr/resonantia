@@ -1,0 +1,41 @@
+[
+  {
+    "offset": 0.0,
+    "text": "あきのうた",
+    "lang": "ja",
+    "speaker": "Quoll",
+    "ph_seq": "ja/a ja/k ja/i ja/n ja/o ja/u ja/t ja/a",
+    "ph_dur": "0.5573 0.2786 0.2786 0.2786 0.2786 0.5573 0.2786 0.2786",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "1 2 2 1 2",
+    "note_seq": "A3 C4 B3 D4 C4",
+    "note_dur": "0.5556 0.5556 0.5556 0.5556 0.5556",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 3.0,
+    "text": "うみのこえ",
+    "lang": "ja",
+    "speaker": "Quoll",
+    "ph_seq": "ja/u ja/m ja/i ja/n ja/o ja/k ja/o ja/e",
+    "ph_dur": "0.5573 0.2786 0.2786 0.2786 0.2786 0.2786 0.2786 0.5573",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "1 2 2 2 1",
+    "note_seq": "G3 A3 B3 C4 B3",
+    "note_dur": "0.5556 0.5556 0.5556 0.5556 0.5556",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 6.0,
+    "text": "えい",
+    "lang": "ja",
+    "speaker": "Quoll",
+    "ph_seq": "ja/e ja/i",
+    "ph_dur": "0.7779 0.7779",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "2",
+    "note_seq": "A3",
+    "note_dur": "1.5556",
+    "note_slur": "0"
+  }
+]
