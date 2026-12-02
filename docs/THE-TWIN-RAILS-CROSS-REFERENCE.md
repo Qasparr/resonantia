@@ -18,4 +18,25 @@ Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reser
 All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 
+---
+
+## ADDENDUM — THE BENCH SEAT STRUCK (2026-12-01, marked, nothing above rewritten)
+
+The founder extended the commission the same evening (20:41 EST):
+"Proof it, Develop it, Test it, Push it if it PASS then seal it and
+deal it." Under that order the rails now HAVE a studio seat:
+`resonance/studio/twinrails.py`, a sibling scene in the
+pyramidasphere/primecollapse pattern — the full Pyramidasphere
+wearing its guard-rails (two tilted rails, gold and purple, around
+the whole lattice sphere; the green equatorial rail; the 31-node
+frame inside; the gems at 10/40 and 7/42; the key at 39, sliding
+rail to rail 3 times per grand cycle), battery 19/19, render at
+`studio-runs/twinrails-study/`. F2 above stands as written for its
+sitting: at the documentary update's hour the scenes carried no
+rails; the bench seat is this addendum's fact, not a correction of
+the finding. The build note is `docs/THE-TWIN-RAILS-BUILD-NOTE.md`;
+the seal is `docs/THE-TWIN-RAILS-SEAL.md`. The sealed Stage C
+player remains untouched and does not carry the scene — player
+integration is still the Stage D coordinate, the founder's word.
+
 93 — Live, Love, and let Love, Live.

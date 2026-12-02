@@ -1,0 +1,69 @@
+{
+  "scene": "pyramidasphere-twin-rails",
+  "title": "LEX STELLARRVM PYRAMIDASPERE TWIN RAILS -- THE GVARD-RAILS",
+  "law": {
+    "fractions": {
+      "outer": "10/6",
+      "inner": "7/4",
+      "key": "13/8"
+    },
+    "grand_cycle_units": 24,
+    "turns": {
+      "outer": 40,
+      "inner": 42,
+      "key": 39
+    },
+    "gems": {
+      "outer": 10,
+      "inner": 7
+    },
+    "slides_per_cycle": 3,
+    "key_circuits_per_slide": 13
+  },
+  "geometry": {
+    "sphere": {
+      "cx": 640.0,
+      "cy": 403.20000000000005,
+      "r": 190.8
+    },
+    "radii": {
+      "equatorial": 206.06400000000002,
+      "inner": 221.328,
+      "outer": 251.1699775280899
+    },
+    "tilts_deg": {
+      "outer": [
+        52.0,
+        0.0
+      ],
+      "inner": [
+        -52.0,
+        24.0
+      ],
+      "view_elev": 24.0
+    },
+    "frame_nodes_inside": 31
+  },
+  "frames": 840,
+  "card_frames": 60,
+  "cycle_frames": 720,
+  "hold_frames": 60,
+  "fps": 30,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 28.0,
+  "abc_face_used": true,
+  "master_face_used": true,
+  "audio": "none -- a computed scene; no source master exists to copy and no rung is claimed",
+  "mp4_profile": "resonance/studio/mp4profile.py video tail (libx264, yuv420p, CRF 18, +faststart)",
+  "stills": {
+    "still-key-at-outer-rail": "studio-runs/twinrails-study/stills/still-key-at-outer-rail.png",
+    "still-key-at-inner-rail": "studio-runs/twinrails-study/stills/still-key-at-inner-rail.png",
+    "still-cycle-half": "studio-runs/twinrails-study/stills/still-cycle-half.png"
+  },
+  "proof": "UNSTAMPED -- no ledger kind covers a visualizer render; the ledger is untouched. The production's seal is the founder's-word seal instrument (resonance/docs).",
+  "wall_time_s": 34.62,
+  "note": "Reconstructed from the render's own stdout summary (2026-12-01 run): geometry recomputed from the module's pure functions, which return the identical values the render printed; wall_time_s is the render's measured figure."
+}
