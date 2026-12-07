@@ -1,0 +1,48 @@
+--- reference/gemini-matches-and-gold/matches_and_gold__2__25_ajgz.mp3
+    sha256 2f6afe495c1d48aa9356a47f7e4700611ec63ca07d6869d87c8344756f60f083
+    mp3 · 181.864 s · 4371545 bytes · 192299 bps
+--- reference/gemini-still-water/the_weight_of_the_water_24_3i4t.mp3
+    sha256 db0cdf2c96e9e6d6431feb0b4fbbd317ecebbe29dfc6f03b2cee49bb05157bd1
+    mp3 · 160.705 s · 3863053 bytes · 192305 bps
+--- reference/gemini-dearborn-to-brightmoor/dearborn_to_brightmoor_26_b6wq.mp3
+    sha256 dd492c7adc48c9ec8a8fa4f980bc0430ba0c4d24cba6d92eb743424ed806469a
+    mp3 · 178.442 s · 4289416 bytes · 192304 bps
+=== JSON ===
+[
+ {
+  "path": "reference/gemini-matches-and-gold/matches_and_gold__2__25_ajgz.mp3",
+  "sha256": "2f6afe495c1d48aa9356a47f7e4700611ec63ca07d6869d87c8344756f60f083",
+  "format_name": "mp3",
+  "duration_s": 181.864,
+  "size_bytes": 4371545,
+  "bit_rate": 192299,
+  "tags": {},
+  "stream_tags": [
+   {}
+  ]
+ },
+ {
+  "path": "reference/gemini-still-water/the_weight_of_the_water_24_3i4t.mp3",
+  "sha256": "db0cdf2c96e9e6d6431feb0b4fbbd317ecebbe29dfc6f03b2cee49bb05157bd1",
+  "format_name": "mp3",
+  "duration_s": 160.705,
+  "size_bytes": 3863053,
+  "bit_rate": 192305,
+  "tags": {},
+  "stream_tags": [
+   {}
+  ]
+ },
+ {
+  "path": "reference/gemini-dearborn-to-brightmoor/dearborn_to_brightmoor_26_b6wq.mp3",
+  "sha256": "dd492c7adc48c9ec8a8fa4f980bc0430ba0c4d24cba6d92eb743424ed806469a",
+  "format_name": "mp3",
+  "duration_s": 178.442,
+  "size_bytes": 4289416,
+  "bit_rate": 192304,
+  "tags": {},
+  "stream_tags": [
+   {}
+  ]
+ }
+]

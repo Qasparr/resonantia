@@ -1,0 +1,228 @@
+=== SEAT: cycle doc — resonance/docs/collabo-cycle/ALBUM-2.md
+    L11: FEATURE: his feature verse, her feature hook or verse. Feature
+    L20: linguistics for rap verses; hooks SUNG alto to soprano, Lauryn
+    L31: **Writing seat:** NOIR (Scorpio ♏ — VENOM)
+    L32: **Formation:** Qasparr feature verse opens under the surface · Noir carries the body (Verses 2–3) · Qveen Bee feature hook, sung
+    L52: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L62: [NOIR — Verse 2]
+    L73: Put your ear to the water, hear the city hum low,
+    L80: [NOIR — Verse 3]
+    L84: I seen humble ones float 'cause they trusted the flow.
+    L93: Noir — that's the name that the midnight knows,
+    L102: **Writing seat:** LULLABY LUX (Pisces ♓ — DEPTH)
+    L103: **Formation:** Lullaby Lux carries the body (Verses 1–2, sung-rap) · Qveen Bee feature hook + feature verse, sung lead · Qasparr feature tag (4 bars) at the close
+    L105: [LULLABY LUX — Verse 1]
+    L110: I hum to the current and the current hums back,
+    L119: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L129: [LULLABY LUX — Verse 2]
+    L138: Noir got the sting and June got the dates,
+    L139: I got the lullaby openin' heaven's gates.
+    L174: **Formation:** Harbor June carries the body (Verses 1–2, spoken-storyteller cadence) · Qasparr feature verse, storytelling · Qveen Bee feature hook, sung
+    L194: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L197: What the water carries, what the heart holds true —
+    L204: [HARBOR JUNE — Verse 2]
+    L232: Every name that June carries is a name that keeps me afloat.
+    L244: **Writing seat:** NOIR (Scorpio ♏ — VENOM)
+    L245: **Formation:** Noir carries the body (Verses 1 & 3) · Qveen Bee feature rap verse leads the middle (Verse 2) · Noir hook, whispered
+    L247: [NOIR — Hook]
+    L257: [NOIR — Verse 1]
+    L278: I can bless you in a whisper, I can end you in a breath,
+    L285: Ask Noir — she'll tell you: don't try us again.
+    L291: [NOIR — Verse 3]
+    L302: Noir and the Qveen on a velvet parade —
+    L309: **Writing seat:** LULLABY LUX (Pisces ♓ — DEPTH)
+    L310: **Formation:** Both headliners featured, sung · Lullaby Lux carries the body (Verses 1 & 3, sung-rap) · Qveen Bee feature hook + sung bridge · Qasparr feature verse
+    L312: [LULLABY LUX — Verse 1]
+    L326: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L343: Mama hummed in the kitchen — that was church, that was law —
+    L352: [LULLABY LUX — Verse 3, sung-rap]
+    L359: June got the names, Noir got the sting,
+    L371: **Formation:** Memory roll-call · Harbor June carries the body (roll-call verses 1–2) · Qveen Bee feature hook, sung · Qasparr feature verse closes the roll
+    L389: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L399: [HARBOR JUNE — Verse 2, roll-call]
+    L409: Every story June carries is a fortune untold.
+    L435: **Writing seat:** NOIR (Scorpio ♏ — VENOM)
+    L436: **Formation:** Tag-team features — Qasparr & Qveen Bee trade 8s in Verse 2 · Noir carries the body (Verses 1 & 3) · Lullaby Lux & Harbor June ad-libbed undercurrent under the final hook
+    L438: [NOIR — Verse 1]
+    L451: Noir on the bottom where the black water bends —
+    L454: [HOOK — NOIR, with LULLABY LUX & HARBOR JUNE undercurrent]
+    L482: [NOIR — Verse 3]
+    L500: **Writing seat:** LULLABY LUX (Pisces ♓ — DEPTH)
+    L501: **Formation:** Closer-form · Qveen Bee feature hook + verse, soprano · Lullaby Lux carries the body (Verses 1 & 3, sung) · Harbor June spoken date-line outro
+    L503: [LULLABY LUX — Verse 1, sung]
+    L512: Lux in the lantern-light, hummin' off-key,
+    L517: [HOOK — QVEEN BEE — GHOST DRAFT, sung, soprano]
+    L527: [LULLABY LUX — Verse 2, sung]
+    L557: The Undercurrent, present — Noir, Lux, and June.
+    L565: **Writing seat:** ALL THREE — Noir · Lullaby Lux · Harbor June (the Water Triad entire)
+    L566: **Formation:** Title track · Each member carries a verse · Qveen Bee feature hook, sung · Qasparr feature verse anchors the close
+    L568: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L578: [NOIR — Verse 1]
+    L583: I am Noir, the depth-charge, the still black pool,
+    L592: [LULLABY LUX — Verse 2]
+    L593: I'm the tide in the title, the hum in the hull,
+    L594: The lullaby current that makes the heart full.
+    L596: Like a river carries moonlight and never looks back.
+    L606: [HARBOR JUNE — Verse 3]
+    L623: I heard Noir in the deep and I heard Lux in the tide,
+    L634: [HOOK — QVEEN BEE — GHOST DRAFT, sung, reprise]
+=== SEAT: prompt pack — resonance/studio-runs/gemini-collabo-cycle/ALBUM-2-PROMPTS.md
+    L12: - **QVEEN BEE** (feature) — female, sultry and alluring rap flow (Eve's flow, Da Brat's linguistics); hooks SUNG, alto rising to soprano (Lauryn Hill's soul power lifted bright).
+    L13: - **NOIR** (crew, Scorpio — VENOM) — female, quiet, measured, dangerous: near-whisper verses that cut, every line double-bottomed.
+    L14: - **LULLABY LUX** (crew, Pisces — DEPTH) — female, melodic: sings hooks like a tide coming in, melodies that surface in your head at 3 a.m.
+    L17: **FORMATION LAW:** The crews' own bars are the body of every song. Qasparr and Qveen Bee FEATURE — his feature verse, her feature hook or verse — per the tracklist. Guests visit; seats don't move.
+    L24: *Writing seat: Noir. Qasparr opens under the surface.*
+    L36: - HOOK (8 bars): NOIR — quiet, measured, half-whispered refrain; LULLABY LUX hums a wordless tide melody underneath.
+    L37: - VERSE 1 (16 bars): NOIR — near-whisper delivery that cuts; still water, hidden depth.
+    L38: - HOOK (8 bars): NOIR with LULLABY LUX's hum, as before.
+    L39: - VERSE 2 (16 bars): NOIR — the sting under the stillness; the last four bars drop to voice and sub-bass alone.
+    L42: VOICE DIRECTION: Qasparr — male rap, medium pitch, forward and urgent, crystal-clear diction, emotion at the front, but performed LOW and CLOSE, as if recorded underwater. Noir — female, quiet, measur
+    L64: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L74: [NOIR — Verse 2]
+    L85: Put your ear to the water, hear the city hum low,
+    L92: [NOIR — Verse 3]
+    L96: I seen humble ones float 'cause they trusted the flow.
+    L105: Noir — that's the name that the midnight knows,
+    L114: *Writing seat: Lullaby Lux. Qveen Bee sung lead (feature). HARMONICA WAIL — track 1 of 2.*
+    L125: - VERSE 1 (16 bars): LULLABY LUX — melodic rap-sing, riding the beat like a current.
+    L126: - HOOK (8 bars): QVEEN BEE — SUNG lead, alto rising to soprano, the tide coming in; LULLABY LUX harmonizes under her.
+    L127: - VERSE 2 (16 bars): LULLABY LUX — deeper, the water at its highest.
+    L128: - HOOK (8 bars): QVEEN BEE sung, as before, with the harmonica wailing far off between her lines.
+    L129: - BRIDGE (8 bars): LULLABY LUX sings almost a cappella — piano, sub-bass heartbeat, her voice carrying the melody alone.
+    L130: - FINAL HOOK (8 bars): QVEEN BEE and LULLABY LUX singing together, soprano over alto.
+    L133: VOICE DIRECTION: Lullaby Lux — female, melodic and fluid; she does not rap AT the beat, she floats on it; her melodies should feel inevitable, like water finding its level. Qveen Bee — female, SINGS t
+    L137: [LULLABY LUX — Verse 1]
+    L142: I hum to the current and the current hums back,
+    L151: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L161: [LULLABY LUX — Verse 2]
+    L170: Noir got the sting and June got the dates,
+    L171: I got the lullaby openin' heaven's gates.
+    L210: PRODUCTION / STYLE: Deep Detroit bounce, deliberate and heavy, like pages turning. Sub-bass pressure, sparse dark grand piano — chords struck like entries written down — low strings, brushed toms keep
+    L217: - HOOK (8 bars): HARBOR JUNE — a spoken-sung refrain, each line landing like a stamp on a page.
+    L219: - VERSE 2 (16 bars): HARBOR JUNE — the balance comes due; the warmest voice on the album delivering the coldest arithmetic.
+    L220: - HOOK (8 bars): HARBOR JUNE, as before, strings swelling under the last two lines.
+    L245: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L248: What the water carries, what the heart holds true —
+    L255: [HARBOR JUNE — Verse 2]
+    L283: Every name that June carries is a name that keeps me afloat.
+    L295: *Writing seat: Noir. Qveen Bee rap lead (feature).*
+    L305: - INTRO (4 bars): NOIR whispers the title over piano and sub-bass.
+    L306: - VERSE 1 (16 bars): NOIR — near-whisper verses that cut; every compliment has a blade in it.
+    L307: - HOOK (8 bars): QVEEN BEE — RAP lead on the hook, sultry and commanding, riding the bounce with a smile you shouldn't trust; NOIR answers her last word of each line in a whisper.
+    L309: - VERSE 2 (16 bars): NOIR — quieter than verse 1, which makes it worse; the velvet closes over the sting.
+    L310: - HOOK (8 bars): QVEEN BEE rap hook with NOIR's whispered answers, as before.
+    L311: - OUTRO (4 bars): piano and sub-bass only, one whispered line from NOIR as the lights go down.
+    L313: VOICE DIRECTION: Noir — female, quiet, measured, dangerous near-whisper; she never shouts, never rushes; every line double-bottomed. Qveen Bee — female rap, sultry and alluring with elite diction and 
+    L317: [NOIR — Hook]
+    L327: [NOIR — Verse 1]
+    L348: I can bless you in a whisper, I can end you in a breath,
+    L355: Ask Noir — she'll tell you: don't try us again.
+    L361: [NOIR — Verse 3]
+    L372: Noir and the Qveen on a velvet parade —
+    L379: *Writing seat: Lullaby Lux. Both headliners, sung.*
+    L389: - INTRO (4 bars): LULLABY LUX humming the chorus melody alone over sub-bass.
+    L390: - VERSE 1 (16 bars): LULLABY LUX — melodic rap-sing, close and dry.
+    L391: - CHORUS (8 bars): QASPARR and QVEEN BEE SING TOGETHER — the chorus drowns the room: her soprano over his low harmony, LULLABY LUX's melody carrying them.
+    L392: - VERSE 2 (16 bars): NOIR — one quiet near-whisper verse, the still moment in the middle of the flood; delivery so calm it chills.
+    L395: - FINAL CHORUS (16 bars): all voices — Qveen Bee soprano lead, Qasparr low harmony, Lullaby Lux and Harbor June woven through, Noir whispering the title under the last four bars; full submersion.
+    L398: VOICE DIRECTION: Qveen Bee — female, SINGS with soul power, alto rising to a bright soprano lead. Qasparr — male, sings LOW here: not his rap register — a submerged baritone harmony under her voice, e
+    L402: [LULLABY LUX — Verse 1]
+    L416: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L433: Mama hummed in the kitchen — that was church, that was law —
+    L442: [LULLABY LUX — Verse 3, sung-rap]
+    L449: June got the names, Noir got the sting,
+    L465: PRODUCTION / STYLE: Deep Detroit bounce, slow and stately. Sub-bass pressure, sparse dark grand piano tolling single notes like a bell, low strings, brushed toms keeping time like a metronome in anoth
+    L472: - HOOK (8 bars): HARBOR JUNE leads the roll-call refrain; LULLABY LUX sings soft echoes of the last name in each line, like a congregation answering.
+    L474: - VERSE 2 (16 bars): HARBOR JUNE — the dates come home; the living and the gone in one ledger, read in one voice.
+    L475: - HOOK (8 bars): roll-call refrain, fuller — strings under every name.
+    L478: VOICE DIRECTION: Harbor June — male, warm storyteller baritone; names-and-dates delivery — precise, unhurried, reverent without going soft; he is the crew's memory and this song is his office. Qasparr
+    L498: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L508: [HARBOR JUNE — Verse 2, roll-call]
+    L518: Every story June carries is a fortune untold.
+    L544: *Writing seat: Noir. Tag-team Qasparr + Qveen Bee.*
+    L554: - INTRO (4 bars): sub-bass alone, then NOIR, whispered: the depth reading, counting down.
+    L555: - VERSE 1 (16 bars): NOIR — near-whisper, measured; pressure described like a science and delivered like a threat.
+    L557: - HOOK (8 bars): NOIR and LULLABY LUX — Noir's whispered refrain with Lullaby's sung melody flowing over it, calm on the surface.
+    L558: - VERSE 2 (16 bars): NOIR — the quietest delivery on the album over the heaviest beat; the contrast is the point.
+    L562: VOICE DIRECTION: Qasparr — male rap, medium pitch, forward and urgent, crystal diction, emotion at the front; in the tag-team he is the hammer — short, hard, exact bars. Qveen Bee — female rap, sultry
+    L566: [NOIR — Verse 1]
+    L579: Noir on the bottom where the black water bends —
+    L582: [HOOK — NOIR, with LULLABY LUX & HARBOR JUNE undercurrent]
+    L610: [NOIR — Verse 3]
+    L628: *Writing seat: Lullaby Lux. Qveen Bee soprano closer-form. HARMONICA WAIL — track 2 of 2.*
+    L639: - VERSE 1 (16 bars): LULLABY LUX — melodic rap-sing, painting the strait at night, both shores, the water between.
+    L640: - HOOK (8 bars): QVEEN BEE — SUNG soprano lead, the moon rising in her voice; long held notes, soul power lifted bright; harmonica answers her from far away in the gaps.
+    L641: - VERSE 2 (16 bars): LULLABY LUX — softer, the tide at its stillest; the song's emotional floor.
+    L642: - HOOK (8 bars): QVEEN BEE sung soprano, as before, higher on the final pass of each phrase.
+    L643: - BRIDGE (8 bars): LULLABY LUX sings with the harmonica — voice and wail trading phrases across the water, piano and sub-bass only beneath.
+    L644: - FINAL HOOK (8 bars): QVEEN BEE full soprano, LULLABY LUX harmonizing alto beneath her; the biggest, brightest moment on the album — moon at its fullest over the strait.
+    L647: VOICE DIRECTION: Qveen Bee — female, SINGS; this is her soprano showcase on the album — alto verses of the hook blooming into true soprano on the held notes, Lauryn Hill soul power lifted bright and h
+    L651: [LULLABY LUX — Verse 1, sung]
+    L660: Lux in the lantern-light, hummin' off-key,
+    L665: [HOOK — QVEEN BEE — GHOST DRAFT, sung, soprano]
+    L675: [LULLABY LUX — Verse 2, sung]
+    L705: The Undercurrent, present — Noir, Lux, and June.
+    L713: *Writing seats: all three — Noir · Lullaby Lux · Harbor June. Title track; both headliners feature.*
+    L718: PRODUCTION / STYLE: Deep Detroit bounce, the fullest arrangement on the album — everything the record taught you, at once. Sub-bass pressure at full weight, sparse dark grand piano, low strings in lon
+    L724: - VERSE 1 (16 bars): NOIR — VENOM: near-whisper, measured, the sting in the still pool.
+    L725: - HOOK (8 bars): LULLABY LUX — SUNG lead, the tide melody of the whole album, learned by now; full crew humming beneath.
+    L726: - VERSE 2 (16 bars): HARBOR JUNE — MEMORY: names, dates, the record of how they got here.
+    L728: - HOOK (8 bars): LULLABY LUX sung, bigger; QVEEN BEE's harmony enters above her.
+    L729: - FEATURE HOOK / VERSE (8 bars): QVEEN BEE — sultry rap flowering into SUNG lines to close her feature; she rides the current out.
+    L730: - VERSE 3 (16 bars): LULLABY LUX — DEPTH: melodic rap-sing, the water at its deepest and calmest; she brings the album home.
+    L731: - FINAL HOOK (16 bars): ALL VOICES — Lullaby Lux lead, Qveen Bee soprano above, Harbor June baritone beneath, Noir whispering the title through it, Qasparr's low harmony at the bottom; the full river,
+    L732: - OUTRO (8 bars): voices fall away one by one — soprano, baritone, whisper — until only Lullaby's hum, piano, and sub-bass remain, pulling out to deep water. End.
+    L734: VOICE DIRECTION: Noir — female, quiet, measured, dangerous near-whisper. Lullaby Lux — female, melodic, sings like a tide; the album's melodic heart. Harbor June — male, warm storyteller baritone, nam
+    L738: [HOOK — QVEEN BEE — GHOST DRAFT, sung]
+    L748: [NOIR — Verse 1]
+    L753: I am Noir, the depth-charge, the still black pool,
+    L762: [LULLABY LUX — Verse 2]
+    L763: I'm the tide in the title, the hum in the hull,
+    L764: The lullaby current that makes the heart full.
+    L766: Like a river carries moonlight and never looks back.
+    L776: [HARBOR JUNE — Verse 3]
+    L793: I heard Noir in the deep and I heard Lux in the tide,
+    L804: [HOOK — QVEEN BEE — GHOST DRAFT, sung, reprise]
+=== SEAT: intake — resonance/reference/gemini-still-water/INTAKE.md
+    L26: writing seat **NOIR** (Crew II, the Water Triad — DEPTH · VENOM ·
+    L30: hook 8 (Noir, half-whispered, Lullaby Lux humming a wordless
+    L31: tide underneath) · Noir verse 16 · hook 8 · Noir verse 16 (the
+    L38: the distant wail for Tracks 2 and 8). The render carries its own
+    L50: ASR of the performance — testimony, not bench — carries the
+=== SEAT: ear verdict — resonance/reference/gemini-still-water/EAR-VERDICT.md
+    NO HIT — this seat assigns no voice here
+=== SEAT: manifest — resonance/reference/gemini-still-water/manifest.json
+    L24:   "prompt": "the desk's filed Album II prompt pack \u2014 studio-runs/gemini-collabo-cycle/ALBUM-2-PROMPTS.md, Track 1 block: 'Still Water', writing seat NOIR; formation intro 4 (piano + sub-bass) / Q
+=== SEAT: shop page — bookshop/first-renders/index.html
+    L23:   and SAGE ARCHER's sung hook on DEARBORN TO BRIGHTMOOR
+    L24:   carries it — her hook is the record's own formation
+    L26:   hook, Qasparr lead). The crews' own voices — Sol Rey,
+    L133:     <p class="fine" style="margin:0 0 18px;">Vocals: QASPARR — <strong>Bleats TTS</strong>. The sung hook is SAGE ARCHER's — <strong>Bleats TTS</strong>, the house's synthetic voices.</p>
+=== SEAT: registry — resonance/docs/VOICE-SIGNATURES.md
+    L82:   carries — a preset is never passed off as a persona's own
+    L149:   is the gate on whether the seat carries her.
+    L179:   ear call before it carries a track.
+    L211:   hooks. On the shop she is heard on DEARBORN TO
+    L213:   is Ari Sparkz's verses, her sung hook, and Qasparr's
+    L230: carries no label: every pressed master on it is an
+    L254: seat below carries the Bleats TTS label in this register;
+    L269:   vocals QASPARR & QVEEN BEE only — whose voice carries
+    L272:   runs: Verse 2, twelve persona-named line renders (Civet
+    L279: - **SAGE ARCHER — RENDERED — Bleats TTS.** The sung hook
+    L282:   remix runs' hook responses and Verse 3 (Phascogale at
+    L287: - **NOIR — UNRESOLVED at one coordinate; WRITTEN-ONLY
+    L290:   hook and both verses with Lullaby Lux humming under;
+    L291:   the lyric sheet seats the hook with Qveen Bee sung;
+    L293:   QVEEN BEE. No record states whose voice carries her
+    L295: - **LULLABY LUX — UNRESOLVED at the same coordinate**
+    L296:   (the wordless hum under that hook, per the prompt
+    L300:   hooks on paper (cycle docs, prompt packs, engraved
+    L310:   featured vocals (the First Renders), the hooks of
+    L312:   Explicit Remix (hook, call-and-response, closing
+    L317:   Rachets vocal run 1 (2026-11-15): the hooks' lead in
+    L318:   Ghetto Soprano tessitura and Verse 3 with its
+    L322:   shop item, so no shop page carries her voice; the
+    L344:   hook, engine runs 1–2 (2026-11-16): the run spec of
+    L346:   hook lines (`hook-l1`–`hook-l8.wav`), `mugetsu-hook.wav`,
+    L348:   (`studio-runs/mugetsu-hook-engine-run1/`, `-run2/`).
+    L350:   render is the hook.

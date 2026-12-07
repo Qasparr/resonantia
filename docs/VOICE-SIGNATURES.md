@@ -385,3 +385,79 @@ Concrete Maze page (D-BLOK, three voice credits, its own
 addendum of this date). Every other shop label stands
 exactly as the 09:55 production left it, and no
 written-only or unresolved seat is labeled anywhere.
+
+## ADDENDUM III — THE FORENSIC SETTLEMENT OF THE TWO OPEN COORDINATES (2026-12-07)
+
+VII day of December, Dies Lunae, Sol in Sagittarius,
+Anno V:xii e.n. (2026 e.v.). The founder's order of
+10:12 EST, verbatim: "Run the forensic pass on both
+tracks." The pass was worked from the production trail —
+the cycle docs, the prompt packs, the intake papers, the
+files' own metadata, a scan for speaker maps, and a
+register bench over the raw strikes — with the pass's
+tools seated in the repo under `forensics/` at his
+10:13 EST addendum, and its record filed there
+(`forensics/FORENSIC-PASS-2026-12-07.md`). Both
+coordinates left UNRESOLVED in Addendum II above are
+SETTLED; the entries stand as written above, and this
+addendum closes their open lines — marked, not vanished.
+No re-strike is needed for either.
+
+- **SOL REY's lead on "Matches and Gold" — SETTLED:
+  the lead is his.** The open line in his entry above
+  closes. Both desk texts seat his verses as the track's
+  body — the cycle doc's formation ("Sol Rey verses ·
+  Ari Sparkz verse · Qasparr feature verse") and the
+  prompt pack's formation, the operative brief (intro
+  and outro his, Verse 1 and Verse 2 his, Qasparr's one
+  feature verse inside them) — and the founder's ASR
+  testimony of the performance, of record in the intake,
+  carries the captain's verse performed as that body.
+  The bench's stated limit stands beside the settlement:
+  on that dense anthem mix the register map reads the
+  programme's pitched lines and cannot separate two male
+  rap casts, and no stems or speaker map exist for the
+  strike (the scan's negative is proven against its
+  positive control). The settlement stands on the
+  paper-and-testimony tier, which agrees entire. The
+  shop credit named the features only — an omission,
+  completed on the First Renders page this date: the
+  lead credit stands beside the featured credit.
+- **NOIR — SETTLED at the coordinate; she stands
+  RENDERED — Bleats TTS.** Her entry above moves from
+  UNRESOLVED: both desk texts assign the body verses of
+  "The Weight of the Water" to her (cycle doc: "Noir
+  carries the body (Verses 2–3)"; prompt pack: her
+  verses, her hook per its formation line), no record
+  assigns them to any other voice, and Qveen Bee's name
+  on the single is the feature in the byline's own form.
+  The register bench adds the manner finding: the
+  strike's female body is pitched throughout — no
+  whispered region exists in the file — so the pack's
+  near-whisper direction, like its clock, its key, and
+  its Sigma, was ordered and not performed; the seat
+  assignment is untouched by the manner's parting. Her
+  verses are carried by her own seat's cast, the only
+  Noir voice the strike has. The shop credit is
+  completed on the First Renders page this date.
+- **LULLABY LUX — the coordinate SETTLED AGAINST
+  PRESENCE; she stands WRITTEN-ONLY entire.** The
+  pack's formation line alone seats her hum under that
+  hook (the cycle doc and the pack's own lyric sheet
+  seat a sung Qveen Bee hook instead — the seam is the
+  pack's, printed in the pass record, not conformed).
+  The bench's dual-line test over the hook bars finds
+  no sustained second line (1,060 surviving-peak frames;
+  recurrence 0.062 against the 0.40 bar). The hum is
+  not on the strike. Her first true render is still
+  owed, and the album prompt now carries her as a
+  clean written-only, not an unresolved.
+
+The shop consequence of this addendum is the First
+Renders page: two credit lines completed (lead: SOL
+REY; verses: NOIR), each with its own dated addendum.
+The closing sentence of Addendum II above — no
+written-only or unresolved seat labeled anywhere —
+stands as written for its hour; NOIR's label here
+follows her settlement, and LULLABY LUX, settled
+unrendered on the strike, carries no label.

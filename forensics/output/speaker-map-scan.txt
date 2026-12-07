@@ -1,0 +1,35 @@
+=== MAP-CARRYING RUNS (the positive control) ===
+  brightmoor-rachets-masterpiece-run2: 72 map artifact(s)
+      brightmoor-rachets-masterpiece-run2/lines432/hook1_civet.wav
+      brightmoor-rachets-masterpiece-run2/lines432/hook1_phascogale.wav
+      brightmoor-rachets-masterpiece-run2/lines432/hook1_quoll.wav
+      brightmoor-rachets-masterpiece-run2/lines432/hook2_civet.wav
+      brightmoor-rachets-masterpiece-run2/lines432/hook2_phascogale.wav
+      brightmoor-rachets-masterpiece-run2/lines432/hook2_quoll.wav
+  brightmoor-rachets-vocal-run1: 184 map artifact(s)
+      brightmoor-rachets-vocal-run1/lines/hook1_civet.wav
+      brightmoor-rachets-vocal-run1/lines/hook1_phascogale.wav
+      brightmoor-rachets-vocal-run1/lines/hook1_quoll.wav
+      brightmoor-rachets-vocal-run1/lines/hook2_civet.wav
+      brightmoor-rachets-vocal-run1/lines/hook2_phascogale.wav
+      brightmoor-rachets-vocal-run1/lines/hook2_quoll.wav
+  honey-and-hammer-remix-run2: 75 map artifact(s)
+      honey-and-hammer-remix-run2/RUN-REPORT.md
+      honey-and-hammer-remix-run2/lines/ari10_civet.wav
+      honey-and-hammer-remix-run2/lines/ari11_civet.wav
+      honey-and-hammer-remix-run2/lines/ari12_civet.wav
+      honey-and-hammer-remix-run2/lines/ari1_civet.wav
+      honey-and-hammer-remix-run2/lines/ari2_civet.wav
+  mugetsu-hook-engine-run1: 1 map artifact(s)
+      mugetsu-hook-engine-run1/RUN-REPORT.md
+  spear-and-magickal-helm-run1: 28 map artifact(s)
+      spear-and-magickal-helm-run1/lines/hook1_civet.wav
+      spear-and-magickal-helm-run1/lines/hook1_quoll.wav
+      spear-and-magickal-helm-run1/lines/hook2_civet.wav
+      spear-and-magickal-helm-run1/lines/hook2_quoll.wav
+      spear-and-magickal-helm-run1/lines/hook3_civet.wav
+      spear-and-magickal-helm-run1/lines/hook3_quoll.wav
+=== STRIKE RECORDS under studio-runs/ ===
+  NONE — no file under studio-runs/ is named for either strike
+=== VERDICT OF THE SCAN ===
+  No strike record carries a speaker map. The two strikes were made in the Gemini app, not in a house run; their voices were never line-mapped.

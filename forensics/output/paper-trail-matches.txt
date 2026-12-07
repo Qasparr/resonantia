@@ -1,0 +1,281 @@
+=== SEAT: cycle doc — resonance/docs/collabo-cycle/ALBUM-1.md
+    L10: FEATURE — his feature verse, her feature hook or verse. Feature
+    L19: linguistics for rap verses; hooks SUNG, alto to soprano,
+    L20: Lauryn Hill soul power. Sol Rey (Leo) — the Captain, anthem
+    L22: that start mid-explosion. Sage Archer (Sagittarius) — sung
+    L23: hooks with a bow's range, the voice that travels.
+    L32: Writing seat: SOL REY
+    L33: Formation: Qveen Bee sung hook (feature) · Sol Rey verses ·
+    L34: Ari Sparkz verse · Qasparr feature verse · anthem close.
+    L36: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L46: [VERSE 1 — SOL REY]
+    L58: Sol Rey, top billing, let the record be frank
+    L64: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L74: [VERSE 2 — ARI SPARKZ]
+    L106: [OUTRO CHANT — SOL REY + ALL CROWN FIRE]
+    L118: Formation: Ari Sparkz verses (the body) · Ari chant hook ·
+    L119: Qasparr feature verse · Sage Archer sung tag.
+    L121: [HOOK — ARI SPARKZ, CHANT]
+    L131: [VERSE 1 — ARI SPARKZ]
+    L137: Every sixteen's a friction, every hook's an ignition
+    L145: [VERSE 2 — ARI SPARKZ]
+    L159: [HOOK — ARI SPARKZ, CHANT]
+    L179: Qasparr, feature verse, but I'm stamping the page
+    L183: [TAG — SAGE ARCHER, SUNG]
+    L192: Writing seat: SAGE ARCHER
+    L193: Formation: Sage Archer verses (the body) · Qveen Bee sung
+    L194: hook (feature, lead color) · Qveen Bee feature rap verse ·
+    L197: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L207: [VERSE 1 — SAGE ARCHER]
+    L225: [VERSE 2 — SAGE ARCHER]
+    L228: Critics said a girl with a hook couldn't command
+    L239: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L256: Soprano on the hook when I sing it, maybe
+    L263: [BRIDGE — SAGE ARCHER, SUNG]
+    L272: Writing seat: SOL REY
+    L273: Formation: Full Crown Fire body — Sol Rey, Ari Sparkz,
+    L274: Sage Archer verses · Sol chant hook · Qasparr feature verse.
+    L276: [HOOK — SOL REY, CHANT, WITH ALL CROWN FIRE]
+    L286: [VERSE 1 — SOL REY]
+    L300: [VERSE 2 — ARI SPARKZ]
+    L314: [VERSE 3 — SAGE ARCHER, RAP / SUNG-EDGE]
+    L317: I arrive with a hook you can hear down the hall
+    L328: [HOOK — SOL REY, CHANT, WITH ALL CROWN FIRE]
+    L356: Formation: Ari Sparkz verses (the body) · Sage Archer sung
+    L357: hook · Qasparr lead-size feature verse (the road home).
+    L359: [HOOK — SAGE ARCHER, SUNG]
+    L369: [VERSE 1 — ARI SPARKZ]
+    L385: [VERSE 2 — QASPARR — GHOST DRAFT for Qasparr]
+    L401: Every verse is a vehicle, every hook is a service
+    L413: [HOOK — SAGE ARCHER, SUNG]
+    L426: Writing seat: SAGE ARCHER
+    L427: Formation: Sage Archer verses (the body) · Qveen Bee sung
+    L428: hook (feature lead) · Qveen Bee feature verse · Sage close.
+    L430: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L440: [VERSE 1 — SAGE ARCHER]
+    L449: I travel light but my hooks travel heavy
+    L456: [VERSE 2 — SAGE ARCHER]
+    L470: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L494: [CLOSE — SAGE ARCHER, SUNG]
+    L503: Writing seat: SOL REY
+    L505: hook (all Crown Fire) · Sol Rey verse · Ari Sparkz verse ·
+    L506: Qasparr feature verse · Sage Archer sung bridge · final chant.
+    L518: [VERSE 1 — SOL REY]
+    L532: [VERSE 2 — ARI SPARKZ]
+    L543: Match head chant leader, I don't need a script
+    L570: [BRIDGE — SAGE ARCHER, SUNG]
+    L587: hook (feature) · Qasparr + Qveen Bee tag-team feature
+    L590: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L600: [VERSE 1 — ARI SPARKZ]
+    L614: [VERSE 2 — ARI SPARKZ]
+    L628: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L669: Writing seat: ALL THREE (Sol Rey · Ari Sparkz · Sage Archer)
+    L671: Qveen Bee sung hook (feature) · Qasparr feature verse ·
+    L672: Qveen Bee feature rap verse · all-voices final hook.
+    L674: [HOOK — QVEEN BEE, SUNG, ALL VOICES JOINING ON REPEAT — GHOST DRAFT for Qveen Bee]
+    L684: [VERSE 1 — SOL REY]
+    L692: Sol Rey, top of the mountain, and the climb was the prayer
+    L698: [VERSE 2 — ARI SPARKZ]
+    L712: [VERSE 3 — SAGE ARCHER]
+    L718: Sang the hooks in the cities till the cities sang along
+    L724: Sage Archer, signing off — with a flame for a heart
+    L726: [HOOK — QVEEN BEE, SUNG, ALL VOICES — GHOST DRAFT for Qveen Bee]
+    L752: Every hook that I sang was a crown you could depend on
+    L764: [FINAL HOOK — ALL VOICES]
+    L774: [OUTRO — SOL REY, SPOKEN]
+=== SEAT: prompt pack — resonance/studio-runs/gemini-collabo-cycle/ALBUM-1-PROMPTS.md
+    L10: - 808 super kick; Paganini-arpeggio hi-hats at speed; tom drums; harmonica riding over the hooks; grand piano accents.
+    L12: - Voices: **Qasparr** — medium-pitch male rap, forward and urgent, slight nasal edge, crystal-clear diction, emotion at the front (2Pac register). **Qveen Bee** — female, sultry confident rap flow; ho
+    L13: - Formation law: the crew's own bars are the body of every song; Qasparr and Qveen Bee FEATURE (his verse, her hook or verse) as the tracklist assigns.
+    L28: PRODUCTION: Detroit bounce trap at 144 BPM in A major. 808 super kick with a hard bounce pattern, Paganini-arpeggio hi-hats running fast ornamental rolls and trills, tom drums answering the kick, harm
+    L30: VOICES: Sol Rey — male rap, anthem captain, big chant-ready delivery, the voice a crowd chants back. Sage Archer — female, sings the hook with range and warmth, alto rising to soprano. Qasparr (featur
+    L33: - Intro (4 bars): Sol Rey ad-libs over the full beat, naming the season.
+    L34: - HOOK: Sage Archer, sung.
+    L35: - VERSE 1: Sol Rey.
+    L36: - HOOK: Sage Archer, sung.
+    L37: - FEATURE VERSE: Qasparr.
+    L38: - VERSE 2: Sol Rey, with Qveen Bee trading the last 4 bars (FEATURE).
+    L39: - HOOK: Sage Archer, sung, doubled and widened.
+    L40: - Outro (4 bars): Sol Rey chant over drums and harmonica.
+    L44: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L54: [VERSE 1 — SOL REY]
+    L66: Sol Rey, top billing, let the record be frank
+    L72: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L82: [VERSE 2 — ARI SPARKZ]
+    L114: [OUTRO CHANT — SOL REY + ALL CROWN FIRE]
+    L130: PRODUCTION: Detroit bounce trap at 144 BPM in A major. 808 super kick, Paganini-arpeggio hi-hats at their fastest — constant sparkling rolls under the verses, denser under Ari Sparkz. Tom drums cracki
+    L132: VOICES: Ari Sparkz — male rap, percussive double-time flow, verses that start mid-explosion and never let the pocket cool. Qasparr (featured) — medium-pitch male rap, forward and urgent, slight nasal 
+    L136: - VERSE 1: Ari Sparkz, double-time.
+    L137: - HOOK: Sage Archer, sung, short and hot.
+    L138: - VERSE 2: Ari Sparkz, double-time.
+    L139: - FEATURE VERSE: Qasparr, full verse at driving single-time over double-time hats.
+    L140: - HOOK: Sage Archer, sung.
+    L145: [HOOK — ARI SPARKZ, CHANT]
+    L155: [VERSE 1 — ARI SPARKZ]
+    L161: Every sixteen's a friction, every hook's an ignition
+    L169: [VERSE 2 — ARI SPARKZ]
+    L183: [HOOK — ARI SPARKZ, CHANT]
+    L203: Qasparr, feature verse, but I'm stamping the page
+    L207: [TAG — SAGE ARCHER, SUNG]
+    L221: PRODUCTION: Detroit bounce trap at 144 BPM in A major. 808 super kick with air around it — the beat breathes between hits so the sung hook can fly. Paganini-arpeggio hi-hats, tom drums rolling like a 
+    L223: VOICES: Sage Archer — female, sings with range, warm alto opening into a bright soprano; she leads this record. Qveen Bee (featured, lead feature) — female, sultry confident rap flow, and she SINGS th
+    L226: - Intro (4 bars): Sage Archer, sung wordless line over harmonica and piano.
+    L227: - HOOK: Sage Archer, sung.
+    L228: - VERSE 1: Sage Archer, sung-rap, melodic.
+    L229: - HOOK: Sage Archer, sung.
+    L230: - FEATURE VERSE: Qveen Bee, rap verse, sultry and confident.
+    L231: - BRIDGE HOOK: Qveen Bee, sung, alto to soprano.
+    L232: - VERSE 2: Ari Sparkz, short double-time verse (8 bars).
+    L233: - FINAL HOOK: Sage Archer and Qveen Bee, sung together, harmonized, widest arrangement.
+    L234: - Outro (4 bars): Sage Archer sung line fading over harmonica.
+    L238: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L248: [VERSE 1 — SAGE ARCHER]
+    L266: [VERSE 2 — SAGE ARCHER]
+    L269: Critics said a girl with a hook couldn't command
+    L280: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L297: Soprano on the hook when I sing it, maybe
+    L304: [BRIDGE — SAGE ARCHER, SUNG]
+    L318: PRODUCTION: Detroit bounce trap at 144 BPM in A major. 808 super kick pushing a forward-leaning bounce — the whole record feels like it is charging. Paganini-arpeggio hi-hats, tom drums doing marching
+    L320: VOICES: Sol Rey — male rap, anthem captain, big chant-ready delivery. Ari Sparkz — male rap, percussive double-time. Sage Archer — female, sings the hook with range. Qasparr (featured) — medium-pitch 
+    L324: - VERSE 1: Sol Rey.
+    L325: - HOOK: Sage Archer, sung.
+    L326: - VERSE 2: Ari Sparkz, double-time.
+    L327: - HOOK: Sage Archer, sung.
+    L328: - FEATURE VERSE: Qasparr.
+    L329: - VERSE 3: Sol Rey and Ari Sparkz trading 4-bar lines.
+    L330: - FINAL HOOK: Sage Archer sung, with the whole crew chanting behind her.
+    L335: [HOOK — SOL REY, CHANT, WITH ALL CROWN FIRE]
+    L345: [VERSE 1 — SOL REY]
+    L359: [VERSE 2 — ARI SPARKZ]
+    L373: [VERSE 3 — SAGE ARCHER, RAP / SUNG-EDGE]
+    L376: I arrive with a hook you can hear down the hall
+    L387: [HOOK — SOL REY, CHANT, WITH ALL CROWN FIRE]
+    L419: PRODUCTION: Detroit bounce trap at 144 BPM in A major. 808 super kick, Paganini-arpeggio hi-hats, tom drums, harmonica over the hooks, grand piano accents carrying a road-worn melody under the verses 
+    L421: VOICES: Ari Sparkz — male rap, percussive double-time, Dearborn in his voice. Qasparr (featured, lead feature) — medium-pitch male rap, forward and urgent, slight nasal edge, crystal-clear diction, em
+    L425: - VERSE 1: Ari Sparkz.
+    L426: - HOOK: Sage Archer, sung.
+    L427: - FEATURE VERSE (LEAD): Qasparr, full verse, fullest arrangement.
+    L428: - HOOK: Sage Archer, sung.
+    L429: - VERSE 2: Ari Sparkz, shorter (8 bars), handing the road back.
+    L430: - FINAL HOOK: Sage Archer sung, Qasparr ad-libs under the last repeat.
+    L435: [HOOK — SAGE ARCHER, SUNG]
+    L445: [VERSE 1 — ARI SPARKZ]
+    L461: [VERSE 2 — QASPARR — GHOST DRAFT for Qasparr]
+    L477: Every verse is a vehicle, every hook is a service
+    L489: [HOOK — SAGE ARCHER, SUNG]
+    L507: PRODUCTION: Detroit bounce trap at 144 BPM in A major — the lightest arrangement on the album: 808 super kick placed wide apart, Paganini-arpeggio hi-hats like sunlight on water, tom drums soft and sp
+    L509: VOICES: Sage Archer — female, sings and sung-raps with range, warm alto to bright soprano; she carries this record. Qveen Bee (featured, lead feature) — female, sultry confident rap flow, and hooks SU
+    L512: - Intro (4 bars): Sage Archer, sung, over harmonica and open piano.
+    L513: - HOOK: Sage Archer, sung.
+    L514: - VERSE 1: Sage Archer, sung-rap, melodic.
+    L515: - HOOK: Sage Archer, sung.
+    L516: - FEATURE VERSE: Qveen Bee, rap verse.
+    L517: - FEATURE HOOK: Qveen Bee, sung, alto to soprano, over the widest arrangement.
+    L518: - VERSE 2: Sage Archer, sung-rap (8 bars).
+    L519: - FINAL HOOK: Sage Archer and Qveen Bee sung together, harmonized.
+    L520: - Outro (4 bars): both voices humming the hook out over piano.
+    L524: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L534: [VERSE 1 — SAGE ARCHER]
+    L543: I travel light but my hooks travel heavy
+    L550: [VERSE 2 — SAGE ARCHER]
+    L564: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L588: [CLOSE — SAGE ARCHER, SUNG]
+    L602: PRODUCTION: Detroit bounce trap at 144 BPM in A major, built in stadium closer form: the biggest, widest arrangement on the album. 808 super kick like a stadium stomp, Paganini-arpeggio hi-hats massed
+    L604: VOICES: Sol Rey — male rap, anthem captain, the biggest chant-ready delivery on the album; he leads the chant. Qasparr (featured) — medium-pitch male rap, forward and urgent, slight nasal edge, crysta
+    L607: - Intro (4 bars): Sol Rey chanting the hook's first line alone, beat stomping in under him.
+    L608: - THE CHANT (HOOK): Sol Rey leading full-crew unison chant, Sage Archer harmonizing.
+    L609: - VERSE 1: Sol Rey.
+    L610: - THE CHANT (HOOK): full unison.
+    L611: - FEATURE VERSE: Qasparr.
+    L612: - THE CHANT (HOOK): full unison, Qveen Bee's sung answering line over the top.
+    L613: - FEATURE VERSE 2: Qveen Bee, rap verse (8 bars), then she sings the chant line once solo.
+    L629: [VERSE 1 — SOL REY]
+    L643: [VERSE 2 — ARI SPARKZ]
+    L654: Match head chant leader, I don't need a script
+    L681: [BRIDGE — SAGE ARCHER, SUNG]
+    L701: PRODUCTION: Detroit bounce trap at 144 BPM in A major, the rawest arrangement on the album: 808 super kick dry and close, Paganini-arpeggio hi-hats nervous and bright, tom drums low and confessional u
+    L703: VOICES: Ari Sparkz — male rap, percussive double-time, urgent and exposed. Qasparr (featured) — medium-pitch male rap, forward and urgent, slight nasal edge, crystal-clear diction, emotion at the fron
+    L707: - VERSE 1: Ari Sparkz, double-time.
+    L708: - HOOK: Sage Archer, sung, low alto.
+    L709: - VERSE 2: Ari Sparkz, double-time.
+    L711: - HOOK: Sage Archer, sung, rising higher this time.
+    L713: - FINAL HOOK: Sage Archer sung with Qveen Bee harmonizing.
+    L718: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L728: [VERSE 1 — ARI SPARKZ]
+    L742: [VERSE 2 — ARI SPARKZ]
+    L756: [HOOK — QVEEN BEE, SUNG — GHOST DRAFT for Qveen Bee]
+    L802: PRODUCTION: Detroit bounce trap at 144 BPM in A major, the full album in one record: 808 super kick, Paganini-arpeggio hi-hats at full ornamental speed, tom drums in ceremony fills, harmonica over eve
+    L804: VOICES: Sol Rey — male rap, anthem captain, big chant-ready delivery. Ari Sparkz — male rap, percussive double-time. Sage Archer — female, sings the hook with range, alto to soprano. Qasparr (featured
+    L807: - Intro (4 bars): Sol Rey over piano and toms, naming the season one last time.
+    L808: - HOOK: Sage Archer, sung.
+    L809: - VERSE 1: Sol Rey.
+    L810: - VERSE 2: Ari Sparkz, double-time.
+    L811: - HOOK: Sage Archer, sung.
+    L812: - FEATURE VERSE: Qasparr.
+    L813: - FEATURE VERSE 2: Qveen Bee, rap verse.
+    L814: - HOOK: Sage Archer and Qveen Bee, sung together.
+    L815: - FINAL VERSE: all three Crown Fire voices trading 4-bar lines (Sol Rey, Ari Sparkz, Sage Archer sung).
+    L816: - FINAL HOOK: every voice on the record, maximum width, harmonica and piano at full height.
+    L821: [HOOK — QVEEN BEE, SUNG, ALL VOICES JOINING ON REPEAT — GHOST DRAFT for Qveen Bee]
+    L831: [VERSE 1 — SOL REY]
+    L839: Sol Rey, top of the mountain, and the climb was the prayer
+    L845: [VERSE 2 — ARI SPARKZ]
+    L859: [VERSE 3 — SAGE ARCHER]
+    L865: Sang the hooks in the cities till the cities sang along
+    L871: Sage Archer, signing off — with a flame for a heart
+    L873: [HOOK — QVEEN BEE, SUNG, ALL VOICES — GHOST DRAFT for Qveen Bee]
+    L899: Every hook that I sang was a crown you could depend on
+    L911: [FINAL HOOK — ALL VOICES]
+    L921: [OUTRO — SOL REY, SPOKEN]
+=== SEAT: intake — resonance/reference/gemini-matches-and-gold/INTAKE.md
+    L26: SEASON, writing seat **SOL REY** (Crew I, the Fire Triad —
+    L28: (Sol Rey ad-libs over the full beat) · hook 8 · Sol Rey verse
+    L29: 16 · hook 8 · **Qasparr feature verse 16** · Sol Rey verse 16
+    L30: with **Qveen Bee trading the last 4 bars** · hook 8 · outro 4 —
+    L33: hooks, grand piano accents; **a binaural Sigma layer ordered
+    L35: carries its own title — **"Matches and Gold,"** in the
+    L52: ASR of the performance — testimony, not bench — carries the
+    L53: draft's seats in the render's own hand: the hook rebuilt around
+    L65: seats the sung hook with Sage Archer while the folded lyric
+    L104:   ordered**, its extra length carried by the repeated hooks
+=== SEAT: ear verdict — resonance/reference/gemini-matches-and-gold/EAR-VERDICT.md
+    NO HIT — this seat assigns no voice here
+=== SEAT: manifest — resonance/reference/gemini-matches-and-gold/manifest.json
+    L1: {"created_utc":"2026-11-11T01:04:13Z","files":{"master_wav":{"bytes":52377020,"path":"reference/gemini-matches-and-gold/matches-and-gold-resonantia.wav","sha256":"c1b64c3255360929f23c99872dc9825b4c62a
+=== SEAT: shop page — bookshop/first-renders/index.html
+    L23:   and SAGE ARCHER's sung hook on DEARBORN TO BRIGHTMOOR
+    L24:   carries it — her hook is the record's own formation
+    L25:   (Album I, Track 5: Ari Sparkz verses, Sage Archer sung
+    L26:   hook, Qasparr lead). The crews' own voices — Sol Rey,
+    L30:   Bee, Sage Archer. The coinage stands in the house voice
+    L133:     <p class="fine" style="margin:0 0 18px;">Vocals: QASPARR — <strong>Bleats TTS</strong>. The sung hook is SAGE ARCHER's — <strong>Bleats TTS</strong>, the house's synthetic voices.</p>
+=== SEAT: registry — resonance/docs/VOICE-SIGNATURES.md
+    L82:   carries — a preset is never passed off as a persona's own
+    L149:   is the gate on whether the seat carries her.
+    L179:   ear call before it carries a track.
+    L210: - **SAGE ARCHER** (Crown Fire, TRAVEL seat) — her sung
+    L211:   hooks. On the shop she is heard on DEARBORN TO
+    L213:   is Ari Sparkz's verses, her sung hook, and Qasparr's
+    L214:   lead.
+    L230: carries no label: every pressed master on it is an
+    L254: seat below carries the Bleats TTS label in this register;
+    L260: - **SOL REY — RENDERED — Bleats TTS.** Honey & Hammer
+    L261:   Explicit Remix, bench Runs 2–3 (2026-11-15): Verse 1,
+    L269:   vocals QASPARR & QVEEN BEE only — whose voice carries
+    L270:   that strike's lead is UNRESOLVED, for his ear.
+    L272:   runs: Verse 2, twelve persona-named line renders (Civet
+    L279: - **SAGE ARCHER — RENDERED — Bleats TTS.** The sung hook
+    L282:   remix runs' hook responses and Verse 3 (Phascogale at
+    L290:   hook and both verses with Lullaby Lux humming under;
+    L291:   the lyric sheet seats the hook with Qveen Bee sung;
+    L293:   QVEEN BEE. No record states whose voice carries her
+    L296:   (the wordless hum under that hook, per the prompt
+    L300:   hooks on paper (cycle docs, prompt packs, engraved
+    L310:   featured vocals (the First Renders), the hooks of
+    L312:   Explicit Remix (hook, call-and-response, closing
+    L317:   Rachets vocal run 1 (2026-11-15): the hooks' lead in
+    L322:   shop item, so no shop page carries her voice; the
+    L344:   hook, engine runs 1–2 (2026-11-16): the run spec of
+    L346:   hook lines (`hook-l1`–`hook-l8.wav`), `mugetsu-hook.wav`,
+    L348:   (`studio-runs/mugetsu-hook-engine-run1/`, `-run2/`).
+    L350:   render is the hook.
