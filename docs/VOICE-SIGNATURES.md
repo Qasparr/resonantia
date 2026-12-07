@@ -229,3 +229,159 @@ detroit-royals, and first-renders pages, each marked with
 its own addendum of this date. QASPARR THE UNFRIENDLY GHOST
 carries no label: every pressed master on it is an
 instrumental, and no voice of any seat is heard on it.
+
+## ADDENDUM II — THE CREW-RENDER REGISTER, AND THE D-BLOK CONDITION (2026-12-07)
+
+VII day of December, Dies Lunae, Sol in Sagittarius,
+Anno V:xii e.n. (2026 e.v.). The founder's order of
+09:58 EST, verbatim: "We also formed those rap crews and
+made some of those into rendered. Can we find out which
+were rendered and label the crews properly" — and his
+amendment of 10:00 EST, verbatim: "Lets go ahead and
+label dblok too until he gives me a recording of his real
+voice it might as well be labeled properly."
+
+The audit ran evidence first, labels second: a member is
+RENDERED only on a named artifact found in the house
+record (the shop listings and their audio, the studio
+runs and masters, this registry, the cycle files); a
+track whose voices the record does not settle stands
+UNRESOLVED at its coordinate for the founder's ear,
+never guessed. The paragraph in Addendum I above — "No
+other seat stands under the brand" — stood under the
+09:55 ruling and is EXTENDED by the two rulings of this
+addendum, marked here, not vanished: every RENDERED crew
+seat below carries the Bleats TTS label in this register;
+written-only and unresolved seats carry no TTS label
+anywhere.
+
+### Crown Fire
+
+- **SOL REY — RENDERED — Bleats TTS.** Honey & Hammer
+  Explicit Remix, bench Runs 2–3 (2026-11-15): Verse 1,
+  twelve persona-named line renders (speaker map: Civet
+  at G3 base); masters `honey-and-hammer-explicit-remix-320k.mp3`
+  (Run 2) and `-stereo-320k.mp3` (Run 3), vocal stems
+  beside them (`studio-runs/honey-and-hammer-remix-run2/`,
+  `-run3-stereo/`). Open coordinate, not needed for the
+  standing: on "Matches and Gold" (his Album I Track 1
+  seat, the Gemini strike) the shop credits featured
+  vocals QASPARR & QVEEN BEE only — whose voice carries
+  that strike's lead is UNRESOLVED, for his ear.
+- **ARI SPARKZ — RENDERED — Bleats TTS.** The same remix
+  runs: Verse 2, twelve persona-named line renders (Civet
+  at D3 base — the register-shifted reuse named in the
+  run's speaker map). Counter-coordinate of record: on
+  "Dearborn to Brightmoor" (Album I Track 5, the shop
+  single) the record seats Qasparr at the wheel — Ari's
+  own voice is not the voice of that artifact; his render
+  stands on the remix.
+- **SAGE ARCHER — RENDERED — Bleats TTS.** The sung hook
+  of "Dearborn to Brightmoor" (shop single; labeled on
+  the first-renders page under the 09:55 ruling); the
+  remix runs' hook responses and Verse 3 (Phascogale at
+  A3 base).
+
+### Undercurrent
+
+- **NOIR — UNRESOLVED at one coordinate; WRITTEN-ONLY
+  elsewhere.** "The Weight of the Water" (Album II
+  Track 1, "Still Water"): the prompt pack seats her
+  hook and both verses with Lullaby Lux humming under;
+  the lyric sheet seats the hook with Qveen Bee sung;
+  the landed single credits featured vocals QASPARR &
+  QVEEN BEE. No record states whose voice carries her
+  verses on the strike. No label until his ear settles it.
+- **LULLABY LUX — UNRESOLVED at the same coordinate**
+  (the wordless hum under that hook, per the prompt
+  pack; the landed record neither confirms nor denies
+  it); WRITTEN-ONLY elsewhere. No label until resolved.
+- **HARBOR JUNE — WRITTEN-ONLY.** Album II verses and
+  hooks on paper (cycle docs, prompt packs, engraved
+  sheet music); no strike of any of his tracks has
+  landed — searched: the shop, the studio runs, the
+  music vault. No label.
+
+### The Featured Voices
+
+- **QVEEN BEE — RENDERED — Bleats TTS.** Honey & Hammer
+  (the shop single; the Japanese Remix feature),
+  "Matches and Gold" and "The Weight of the Water"
+  featured vocals (the First Renders), the hooks of
+  "Steel in the Silk Purse" (Detroit Royals), the
+  Explicit Remix (hook, call-and-response, closing
+  feature); and this registry's one enrolled signature
+  reference, generated on the ZONOS3 road. Labeled on
+  the shop pages under the 09:55 ruling.
+- **LADY LILITH — RENDERED — Bleats TTS.** Brightmoor
+  Rachets vocal run 1 (2026-11-15): the hooks' lead in
+  Ghetto Soprano tessitura and Verse 3 with its
+  harmonies — twenty persona-named line renders (speaker
+  Quoll); master `brightmoor-rachets-vocal-320k.mp3`
+  (`studio-runs/brightmoor-rachets-vocal-run1/`). Not a
+  shop item, so no shop page carries her voice; the
+  label stands here. Her Detroit Royals panel is a
+  written credit — no Royals audio names her voice.
+- **BANSHEE — WRITTEN-ONLY.** Her "Ride or Die" duet
+  seat stands in the Unfriendly Ghost strike pack
+  (`gemini-unfriendly-ghost/ALBUM-PROMPTS.md`); the
+  strikes were queued and never landed, and the only
+  "Ride or Die" audio in the house is the instrumental
+  (the vault's Unfriendly Ghost track 10). Her Detroit
+  Royals panel is a written credit. No label.
+
+### Mugetsu-Gumi
+
+- **KUROGANE — RENDERED — Bleats TTS.** Kagami Kettou:
+  Verse A (16 lines), the Mirror's Verse B (16 lines —
+  his own voice turned, of record), and close lines,
+  speaker Civet; vocal stem
+  `03-vocals-kagami-kettou-v3.wav`, full renders v1–v3,
+  and the final-strike master
+  `01-full-render-kagami-kettou-final-strike.mp3`
+  (`studio-runs/kagami-ketto-run1/`).
+- **YAMI — RENDERED — Bleats TTS.** The Detroit Mugetsu
+  hook, engine runs 1–2 (2026-11-16): the run spec of
+  record names her seat ("YAMI seat: Civet") — eight
+  hook lines (`hook-l1`–`hook-l8.wav`), `mugetsu-hook.wav`,
+  run 2's `master.wav` / `master.mp3`
+  (`studio-runs/mugetsu-hook-engine-run1/`, `-run2/`).
+  She is not seated in Kagami Kettou, of record; her
+  render is the hook.
+- **SHION — RENDERED — Bleats TTS.** Kagami Kettou: the
+  capriccio seat, bars 41–48 (eight lines), and the
+  stalemate close, speaker Phascogale; the same stem
+  and masters as Kurogane's entry.
+
+### The featuring voice (not a crew seat)
+
+- **QASPARR — RENDERED — Bleats TTS.** The featuring
+  voice across the cycle and the shop, labeled on every
+  shop page where he is heard under the 09:55 ruling
+  (honey-and-hammer, both editions; bonnet-and-crown;
+  detroit-royals; first-renders). Accounted here so the
+  crew picture is whole; no page is labeled twice.
+
+### Outside the crews — the client line
+
+- **D-BLOK — RENDERED (a house voice, not his own — the
+  founder's word) — Bleats TTS, CONDITIONAL.** His three
+  shop tracks (CONCRETE MAZE · ANT TO THE GOAT · FROM
+  THE DIRT) carry the voice credit "Vocals: D-BLOK —
+  Bleats TTS" on his Concrete Maze page from this date.
+  **The condition, of record: the label stands until
+  D-BLOK gives the founder a recording of his real
+  voice; on that day the label comes off the page and
+  the real voice takes the credit.** His tracks, his
+  words, his listing, his price, and his 75/25 client
+  split are untouched — the voice credit only. This line
+  reverses the same morning's earlier disposition (his
+  09:57 ruling, page unlabeled) under his 10:00 ruling;
+  both stand on the record, the later ruling governing,
+  neither vanished.
+
+The shop consequence of this audit is one page: the
+Concrete Maze page (D-BLOK, three voice credits, its own
+addendum of this date). Every other shop label stands
+exactly as the 09:55 production left it, and no
+written-only or unresolved seat is labeled anywhere.

@@ -84,6 +84,88 @@ three weathers of the same sky.
   (2026-11-10). The desk holds the seats; the founder's red
   pen rules them still.
 
+——— ADDENDUM — THE CREW-RENDER REGISTER (VII day of
+December, Dies Lunae, Anno V:xii e.n. (2026 e.v.))
+The founder's order of 2026-12-07 09:58 EST, verbatim:
+"We also formed those rap crews and made some of those
+into rendered. Can we find out which were rendered and
+label the crews properly." The audit ran evidence first:
+a member is RENDERED only on a named artifact in the
+house record; a track whose voices the record does not
+settle stands UNRESOLVED at its coordinate for the
+founder's ear. Rendered seats carry the house's
+synthetic-voice brand, Bleats TTS (coined 2026-12-07);
+written-only and unresolved seats carry no TTS label
+anywhere. The full register — Mugetsu-Gumi and the
+client line included — stands in the house voice record
+(VOICE-SIGNATURES.md, Addendum II) and in the SINVSYSV
+voice-persona mapping (§IV.bis).
+
+CREW I — CROWN FIRE
+- SOL REY — RENDERED — Bleats TTS. Honey & Hammer
+  Explicit Remix, bench Runs 2–3 (2026-11-15): Verse 1,
+  twelve persona-named line renders (Civet at G3 base);
+  masters honey-and-hammer-explicit-remix-320k.mp3
+  (Run 2) and -stereo-320k.mp3 (Run 3). Open coordinate:
+  on "Matches and Gold" (Album I Track 1, the Gemini
+  strike) the shop credits featured vocals QASPARR &
+  QVEEN BEE only — whose voice carries that strike's
+  lead is UNRESOLVED, for his ear.
+- ARI SPARKZ — RENDERED — Bleats TTS. The same remix
+  runs: Verse 2, twelve persona-named line renders
+  (Civet at D3 base, the register-shifted reuse of the
+  run's speaker map). Of record beside it: on "Dearborn
+  to Brightmoor" (Album I Track 5) Qasparr sits at the
+  wheel — Ari's render stands on the remix, not on
+  that single.
+- SAGE ARCHER — RENDERED — Bleats TTS. The sung hook of
+  "Dearborn to Brightmoor" (labeled on the shop's
+  first-renders page under the 09:55 ruling); the remix
+  runs' hook responses and Verse 3 (Phascogale at A3).
+
+CREW II — UNDERCURRENT
+- NOIR — UNRESOLVED at one coordinate; WRITTEN-ONLY
+  elsewhere. "The Weight of the Water" (Album II
+  Track 1, "Still Water"): the prompt pack seats her
+  hook and verses, the lyric sheet seats the hook with
+  Qveen Bee, the landed single credits QASPARR & QVEEN
+  BEE. Whose voice carries her verses on the strike,
+  no record states — for the founder's ear. No label.
+- LULLABY LUX — UNRESOLVED at the same coordinate (her
+  wordless hum under that hook, per the prompt pack;
+  the landed record neither confirms nor denies it);
+  WRITTEN-ONLY elsewhere. No label.
+- HARBOR JUNE — WRITTEN-ONLY. Verses and hooks on
+  paper (cycle docs, prompt packs, engraved sheets);
+  no strike of any of his tracks has landed. No label.
+
+CREW III — THE FEATURED VOICES
+- QVEEN BEE — RENDERED — Bleats TTS. Honey & Hammer
+  (single and Japanese Remix), the First Renders
+  featured vocals, the "Steel in the Silk Purse" hooks
+  (Detroit Royals), the Explicit Remix (hook and
+  closing feature); the voice registry's one enrolled
+  signature reference. Labeled in the shop under the
+  09:55 ruling.
+- LADY LILITH — RENDERED — Bleats TTS. Brightmoor
+  Rachets vocal run 1 (2026-11-15): the hooks' lead
+  (Ghetto Soprano) and Verse 3 with harmonies, twenty
+  persona-named line renders (Quoll); master
+  brightmoor-rachets-vocal-320k.mp3. Not a shop item —
+  the label stands in the register. Her Detroit Royals
+  panel is a written credit.
+- BANSHEE — WRITTEN-ONLY. Her "Ride or Die" duet seat
+  stands in the Unfriendly Ghost strike pack; the
+  strikes never landed, and the only "Ride or Die"
+  audio in the house is the instrumental. Her Detroit
+  Royals panel is a written credit. No label.
+
+FEATURING (no crew seat)
+- QASPARR — RENDERED — Bleats TTS, the featuring voice
+  across the cycle and the shop, labeled wherever he is
+  heard in the shop under the 09:55 ruling; accounted
+  here so the crew picture is whole.
+
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR,
 All Rights Reserved, Without Prejudice.
 93 — Live, Love, and let Love, Live.
