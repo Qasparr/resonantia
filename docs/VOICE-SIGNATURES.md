@@ -184,3 +184,48 @@ refused — both at full size:
 - VOCALOID7 and ACE stay filed for the day a Windows or
   Mac machine enters the house (IN-HOUSE-VOCAL-ROAD.md);
   nothing in this seat changes that.
+
+## ADDENDUM — BLEATS TTS, the house synthetic-voice brand (coined 2026-12-07)
+
+VII day of December, Dies Lunae, Sol in Sagittarius,
+Anno V:xii e.n. (2026 e.v.). The founder's ruling, verbatim:
+"Can we label the Qasparr voice from the tracks on the shop
+and Qveen Bee and Archer's voices as Bleats TTS?" — answered
+yes at the desk and executed the same day. The label is
+honest because these seats are synthetic renders, not
+recordings, and the brand says so on the credit.
+
+**Bleats TTS** is the house's synthetic-voice brand, coined
+under the founder's Flagpole of Claim and Coinage, and it
+covers exactly three seats in this registry:
+
+- **The founder's seat (Qasparr)** — the imagined synthetic
+  voice of record, as it stands on the shop tracks. The
+  boundary above stands untouched by the brand: his voice
+  is never recorded, enrolled, or cloned; Bleats TTS names
+  the render, not a recording.
+- **QVEEN BEE** — the triune Persona's seat (soprano, ruled
+  2026-11-10); at this writing hers is the registry's one
+  signature enrolled from a generated reference.
+- **SAGE ARCHER** (Crown Fire, TRAVEL seat) — her sung
+  hooks. On the shop she is heard on DEARBORN TO
+  BRIGHTMOOR, whose formation of record (Album I, Track 5)
+  is Ari Sparkz's verses, her sung hook, and Qasparr's
+  lead.
+
+No other seat stands under the brand. The remaining
+signatures in this registry — LADY LILITH, BANSHEE, the
+rest of Crown Fire and Undercurrent, Mugetsu-Gumi — keep
+their credits exactly as they stand, and D-BLOK, a real
+client artist, is not a house synthetic voice and is never
+labeled so. The machine registry
+(`resonance/studio/voice_signatures/signatures.json`) is
+untouched: its schema is held by the plug's gate, and the
+brand is a credit, not a signature field.
+
+The shop credits carrying the label stand on the
+honey-and-hammer (both editions), bonnet-and-crown,
+detroit-royals, and first-renders pages, each marked with
+its own addendum of this date. QASPARR THE UNFRIENDLY GHOST
+carries no label: every pressed master on it is an
+instrumental, and no voice of any seat is heard on it.
