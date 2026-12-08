@@ -1,0 +1,28 @@
+[
+  {
+    "offset": 0.0,
+    "text": "あうえおい",
+    "lang": "ja",
+    "speaker": "Civet",
+    "ph_seq": "ja/a ja/u ja/e ja/o ja/i",
+    "ph_dur": "1.1958 1.1958 1.1958 1.1958 1.1958",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "1 1 1 1 1",
+    "note_seq": "G3 G3 G3 G3 G3",
+    "note_dur": "1.2000 1.2000 1.2000 1.2000 1.2000",
+    "note_slur": "0 1 1 1 1"
+  },
+  {
+    "offset": 7.2,
+    "text": "あきのうた",
+    "lang": "ja",
+    "speaker": "Civet",
+    "ph_seq": "ja/a ja/k ja/i ja/n ja/o ja/u ja/t ja/a",
+    "ph_dur": "0.4992 0.2496 0.2496 0.2496 0.2496 0.4992 0.2496 0.2496",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "1 2 2 1 2",
+    "note_seq": "G3 A#3 A3 C4 A#3",
+    "note_dur": "0.5000 0.5000 0.5000 0.5000 0.5000",
+    "note_slur": "0 1 1 1 1"
+  }
+]

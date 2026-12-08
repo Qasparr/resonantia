@@ -1,0 +1,215 @@
+{
+  "title": "POLYGLOT CALIBRATION — Qveen Bee (The Featured Voices) — ja — BANK road — Bleats TTS",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "anchor",
+      "text": "あうえおい",
+      "lang": "ja",
+      "speaker": "Quoll",
+      "offset_s": 0.0,
+      "morae": 5,
+      "phonemes": 5,
+      "notes": 5,
+      "asked_s": 6.0,
+      "rendered_s": 5.0155,
+      "frames": 432,
+      "seats": {
+        "VV": {
+          "asked_s": 1.1958,
+          "realized_s": 1.0031,
+          "phonemes": 1
+        },
+        "Α": {
+          "asked_s": 1.1958,
+          "realized_s": 1.0031,
+          "phonemes": 1
+        },
+        "Ε": {
+          "asked_s": 1.1958,
+          "realized_s": 1.0031,
+          "phonemes": 1
+        },
+        "Ι": {
+          "asked_s": 1.1958,
+          "realized_s": 1.0031,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 1.1958,
+          "realized_s": 1.0031,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/anchor.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/members/qveen-bee-ja/lines/anchor.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 221184,
+        "duration_s": 5.0155,
+        "peak": 0.3168,
+        "peak_dbfs": -9.98,
+        "rms": 0.0661,
+        "rms_dbfs": -23.6
+      }
+    },
+    {
+      "id": "line",
+      "text": "あきのうた",
+      "lang": "ja",
+      "speaker": "Quoll",
+      "offset_s": 7.2,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.5,
+      "rendered_s": 2.1362,
+      "frames": 184,
+      "seats": {
+        "VV": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4272,
+          "phonemes": 1
+        },
+        "Α": {
+          "asked_s": 0.7488,
+          "realized_s": 0.6409,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2136,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2136,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/line.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/members/qveen-bee-ja/lines/line.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 94208,
+        "duration_s": 2.1362,
+        "peak": 0.242,
+        "peak_dbfs": -12.32,
+        "rms": 0.0652,
+        "rms_dbfs": -23.72
+      }
+    }
+  ],
+  "assembly": {
+    "file": "vocal.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/members/qveen-bee-ja/vocal.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 427770,
+      "duration_s": 9.7,
+      "peak": 0.3168,
+      "peak_dbfs": -9.98,
+      "rms": 0.0565,
+      "rms_dbfs": -24.96
+    }
+  },
+  "nine": {
+    "stations": {
+      "Α": 3,
+      "VV": 2,
+      "Ε": 1,
+      "Ο": 2,
+      "Ι": 2
+    },
+    "dispositions": {
+      "SEATED": 10,
+      "PASS_NATIVE": 3
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 1.6951,
+      "realized_s": 1.4303,
+      "phonemes": 2
+    },
+    "Α": {
+      "asked_s": 1.9447,
+      "realized_s": 1.644,
+      "phonemes": 3
+    },
+    "Ε": {
+      "asked_s": 1.1958,
+      "realized_s": 1.0031,
+      "phonemes": 1
+    },
+    "Ι": {
+      "asked_s": 1.4454,
+      "realized_s": 1.2167,
+      "phonemes": 2
+    },
+    "Ο": {
+      "asked_s": 1.4454,
+      "realized_s": 1.2167,
+      "phonemes": 2
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "anchor": {},
+      "line": {}
+    }
+  },
+  "walls": [],
+  "bridge_wall_seconds": 29.11,
+  "wall_seconds": 31.32,
+  "pitch_path": {
+    "engaged": true,
+    "params": {
+      "vibrato_depth_cents": 35,
+      "vibrato_rate_hz": 5.5,
+      "scoop_cents": 70,
+      "overshoot_frac": 0.06
+    },
+    "per_line": {
+      "anchor": {
+        "frames": 432,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 0,
+        "overshoots": 0,
+        "vibrato_spans": 5,
+        "scoops": 1
+      },
+      "line": {
+        "frames": 184,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 3,
+        "overshoots": 4,
+        "vibrato_spans": 5,
+        "scoops": 1
+      }
+    },
+    "f0_files": {
+      "anchor": {
+        "staircase": "f0/anchor.staircase.npy",
+        "emitted": "f0/anchor.f0.npy"
+      },
+      "line": {
+        "staircase": "f0/line.staircase.npy",
+        "emitted": "f0/line.f0.npy"
+      }
+    }
+  }
+}

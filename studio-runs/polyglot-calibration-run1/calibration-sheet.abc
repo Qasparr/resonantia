@@ -1,0 +1,83 @@
+X:1
+T:The Anchor — sustained set, Japanese seats (reference frame C4)
+C:House calibration sheet — Polyglot Crew Vocal Program, Phase 1
+M:none
+L:1/4
+K:C
+C4 C4 C4 C4 C4|
+w: A U E O I
+%
+% The Japanese calibration: five sustained notes at the member's
+% base pitch, one per Anchor vowel in the tongue's own quality
+% (a u e o i). Japanese holds no schwa: the sixth seat of the
+% Anchor is NOT-SEATED in this tongue, by design, and no note is
+% written for it. Notes written at the reference frame (C4);
+% each seat sings them at its own base (program Section IX).
+
+X:2
+T:The Anchor — sustained set, English seats (reference frame C4)
+C:House calibration sheet — Polyglot Crew Vocal Program, Phase 1
+M:none
+L:1/4
+K:C
+C4 C4 C4 C4 C4 C4|
+w: A U E O I schwa
+%
+% The English calibration: aa uw eh ao iy ax — the tongue's own
+% seats of the five, plus its own schwa (ax), which the Divine
+% Nine ledger prints UNSEATED: the tongue's own sound under no
+% station, sung because the tongue holds it, labeled as such.
+
+X:3
+T:The sworn line — Japanese filed line (as filed, persona layer)
+C:あきのうた — SWORN_PHRASE line 1, of record
+M:none
+L:1/4
+K:C
+A2 c2 B2 e2 c2|
+w: a ki no u ta
+%
+% Filed notes 69 72 71 74 72 at 0.5 s. Each Japanese-calibrating
+% member sings the same shape transposed to their base:
+% base + [0, +3, +2, +5, +3].
+
+X:4
+T:The filed English line — Rachets hook, line 1 (as filed)
+C:Brightmoor ratchets — ratchet and righteous, ayy!
+M:4/4
+L:1/16
+K:C
+^G1 ^d1 c2 ^G1 c1 ^A2 ^G1 G1 ^G2 ^G4|
+w: Bright- moor ra- tchets ra- tchet and ri- teous ayy!
+%
+% The house run's filed score (sheet MIDI, verified 710/710):
+% midis 68 75 72 68 72 70 68 67 68 68, units 1 1 2 1 1 2 1 1 2 4
+% sixteenths at 103 BPM. Qveen Bee's seat sings it as written
+% (Road 1 source). Mugetsu-Gumi's English calibration sings the
+% same syllables on the house chant cell at each member's base:
+% [+3, 0, 0, 0, 0, 0, 0, 0, +2, -2] over base, filed durations.
+
+X:5
+T:The filed English line — ALTO derived seat (Road 1, -5 semitones)
+C:Qveen Bee voice-family, derived seat — alto
+M:4/4
+L:1/16
+K:C
+^D1 ^A1 G2 ^D1 G1 F2 ^D1 D1 ^D2 ^D4|
+w: Bright- moor ra- tchets ra- tchet and ri- teous ayy!
+%
+% The same filed line, every note -5 semitones (63 70 67 63 67
+% 65 63 62 63 63). The sheet is the source; register is a
+% performance choice. Labeled a derived seat wherever it lands.
+
+X:6
+T:The filed English line — TENOR derived seat (Road 1, -12 semitones)
+C:Qveen Bee voice-family, derived seat — tenor
+M:4/4
+L:1/16
+K:C
+^G,1 ^D1 C2 ^G,1 C1 ^A,2 ^G,1 G,1 ^G,2 ^G,4|
+w: Bright- moor ra- tchets ra- tchet and ri- teous ayy!
+%
+% The same filed line, every note -12 semitones (56 63 60 56 60
+% 58 56 55 56 56) — the house's own octave register law.

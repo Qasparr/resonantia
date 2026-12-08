@@ -1,0 +1,2610 @@
+{
+ "engraving": {
+  "note": "see build_run.py Step 0; sheets stand on disk"
+ },
+ "renders": {
+  "sol-rey-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 3.5,
+   "median_signed_cents": 0.7,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.903,
+     "cents": -1.2
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.969,
+     "cents": -0.3
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.931,
+     "cents": 2.3
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.941,
+     "cents": 1.3
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.933,
+     "cents": 0.7
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.954,
+     "cents": 16.7
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.955,
+     "cents": -14.3
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": -3.5
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": 18.0
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.96,
+     "cents": -15.9
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.0503,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1362,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4373,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6509,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2237,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2237,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "ari-sparkz-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 3.4,
+   "median_signed_cents": 1.8,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.902,
+     "cents": 1.4
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.97,
+     "cents": 2.7
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.943,
+     "cents": 1.3
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.913,
+     "cents": 1.8
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": 3.4
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.91,
+     "cents": 16.9
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.943,
+     "cents": -18.5
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 52,
+     "aligned": true,
+     "conf": 0.894,
+     "cents": -3.4
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": 17.0
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.934,
+     "cents": -17.7
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.062,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1362,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4396,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6533,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0124,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.226,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.226,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "sage-archer-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 4.5,
+   "median_signed_cents": 3.0,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.863,
+     "cents": 0.0
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.89,
+     "cents": 3.1
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.866,
+     "cents": 4.5
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.938,
+     "cents": 1.3
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.819,
+     "cents": 3.0
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.896,
+     "cents": 18.7
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.883,
+     "cents": -12.1
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 59,
+     "aligned": true,
+     "conf": 0.898,
+     "cents": -0.3
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.983,
+     "cents": 17.9
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.95,
+     "cents": -15.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.0968,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1478,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4489,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6637,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0194,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2341,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2341,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "noir-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 0.6,
+   "median_signed_cents": -0.4,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": -0.3
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.996,
+     "cents": 0.2
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": -0.3
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.989,
+     "cents": -0.2
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.98,
+     "cents": -0.4
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": -2.9
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.991,
+     "cents": -2.7
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.988,
+     "cents": -3.4
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.991,
+     "cents": -1.8
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.989,
+     "cents": -0.6
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.0968,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1478,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4489,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6637,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0194,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2341,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2341,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "lullaby-lux-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 1.6,
+   "median_signed_cents": 0.1,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.936,
+     "cents": 0.9
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.941,
+     "cents": -1.0
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.95,
+     "cents": 0.1
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.954,
+     "cents": -0.6
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.934,
+     "cents": 1.6
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.966,
+     "cents": 18.0
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.944,
+     "cents": -16.1
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 59,
+     "aligned": true,
+     "conf": 0.963,
+     "cents": -0.8
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": 18.1
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.966,
+     "cents": -12.3
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 4.9923,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1246,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4234,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6358,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 0.9985,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2109,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2109,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "harbor-june-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 7.5,
+   "median_signed_cents": 2.1,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 48,
+     "aligned": true,
+     "conf": 0.919,
+     "cents": 3.5
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 48,
+     "aligned": true,
+     "conf": 0.984,
+     "cents": 1.0
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 48,
+     "aligned": true,
+     "conf": 0.954,
+     "cents": 2.1
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 48,
+     "aligned": true,
+     "conf": 0.939,
+     "cents": 2.6
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 48,
+     "aligned": true,
+     "conf": 0.96,
+     "cents": -1.2
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 48,
+     "aligned": true,
+     "conf": 0.848,
+     "cents": 18.7
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 51,
+     "aligned": true,
+     "conf": 0.901,
+     "cents": -16.8
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 50,
+     "aligned": true,
+     "conf": 0.906,
+     "cents": -7.5
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.983,
+     "cents": 18.2
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 51,
+     "aligned": true,
+     "conf": 0.917,
+     "cents": -16.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.1084,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1595,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4536,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6695,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0217,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2376,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2376,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "qveen-bee-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 6.3,
+   "median_signed_cents": 2.5,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.896,
+     "cents": 2.5
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.93,
+     "cents": 1.1
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.926,
+     "cents": 5.4
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.91,
+     "cents": 1.5
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.893,
+     "cents": 6.3
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.917,
+     "cents": 20.4
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.955,
+     "cents": -18.9
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.93,
+     "cents": -3.9
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.975,
+     "cents": 21.8
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.959,
+     "cents": -18.5
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.0155,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1362,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4303,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.644,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0031,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2167,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2167,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "lady-lilith-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 5.4,
+   "median_signed_cents": 1.2,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.944,
+     "cents": 1.2
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.951,
+     "cents": 5.4
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.921,
+     "cents": -0.5
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.946,
+     "cents": 0.1
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.901,
+     "cents": 2.8
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.958,
+     "cents": 17.2
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.949,
+     "cents": -18.8
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.943,
+     "cents": 0.3
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": 21.3
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.97,
+     "cents": -13.8
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.0039,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.113,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4234,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6347,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0008,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2121,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.2121,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "banshee-ja": {
+   "notes": 10,
+   "aligned": 10,
+   "aligned_frac": 1.0,
+   "median_abs_cents": 2.5,
+   "median_signed_cents": 0.5,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.967,
+     "cents": 2.2
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.969,
+     "cents": 0.2
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": -0.6
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.967,
+     "cents": 0.5
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.904,
+     "cents": 2.5
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.974,
+     "cents": 18.1
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.928,
+     "cents": -16.5
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.97,
+     "cents": -0.9
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.984,
+     "cents": 19.0
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.975,
+     "cents": -11.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "ja",
+     "asked_s": 6.0,
+     "rendered_s": 5.0387,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.113,
+     "offset_s": 7.2
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.6951,
+     "realized_s": 1.4303,
+     "phonemes": 2
+    },
+    "Α": {
+     "asked_s": 1.9447,
+     "realized_s": 1.6417,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0077,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.4454,
+     "realized_s": 1.219,
+     "phonemes": 2
+    },
+    "Ο": {
+     "asked_s": 1.4454,
+     "realized_s": 1.219,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "kurogane-en": {
+   "notes": 16,
+   "aligned": 15,
+   "aligned_frac": 0.938,
+   "median_abs_cents": 3.2,
+   "median_signed_cents": 1.3,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.853,
+     "cents": -0.1
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.96,
+     "cents": 0.8
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.927,
+     "cents": 3.2
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.906,
+     "cents": 1.3
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.92,
+     "cents": 2.4
+    },
+    {
+     "line": "anchor",
+     "note": 5,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.861,
+     "cents": 6.1
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.93,
+     "cents": -7.2
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.864,
+     "cents": -18.8
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": 0.9
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 53,
+     "aligned": false,
+     "conf": 0.24
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.936,
+     "cents": 0.7
+    },
+    {
+     "line": "line",
+     "note": 5,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.91,
+     "cents": 20.0
+    },
+    {
+     "line": "line",
+     "note": 6,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.943,
+     "cents": 6.8
+    },
+    {
+     "line": "line",
+     "note": 7,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.932,
+     "cents": 0.9
+    },
+    {
+     "line": "line",
+     "note": 8,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.918,
+     "cents": 23.6
+    },
+    {
+     "line": "line",
+     "note": 9,
+     "midi": 51,
+     "aligned": true,
+     "conf": 0.906,
+     "cents": 19.1
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "en",
+     "asked_s": 7.2,
+     "rendered_s": 6.0604,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9969,
+     "offset_s": 8.6
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Α": {
+     "asked_s": 1.309,
+     "realized_s": 1.106,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 0.5805,
+     "realized_s": 0.4919,
+     "phonemes": 1
+    },
+    "Η": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Ω": {
+     "asked_s": 1.2461,
+     "realized_s": 1.0527,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "yami-en": {
+   "notes": 16,
+   "aligned": 15,
+   "aligned_frac": 0.938,
+   "median_abs_cents": 1.6,
+   "median_signed_cents": 0.6,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.903,
+     "cents": 3.9
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.953,
+     "cents": -1.2
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.892,
+     "cents": 2.2
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.923,
+     "cents": 0.6
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.95,
+     "cents": 0.4
+    },
+    {
+     "line": "anchor",
+     "note": 5,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.92,
+     "cents": 1.5
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.958,
+     "cents": -5.9
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.843,
+     "cents": -16.3
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": 0.2
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 55,
+     "aligned": false,
+     "conf": 0.191
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": -1.7
+    },
+    {
+     "line": "line",
+     "note": 5,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.934,
+     "cents": -0.6
+    },
+    {
+     "line": "line",
+     "note": 6,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.955,
+     "cents": 1.6
+    },
+    {
+     "line": "line",
+     "note": 7,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": 1.3
+    },
+    {
+     "line": "line",
+     "note": 8,
+     "midi": 57,
+     "aligned": true,
+     "conf": 0.842,
+     "cents": 29.9
+    },
+    {
+     "line": "line",
+     "note": 9,
+     "midi": 53,
+     "aligned": true,
+     "conf": 0.899,
+     "cents": 16.6
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "en",
+     "asked_s": 7.2,
+     "rendered_s": 6.0604,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9969,
+     "offset_s": 8.6
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Α": {
+     "asked_s": 1.309,
+     "realized_s": 1.106,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 0.5805,
+     "realized_s": 0.4919,
+     "phonemes": 1
+    },
+    "Η": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0101,
+     "phonemes": 1
+    },
+    "Ω": {
+     "asked_s": 1.2461,
+     "realized_s": 1.0527,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "shion-en": {
+   "notes": 16,
+   "aligned": 15,
+   "aligned_frac": 0.938,
+   "median_abs_cents": 2.3,
+   "median_signed_cents": 0.3,
+   "per_note": [
+    {
+     "line": "anchor",
+     "note": 0,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.932,
+     "cents": 2.8
+    },
+    {
+     "line": "anchor",
+     "note": 1,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.972,
+     "cents": 2.0
+    },
+    {
+     "line": "anchor",
+     "note": 2,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.926,
+     "cents": -2.3
+    },
+    {
+     "line": "anchor",
+     "note": 3,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.961,
+     "cents": 2.4
+    },
+    {
+     "line": "anchor",
+     "note": 4,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.901,
+     "cents": 0.3
+    },
+    {
+     "line": "anchor",
+     "note": 5,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.936,
+     "cents": -0.0
+    },
+    {
+     "line": "line",
+     "note": 0,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.967,
+     "cents": -9.4
+    },
+    {
+     "line": "line",
+     "note": 1,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.925,
+     "cents": -5.0
+    },
+    {
+     "line": "line",
+     "note": 2,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.988,
+     "cents": 0.2
+    },
+    {
+     "line": "line",
+     "note": 3,
+     "midi": 60,
+     "aligned": false,
+     "conf": 0.18
+    },
+    {
+     "line": "line",
+     "note": 4,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.971,
+     "cents": -0.3
+    },
+    {
+     "line": "line",
+     "note": 5,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.866,
+     "cents": -3.9
+    },
+    {
+     "line": "line",
+     "note": 6,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": 1.7
+    },
+    {
+     "line": "line",
+     "note": 7,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.969,
+     "cents": 2.1
+    },
+    {
+     "line": "line",
+     "note": 8,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.937,
+     "cents": 10.5
+    },
+    {
+     "line": "line",
+     "note": 9,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.936,
+     "cents": 15.5
+    }
+   ],
+   "lines": [
+    {
+     "id": "anchor",
+     "lang": "en",
+     "asked_s": 7.2,
+     "rendered_s": 6.1068,
+     "offset_s": 0.0
+    },
+    {
+     "id": "line",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 2.0317,
+     "offset_s": 8.6
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0178,
+     "phonemes": 1
+    },
+    "Α": {
+     "asked_s": 1.309,
+     "realized_s": 1.1154,
+     "phonemes": 3
+    },
+    "Ε": {
+     "asked_s": 0.5805,
+     "realized_s": 0.5004,
+     "phonemes": 1
+    },
+    "Η": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0178,
+     "phonemes": 1
+    },
+    "Ι": {
+     "asked_s": 1.1958,
+     "realized_s": 1.0178,
+     "phonemes": 1
+    },
+    "Ω": {
+     "asked_s": 1.2461,
+     "realized_s": 1.0612,
+     "phonemes": 2
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "qveen-bee-filed-en": {
+   "notes": 10,
+   "aligned": 9,
+   "aligned_frac": 0.9,
+   "median_abs_cents": 11.6,
+   "median_signed_cents": -7.1,
+   "per_note": [
+    {
+     "line": "hook1",
+     "note": 0,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.968,
+     "cents": -14.5
+    },
+    {
+     "line": "hook1",
+     "note": 1,
+     "midi": 75,
+     "aligned": true,
+     "conf": 0.966,
+     "cents": 11.0
+    },
+    {
+     "line": "hook1",
+     "note": 2,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.993,
+     "cents": -3.4
+    },
+    {
+     "line": "hook1",
+     "note": 3,
+     "midi": 68,
+     "aligned": false,
+     "conf": 0.227
+    },
+    {
+     "line": "hook1",
+     "note": 4,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.986,
+     "cents": 12.4
+    },
+    {
+     "line": "hook1",
+     "note": 5,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.744,
+     "cents": -53.3
+    },
+    {
+     "line": "hook1",
+     "note": 6,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.986,
+     "cents": -11.6
+    },
+    {
+     "line": "hook1",
+     "note": 7,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": -7.1
+    },
+    {
+     "line": "hook1",
+     "note": 8,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.942,
+     "cents": -7.5
+    },
+    {
+     "line": "hook1",
+     "note": 9,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.964,
+     "cents": 14.5
+    }
+   ],
+   "lines": [
+    {
+     "id": "hook1",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9621,
+     "offset_s": 0.0
+    }
+   ],
+   "nine_totals": {
+    "Α": {
+     "asked_s": 0.1132,
+     "realized_s": 0.0942,
+     "phonemes": 2
+    },
+    "Ε": {
+     "asked_s": 0.5805,
+     "realized_s": 0.4833,
+     "phonemes": 1
+    },
+    "Ω": {
+     "asked_s": 0.0503,
+     "realized_s": 0.0419,
+     "phonemes": 1
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "qveen-bee-alto": {
+   "notes": 10,
+   "aligned": 9,
+   "aligned_frac": 0.9,
+   "median_abs_cents": 13.8,
+   "median_signed_cents": -2.1,
+   "per_note": [
+    {
+     "line": "hook1",
+     "note": 0,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.97,
+     "cents": -8.5
+    },
+    {
+     "line": "hook1",
+     "note": 1,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.981,
+     "cents": 18.3
+    },
+    {
+     "line": "hook1",
+     "note": 2,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.993,
+     "cents": -2.1
+    },
+    {
+     "line": "hook1",
+     "note": 3,
+     "midi": 63,
+     "aligned": false,
+     "conf": 0.179
+    },
+    {
+     "line": "hook1",
+     "note": 4,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.98,
+     "cents": 20.8
+    },
+    {
+     "line": "hook1",
+     "note": 5,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.752,
+     "cents": -22.6
+    },
+    {
+     "line": "hook1",
+     "note": 6,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.98,
+     "cents": -13.8
+    },
+    {
+     "line": "hook1",
+     "note": 7,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": -6.6
+    },
+    {
+     "line": "hook1",
+     "note": 8,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.896,
+     "cents": 0.7
+    },
+    {
+     "line": "hook1",
+     "note": 9,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.97,
+     "cents": 19.2
+    }
+   ],
+   "lines": [
+    {
+     "id": "hook1",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9853,
+     "offset_s": 0.0
+    }
+   ],
+   "nine_totals": {
+    "Α": {
+     "asked_s": 0.1132,
+     "realized_s": 0.0954,
+     "phonemes": 2
+    },
+    "Ε": {
+     "asked_s": 0.5805,
+     "realized_s": 0.489,
+     "phonemes": 1
+    },
+    "Ω": {
+     "asked_s": 0.0503,
+     "realized_s": 0.0424,
+     "phonemes": 1
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "qveen-bee-tenor": {
+   "notes": 10,
+   "aligned": 9,
+   "aligned_frac": 0.9,
+   "median_abs_cents": 9.5,
+   "median_signed_cents": -3.0,
+   "per_note": [
+    {
+     "line": "hook1",
+     "note": 0,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.941,
+     "cents": 1.0
+    },
+    {
+     "line": "hook1",
+     "note": 1,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.954,
+     "cents": 14.5
+    },
+    {
+     "line": "hook1",
+     "note": 2,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.989,
+     "cents": -3.2
+    },
+    {
+     "line": "hook1",
+     "note": 3,
+     "midi": 56,
+     "aligned": false,
+     "conf": 0.19
+    },
+    {
+     "line": "hook1",
+     "note": 4,
+     "midi": 60,
+     "aligned": true,
+     "conf": 0.966,
+     "cents": 21.3
+    },
+    {
+     "line": "hook1",
+     "note": 5,
+     "midi": 58,
+     "aligned": true,
+     "conf": 0.797,
+     "cents": -9.7
+    },
+    {
+     "line": "hook1",
+     "note": 6,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.955,
+     "cents": -9.5
+    },
+    {
+     "line": "hook1",
+     "note": 7,
+     "midi": 55,
+     "aligned": true,
+     "conf": 0.947,
+     "cents": -6.6
+    },
+    {
+     "line": "hook1",
+     "note": 8,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.899,
+     "cents": -3.0
+    },
+    {
+     "line": "hook1",
+     "note": 9,
+     "midi": 56,
+     "aligned": true,
+     "conf": 0.943,
+     "cents": 18.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "hook1",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9853,
+     "offset_s": 0.0
+    }
+   ],
+   "nine_totals": {
+    "Α": {
+     "asked_s": 0.1132,
+     "realized_s": 0.0954,
+     "phonemes": 2
+    },
+    "Ε": {
+     "asked_s": 0.5805,
+     "realized_s": 0.489,
+     "phonemes": 1
+    },
+    "Ω": {
+     "asked_s": 0.0503,
+     "realized_s": 0.0424,
+     "phonemes": 1
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   }
+  },
+  "qveen-bee-pilot-switch": {
+   "notes": 40,
+   "aligned": 37,
+   "aligned_frac": 0.925,
+   "median_abs_cents": 12.6,
+   "median_signed_cents": -2.2,
+   "per_note": [
+    {
+     "line": "span1-en",
+     "note": 0,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.973,
+     "cents": -11.8
+    },
+    {
+     "line": "span1-en",
+     "note": 1,
+     "midi": 75,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": 11.9
+    },
+    {
+     "line": "span1-en",
+     "note": 2,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.995,
+     "cents": -2.8
+    },
+    {
+     "line": "span1-en",
+     "note": 3,
+     "midi": 68,
+     "aligned": false,
+     "conf": 0.133
+    },
+    {
+     "line": "span1-en",
+     "note": 4,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.986,
+     "cents": 13.2
+    },
+    {
+     "line": "span1-en",
+     "note": 5,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.925,
+     "cents": -27.8
+    },
+    {
+     "line": "span1-en",
+     "note": 6,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.987,
+     "cents": -11.2
+    },
+    {
+     "line": "span1-en",
+     "note": 7,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.986,
+     "cents": -7.2
+    },
+    {
+     "line": "span1-en",
+     "note": 8,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.952,
+     "cents": -2.2
+    },
+    {
+     "line": "span1-en",
+     "note": 9,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.968,
+     "cents": 18.3
+    },
+    {
+     "line": "span2-ja",
+     "note": 0,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.982,
+     "cents": 19.8
+    },
+    {
+     "line": "span2-ja",
+     "note": 1,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.975,
+     "cents": -14.4
+    },
+    {
+     "line": "span2-ja",
+     "note": 2,
+     "midi": 71,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": 4.0
+    },
+    {
+     "line": "span2-ja",
+     "note": 3,
+     "midi": 74,
+     "aligned": true,
+     "conf": 0.992,
+     "cents": 19.6
+    },
+    {
+     "line": "span2-ja",
+     "note": 4,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.983,
+     "cents": -15.0
+    },
+    {
+     "line": "span3-en",
+     "note": 0,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.883,
+     "cents": 3.2
+    },
+    {
+     "line": "span3-en",
+     "note": 1,
+     "midi": 75,
+     "aligned": true,
+     "conf": 0.961,
+     "cents": 16.6
+    },
+    {
+     "line": "span3-en",
+     "note": 2,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.994,
+     "cents": -2.5
+    },
+    {
+     "line": "span3-en",
+     "note": 3,
+     "midi": 68,
+     "aligned": false,
+     "conf": 0.184
+    },
+    {
+     "line": "span3-en",
+     "note": 4,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": 19.1
+    },
+    {
+     "line": "span3-en",
+     "note": 5,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.648,
+     "cents": 4.0
+    },
+    {
+     "line": "span3-en",
+     "note": 6,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.971,
+     "cents": -15.1
+    },
+    {
+     "line": "span3-en",
+     "note": 7,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.984,
+     "cents": -5.8
+    },
+    {
+     "line": "span3-en",
+     "note": 8,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.894,
+     "cents": -12.7
+    },
+    {
+     "line": "span3-en",
+     "note": 9,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.964,
+     "cents": 18.5
+    },
+    {
+     "line": "span4-ja",
+     "note": 0,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": 21.3
+    },
+    {
+     "line": "span4-ja",
+     "note": 1,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.949,
+     "cents": -12.0
+    },
+    {
+     "line": "span4-ja",
+     "note": 2,
+     "midi": 71,
+     "aligned": true,
+     "conf": 0.982,
+     "cents": -3.0
+    },
+    {
+     "line": "span4-ja",
+     "note": 3,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": -4.2
+    },
+    {
+     "line": "span4-ja",
+     "note": 4,
+     "midi": 71,
+     "aligned": true,
+     "conf": 0.963,
+     "cents": 12.9
+    },
+    {
+     "line": "span5a-en",
+     "note": 0,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.965,
+     "cents": -7.8
+    },
+    {
+     "line": "span5a-en",
+     "note": 1,
+     "midi": 75,
+     "aligned": true,
+     "conf": 0.974,
+     "cents": 7.7
+    },
+    {
+     "line": "span5a-en",
+     "note": 2,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.993,
+     "cents": -2.5
+    },
+    {
+     "line": "span5a-en",
+     "note": 3,
+     "midi": 68,
+     "aligned": false,
+     "conf": 0.17
+    },
+    {
+     "line": "span5a-en",
+     "note": 4,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.99,
+     "cents": 18.0
+    },
+    {
+     "line": "span5b-ja",
+     "note": 0,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": 19.3
+    },
+    {
+     "line": "span5b-ja",
+     "note": 1,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.969,
+     "cents": -15.9
+    },
+    {
+     "line": "span5b-ja",
+     "note": 2,
+     "midi": 71,
+     "aligned": true,
+     "conf": 0.981,
+     "cents": 5.2
+    },
+    {
+     "line": "span5b-ja",
+     "note": 3,
+     "midi": 74,
+     "aligned": true,
+     "conf": 0.992,
+     "cents": 21.9
+    },
+    {
+     "line": "span5b-ja",
+     "note": 4,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.981,
+     "cents": -12.6
+    }
+   ],
+   "lines": [
+    {
+     "id": "span1-en",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9621,
+     "offset_s": 0.0
+    },
+    {
+     "id": "span2-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1014,
+     "offset_s": 2.5800970873786406
+    },
+    {
+     "id": "span3-en",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9621,
+     "offset_s": 5.330097087378641
+    },
+    {
+     "id": "span4-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.0898,
+     "offset_s": 7.910194174757281
+    },
+    {
+     "id": "span5a-en",
+     "lang": "en",
+     "asked_s": 0.8738,
+     "rendered_s": 0.7546,
+     "offset_s": 10.660194174757281
+    },
+    {
+     "id": "span5b-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1014,
+     "offset_s": 11.533980582524272
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.4977,
+     "realized_s": 1.2585,
+     "phonemes": 3
+    },
+    "Α": {
+     "asked_s": 1.7618,
+     "realized_s": 1.4812,
+     "phonemes": 9
+    },
+    "Ε": {
+     "asked_s": 1.6602,
+     "realized_s": 1.3845,
+     "phonemes": 3
+    },
+    "Ι": {
+     "asked_s": 0.7488,
+     "realized_s": 0.6293,
+     "phonemes": 3
+    },
+    "Ο": {
+     "asked_s": 0.9985,
+     "realized_s": 0.8382,
+     "phonemes": 4
+    },
+    "Ω": {
+     "asked_s": 0.1509,
+     "realized_s": 0.1262,
+     "phonemes": 3
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   },
+   "seams": [
+    {
+     "from": "span1-en",
+     "to": "span2-ja",
+     "gap_s": 0.618,
+     "register_before": 8.1,
+     "register_after": 2.7
+    },
+    {
+     "from": "span2-ja",
+     "to": "span3-en",
+     "gap_s": 0.6486,
+     "register_before": 2.3,
+     "register_after": 9.9
+    },
+    {
+     "from": "span3-en",
+     "to": "span4-ja",
+     "gap_s": 0.618,
+     "register_before": 2.9,
+     "register_after": 4.7
+    },
+    {
+     "from": "span4-ja",
+     "to": "span5a-en",
+     "gap_s": 0.6602,
+     "register_before": 4.3,
+     "register_after": -0.0
+    },
+    {
+     "from": "span5a-en",
+     "to": "span5b-ja",
+     "gap_s": 0.1192,
+     "register_before": 7.8,
+     "register_after": 1.7
+    }
+   ]
+  }
+ },
+ "walls": [],
+ "resume": "first build killed by a service restart mid-Ari-Sparkz; Sol Rey's strike stood and was measured from disk"
+}

@@ -1,0 +1,34 @@
+[render_diffsinger] 6 lines, speakers ['Quoll']
+[render_diffsinger] [dur] span1-en: 169 frames (1.96s)
+[render_diffsinger] [dur] span2-ja: 181 frames (2.10s)
+[render_diffsinger] [dur] span3-en: 169 frames (1.96s)
+[render_diffsinger] [dur] span4-ja: 180 frames (2.09s)
+[render_diffsinger] [dur] span5a-en: 65 frames (0.75s)
+[render_diffsinger] [dur] span5b-ja: 181 frames (2.10s)
+[render_diffsinger] [pitch-path] span1-en: {'frames': 169, 'glides_vowel_vowel': 0, 'glides_consonant': 8, 'overshoots': 8, 'vibrato_spans': 1, 'scoops': 1}
+[render_diffsinger] [var] span1-en: voicing mean -31.71 tension mean 0.69
+[render_diffsinger] [pitch-path] span2-ja: {'frames': 181, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] span2-ja: voicing mean -22.96 tension mean 1.22
+[render_diffsinger] [pitch-path] span3-en: {'frames': 169, 'glides_vowel_vowel': 0, 'glides_consonant': 8, 'overshoots': 8, 'vibrato_spans': 1, 'scoops': 1}
+[render_diffsinger] [var] span3-en: voicing mean -33.78 tension mean 0.71
+[render_diffsinger] [pitch-path] span4-ja: {'frames': 180, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] span4-ja: voicing mean -25.06 tension mean 1.16
+[render_diffsinger] [pitch-path] span5a-en: {'frames': 65, 'glides_vowel_vowel': 0, 'glides_consonant': 4, 'overshoots': 4, 'vibrato_spans': 0, 'scoops': 1}
+[render_diffsinger] [var] span5a-en: voicing mean -32.49 tension mean 0.36
+[render_diffsinger] [pitch-path] span5b-ja: {'frames': 181, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] span5b-ja: voicing mean -23.19 tension mean 1.29
+[render_diffsinger] [acoustic] span1-en: mel (1, 169, 128)
+[render_diffsinger] [acoustic] span2-ja: mel (1, 181, 128)
+[render_diffsinger] [acoustic] span3-en: mel (1, 169, 128)
+[render_diffsinger] [acoustic] span4-ja: mel (1, 180, 128)
+[render_diffsinger] [acoustic] span5a-en: mel (1, 65, 128)
+[render_diffsinger] [acoustic] span5b-ja: mel (1, 181, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] span1-en.wav: 86528 samples (peak 0.175, gain 1.000)
+[render_diffsinger] [vocoder] span2-ja.wav: 92672 samples (peak 0.214, gain 1.000)
+[render_diffsinger] [vocoder] span3-en.wav: 86528 samples (peak 0.162, gain 1.000)
+[render_diffsinger] [vocoder] span4-ja.wav: 92160 samples (peak 0.187, gain 1.000)
+[render_diffsinger] [vocoder] span5a-en.wav: 33280 samples (peak 0.192, gain 1.000)
+[render_diffsinger] [vocoder] span5b-ja.wav: 92672 samples (peak 0.209, gain 1.000)
+[render_diffsinger] [assembly] pilot-switch-track.wav: 618899 samples (peak 0.214, gain 1.000)

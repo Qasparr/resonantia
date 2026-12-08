@@ -1,0 +1,9 @@
+[render_diffsinger] 1 lines, speakers ['Quoll']
+[render_diffsinger] [dur] hook1: 171 frames (1.99s)
+[render_diffsinger] [pitch-path] hook1: {'frames': 171, 'glides_vowel_vowel': 0, 'glides_consonant': 8, 'overshoots': 8, 'vibrato_spans': 1, 'scoops': 1}
+[render_diffsinger] [var] hook1: voicing mean -31.84 tension mean 1.69
+[render_diffsinger] [acoustic] hook1: mel (1, 171, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] hook1.wav: 87552 samples (peak 0.282, gain 1.000)
+[render_diffsinger] [assembly] vocal.wav: 102757 samples (peak 0.282, gain 1.000)

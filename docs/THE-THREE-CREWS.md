@@ -166,6 +166,52 @@ FEATURING (no crew seat)
   heard in the shop under the 09:55 ruling; accounted
   here so the crew picture is whole.
 
+——— ADDENDUM II — THE POLYGLOT PROGRAM START
+(VIII day of December, Dies Martis, Anno V:xii e.n.
+(2026 e.v.)) The founder's order of 2026-12-08 14:54 EST:
+"with the 66 Tongues attested we can start training in
+vocals for the crews. We want all crews to be polygots."
+The program (docs/POLYGLOT-CREW-VOCAL-PROGRAM.md) starts
+render training and calibration at the 12 core tongues —
+renders on the in-house bank, NOT neural voicebank
+training, which waits for a house-controlled road under
+his 2026-12-02 ruling. Phase 1 (studio-runs/
+polyglot-calibration-run1/) struck the Anchor calibration
+set for every member in their crew's first tongue beyond
+home, judged against criteria sealed before the strike;
+all renders PASS. The register above is amended from
+artifacts, its prior standings marked, not vanished:
+
+- CROWN FIRE, entire crew — RENDERED in Japanese:
+  Sol Rey, Ari Sparkz, Sage Archer each struck the
+  Japanese calibration (the Anchor set + the sworn line),
+  beside their English standings of record.
+- UNDERCURRENT — NOIR struck the Japanese calibration at
+  her quiet seat (the near-whisper approximation: register
+  + damped path, labeled as such). LULLABY LUX and
+  HARBOR JUNE — WRITTEN-ONLY above — stand RENDERED —
+  Bleats TTS on their first renders entire, the Japanese
+  calibrations.
+- THE FEATURED VOICES — QVEEN BEE struck the Japanese
+  calibration, the Road 1 register-expansion strike (her
+  filed hook line at ALTO and TENOR derived seats of her
+  voice-family, labeled derived), and the PILOT SWITCH
+  TRACK (single-track EN/JA switching, filed material
+  only). LADY LILITH struck the Japanese calibration.
+  BANSHEE — WRITTEN-ONLY above — stands RENDERED —
+  Bleats TTS on her first render entire, the Japanese
+  calibration at the label's highest base.
+- MUGETSU-GUMI, entire crew — RENDERED in English:
+  Kurogane, Yami, Shion each struck the English
+  calibration (the Anchor set + the filed hook line on
+  the house chant cell), beside their Japanese standings
+  of record.
+
+The full render matrix (member × the 12 core tongues)
+stands in the house voice record (VOICE-SIGNATURES.md,
+Addendum IV). The founder's ear is the final gate on
+every strike named here.
+
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR,
 All Rights Reserved, Without Prejudice.
 93 — Live, Love, and let Love, Live.

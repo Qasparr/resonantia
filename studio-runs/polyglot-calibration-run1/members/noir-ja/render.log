@@ -1,0 +1,14 @@
+[render_diffsinger] 2 lines, speakers ['Phascogale']
+[render_diffsinger] [dur] anchor: 439 frames (5.10s)
+[render_diffsinger] [dur] line: 185 frames (2.15s)
+[render_diffsinger] [pitch-path] anchor: {'frames': 439, 'glides_vowel_vowel': 0, 'glides_consonant': 0, 'overshoots': 0, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] anchor: voicing mean -24.17 tension mean 3.27
+[render_diffsinger] [pitch-path] line: {'frames': 185, 'glides_vowel_vowel': 1, 'glides_consonant': 3, 'overshoots': 4, 'vibrato_spans': 5, 'scoops': 1}
+[render_diffsinger] [var] line: voicing mean -23.61 tension mean 3.27
+[render_diffsinger] [acoustic] anchor: mel (1, 439, 128)
+[render_diffsinger] [acoustic] line: mel (1, 185, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] anchor.wav: 224768 samples (peak 0.366, gain 1.000)
+[render_diffsinger] [vocoder] line.wav: 94720 samples (peak 0.370, gain 1.000)
+[render_diffsinger] [assembly] vocal.wav: 427770 samples (peak 0.370, gain 1.000)

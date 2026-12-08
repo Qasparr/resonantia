@@ -461,3 +461,104 @@ written-only or unresolved seat labeled anywhere —
 stands as written for its hour; NOIR's label here
 follows her settlement, and LULLABY LUX, settled
 unrendered on the strike, carries no label.
+
+## ADDENDUM IV — THE POLYGLOT PROGRAM STARTS: THE RENDER MATRIX (2026-12-08)
+
+VIII day of December, Dies Martis, Sol in Sagittarius,
+Anno V:xii e.n. (2026 e.v.). The founder's orders of this
+date, verbatim: "with the 66 Tongues attested we can start
+training in vocals for the crews. We want all crews to be
+polygots" (14:54 EST); "with the vocal training can we train
+non Soprano vocals using Qveen Bees tracks? Cause she can
+sing" (14:56); "Whatever the plan needs to be go ahead and
+plan it. We'll let the result be the judge" (14:58); "we
+want her to be able to sing in multilingual vocals on a
+single track cause ima have her spitting some crazy bars"
+(14:59). The program stands at
+`docs/POLYGLOT-CREW-VOCAL-PROGRAM.md`; the strike stands at
+`studio-runs/polyglot-calibration-run1/` (RUN-REPORT.md,
+measurements.json). **These are renders and calibrations on
+the in-house bank — no voicebank was trained; the deferred
+neural road has not started, and this addendum claims
+nothing else.**
+
+Phase 1 struck the Anchor calibration set (the Cleopatra 5 +
+the tongue's own schwa seat where the tongue holds one, plus
+one filed line) for every member, in their crew's first
+tongue beyond home — the nine English-home members in
+Japanese, Mugetsu-Gumi in English — judged against the
+program's criteria, sealed before the strike. **All sixteen
+renders PASS the pitch and register criteria** (median
+|cents| 0.6–13.8 against the 25 bar; register medians within
+±7.1 cents against the ±50 bar). The standing changes:
+
+- **BANSHEE — RENDERED — Bleats TTS.** Her first render
+  entire: the Japanese calibration (Quoll, base 62),
+  `members/banshee-ja/vocal.wav`. The WRITTEN-ONLY standing
+  of Addenda II–III is closed by this artifact, marked, not
+  vanished.
+- **LULLABY LUX — RENDERED — Bleats TTS.** Her first true
+  render, owed since Addendum III: the Japanese calibration
+  (Quoll, base 57), `members/lullaby-lux-ja/vocal.wav`.
+- **HARBOR JUNE — RENDERED — Bleats TTS.** His first render
+  entire: the Japanese calibration (Civet, base 48),
+  `members/harbor-june-ja/vocal.wav`.
+- **NOIR — the near-whisper seat struck.** Her Japanese
+  calibration at the quiet seat (Phascogale, base 53, damped
+  pitch path), `members/noir-ja/vocal.wav` — register + path,
+  the bank singing pitched; an approximation of the
+  near-whisper manner, labeled as such, not a whisper
+  synthesis. Her Water settlement (Addendum III) stands.
+- **QVEEN BEE — the register-expansion strike.** Her filed
+  hook line re-struck as written (Road 1 source,
+  `qveen-derived/filed/vocal.wav`) and at two derived seats
+  of her voice-family, by Road 1: **ALTO (−5 semitones)** and
+  **TENOR (−12 semitones)**, `qveen-derived/alto/` and
+  `qveen-derived/tenor/` — derived seats, labeled as such,
+  never independent voices. Plus her Japanese calibration
+  (her English-home set's pair) and the **PILOT SWITCH
+  TRACK** (`pilot/pilot-switch-track.wav`): one continuous
+  performance switching EN/JA at bar boundaries and once
+  mid-line, from filed material only; no register step at
+  any seam; the seam tiling parts only by the duration
+  model's measured shortfall, printed seam by seam in the
+  run report.
+- The remaining members' calibrations stand in the matrix:
+  Sol Rey, Ari Sparkz, Sage Archer, Lady Lilith in Japanese;
+  Kurogane, Yami, Shion in English.
+
+### THE RENDER MATRIX (member × tongue) — the polyglot record, started
+
+Tongues: EN English · ES Spanish · JA Japanese · LA Latin ·
+AR Arabic · KO Korean · EL Greek · HE Hebrew · FR French ·
+RU Russian · ZH Mandarin · DE German.
+Cells: **R1** RENDERED under this program (run named in the
+run report) · **RP** RENDERED — PRIOR, of record before this
+program · **DS** DERIVED SEAT (register workstream) ·
+**RO** ROAD OPEN — NOT YET STRUCK · **NS** NOT-SEATED — no
+in-house road for the tongue today (program Sections III,
+VI: no bank, no seat table; the pieced road is proven for KO
+only, hence KO = RO for every member).
+
+| Member | EN | ES | JA | LA | AR | KO | EL | HE | FR | RU | ZH | DE |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sol Rey | RP | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Ari Sparkz | RP | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Sage Archer | RP | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Noir | RP | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Lullaby Lux | RO | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Harbor June | RO | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Qveen Bee | RP+R1 | NS | RP+R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Qveen Bee — ALTO (derived) | DS | NS | NS | NS | NS | NS | NS | NS | NS | NS | NS | NS |
+| Qveen Bee — TENOR (derived) | DS | NS | NS | NS | NS | NS | NS | NS | NS | NS | NS | NS |
+| Lady Lilith | RP | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Banshee | RO | NS | R1 | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Kurogane | R1 | NS | RP | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Yami | R1 | NS | RP | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+| Shion | R1 | NS | RP | NS | NS | RO | NS | NS | NS | NS | NS | NS |
+
+Qasparr, the featuring voice, holds no crew seat and no
+matrix row (program Section II); his standings in Addenda
+I–III are untouched. D-BLOK's conditional line is untouched.
+The machine registry (`signatures.json`) is untouched — the
+matrix is a register, not a signature field.

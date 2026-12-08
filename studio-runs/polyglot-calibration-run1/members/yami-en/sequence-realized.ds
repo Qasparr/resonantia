@@ -1,0 +1,28 @@
+[
+  {
+    "offset": 0.0,
+    "text": "aa uw eh ao iy ax",
+    "lang": "en",
+    "speaker": "Civet",
+    "ph_seq": "en/aa en/uw en/eh en/ao en/iy en/ax",
+    "ph_dur": "1.0101 1.0101 1.0101 1.0101 1.0101 1.0101",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "1 1 1 1 1 1",
+    "note_seq": "G3 G3 G3 G3 G3 G3",
+    "note_dur": "1.2000 1.2000 1.2000 1.2000 1.2000 1.2000",
+    "note_slur": "0 1 1 1 1 1"
+  },
+  {
+    "offset": 8.6,
+    "text": "Brightmoor ratchets — ratchet and righteous, ayy!",
+    "lang": "en",
+    "speaker": "Civet",
+    "ph_seq": "en/b en/r en/ay en/t en/m en/ao en/r en/r en/ae en/ch en/ax en/t en/s en/r en/ae en/ch en/ax en/t en/ae en/n en/d en/r en/ay en/ch en/ax en/s en/ey",
+    "ph_dur": "0.0320 0.0320 0.0320 0.0320 0.0426 0.0426 0.0426 0.1230 0.1230 0.0320 0.0320 0.0320 0.0320 0.0639 0.0639 0.0820 0.0820 0.0820 0.0426 0.0426 0.0426 0.0639 0.0639 0.0820 0.0820 0.0820 0.4919",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "4 3 2 4 2 3 3 2 3 1",
+    "note_seq": "A#3 G3 G3 G3 G3 G3 G3 G3 A3 F3",
+    "note_dur": "0.1456 0.1456 0.2913 0.1456 0.1456 0.2913 0.1456 0.1456 0.2913 0.5825",
+    "note_slur": "0 1 1 1 1 1 1 1 1 1"
+  }
+]

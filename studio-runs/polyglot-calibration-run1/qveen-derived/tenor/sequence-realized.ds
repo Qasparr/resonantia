@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "Brightmoor ratchets — ratchet and righteous, ayy!",
+    "lang": "en",
+    "speaker": "Quoll",
+    "ph_seq": "en/b en/r en/ay en/t en/m en/ao en/r en/r en/ae en/ch en/ax en/t en/s en/r en/ae en/ch en/ax en/t en/ae en/n en/d en/r en/ay en/ch en/ax en/s en/ey",
+    "ph_dur": "0.0318 0.0318 0.0318 0.0318 0.0424 0.0424 0.0424 0.1222 0.1222 0.0318 0.0318 0.0318 0.0318 0.0636 0.0636 0.0815 0.0815 0.0815 0.0424 0.0424 0.0424 0.0636 0.0636 0.0815 0.0815 0.0815 0.4890",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "4 3 2 4 2 3 3 2 3 1",
+    "note_seq": "G#3 D#4 C4 G#3 C4 A#3 G#3 G3 G#3 G#3",
+    "note_dur": "0.1456 0.1456 0.2913 0.1456 0.1456 0.2913 0.1456 0.1456 0.2913 0.5825",
+    "note_slur": "0 1 1 1 1 1 1 1 1 1"
+  }
+]

@@ -1,0 +1,31 @@
+X:1
+T:SWITCH SHEET — Qveen Bee pilot switch track (filed material only)
+C:Span labels are the score: a switch is written, never improvised
+M:4/4
+L:1/16
+K:C
+"^[EN]" ^G1 ^d1 c2 ^G1 c1 ^A2 ^G1 G1 ^G2 ^G4|
+"^[JA]" A2 c2 B2 e2 c2|
+"^[EN]" ^G1 ^d1 c2 ^G1 c1 ^A2 ^G1 G1 ^G2 ^G4|
+"^[JA]" G2 A2 B2 c2 B2|
+"^[EN]" ^G1 ^d1 c2 ^G1 c1 "^[JA]" A2 c2 B2 e2 c2|
+w: Bright- moor ra- tchets ra- tchet a ki no u ta
+%
+% THE PILOT SWITCH TRACK — one continuous performance, one voice
+% (Qveen Bee, Quoll, her filed pitch path), spans labeled:
+%   span 1 [EN] the filed hook line 1, as written (tune X:4 of
+%          the calibration sheet)
+%   span 2 [JA] the sworn line 1, as filed (69 72 71 74 72)
+%   span 3 [EN] the filed hook line 1 again — bar-boundary
+%          alternation A/B/A
+%   span 4 [JA] the sworn line 2, as filed (67 69 71 72 71)
+%   span 5 [EN>JA] THE MID-LINE SWITCH: the hook line's first
+%          five syllables in English, closing on the sworn
+%          line 1 in Japanese — one lyric line, two tongues,
+%          the seam inside the line, written here and nowhere
+%          improvised.
+% Bar spans are separated on the sheet by a written breath of
+% 0.25 s. The mid-line seam is written CONTIGUOUS: the Japanese
+% span begins at the English span's exact end. Filed material
+% only — no placeholder bars; the founder's bars, when they
+% land, drop into this same form.
