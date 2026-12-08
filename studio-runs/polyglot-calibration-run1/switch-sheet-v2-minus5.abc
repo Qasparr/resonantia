@@ -1,0 +1,21 @@
+X:1
+T:SWITCH SHEET v2 (minus5) -- Qveen Bee pilot switch track, transposed -5 semitones
+C:Span labels are the score: a switch is written, never improvised
+C:Corrective re-strike of the v1 switch sheet at the founder's ear verdict (2026-12-08): same spans, same switch points, placement lowered 5 semitones
+M:4/4
+L:1/16
+K:C
+"^[EN]" ^D1 ^A1 G2 ^D1 G1 F2 ^D1 D1 ^D2 ^D4|
+"^[JA]" E2 G2 ^F2 A2 G2|
+"^[EN]" ^D1 ^A1 G2 ^D1 G1 F2 ^D1 D1 ^D2 ^D4|
+"^[JA]" D2 E2 ^F2 G2 ^F2|
+"^[EN]" ^D1 ^A1 G2 ^D1 G1 "^[JA]" E2 G2 ^F2 A2 G2|
+w: Bright- moor ra- tchets ra- tchet a ki no u ta
+%
+% PILOT SWITCH TRACK v2 (minus5) -- one continuous performance,
+% one voice (Qveen Bee, Quoll, her filed pitch path), the v1
+% switch sheet transposed -5 semitones entire: span 1 [EN]
+% hook line 1 - span 2 [JA] sworn line 1 - span 3 [EN] hook
+% line 1 - span 4 [JA] sworn line 2 - span 5 [EN>JA] the
+% mid-line switch, contiguous as written. Bar seams carry the
+% written breath of 0.25 s, as v1. Filed material only.

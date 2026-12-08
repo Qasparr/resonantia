@@ -142,12 +142,83 @@ stands printed, marked, not smoothed: the switch is clean in
 every mode the criterion names as failure, and the seam's
 width is the duration model's, measured seam by seam above.
 
+## ADDENDUM — THE FOUNDER'S EAR VERDICT ON THE PILOT, AND THE v2 CORRECTIVE RE-STRIKE
+
+**The ear verdict, verbatim (2026-12-08 15:35 EST):**
+"Sounds like chipmunks kinda high? The file you presented
+but it was definitely sung."
+
+**Disposition.** SUNG is CONFIRMED by the final gate — the
+pilot was sung, and that finding stands above every figure
+in this report. The fault the ear places is the pilot's
+**register placement**: the sealed criteria measured
+accuracy against the sheet, and the sheet's own seat sits
+too high for her presentation — a coordinate the criteria
+did not carry, now carried. Pilot v1 stands as struck,
+**marked, never vanished**; the correction was ordered
+score-first, and it is struck below as v2.
+
+**The v2 strike** (`restrike_pilot_v2.py`; sheets
+`switch-sheet-v2-minus3.abc`, `switch-sheet-v2-minus5.abc`
+— the v1 switch sheet transposed entire, same spans, same
+switch points, same written breaths; in this filesystem
+view abc2midi did not stand on PATH, so the .abc sheets
+stand as the sheet of record without MIDI conversions, the
+wall printed rather than papered over). Every note was
+measured on the run's own roads and judged against the
+same sealed criteria, taken against the transposed written
+line:
+
+| Seat | File | Notes aligned | Median \|cents\| | Register (cents) | Criteria 1–2 |
+|---|---|---|---|---|---|
+| v2 −3 semitones | `pilot-switch-track-v2-minus3.wav` | 37/40 | 13.2 | −2.7 | PASS |
+| v2 −5 semitones (her alto seat) | `pilot-switch-track-v2-minus5.wav` | 38/40 | 10.0 | −2.7 | PASS |
+
+Both assemblies run 14.034 s at 44.1 kHz, v1's tiling
+unchanged. The unaligned coordinate is v1's own, at the
+same seat: note 3 of the hook line, the "tchets" syllable —
+in all three English spans at −3 (confidence 0.156–0.193),
+in two of three at −5 (0.137–0.138; span 1's instance
+aligned at −5). Counted, not forced, as before.
+
+**The seams, per seat (criteria 6–8).** At both seats every
+realized gap exceeds its written gap by exactly the
+departing span's measured duration-model shortfall — no
+seam swallows a phoneme, none doubles one, every span
+starts where the transposed sheet put it (criterion 6
+clean in every failure mode it names; the absolute tiling
+parts by the shortfall exactly as v1's did, the coordinate
+unchanged by transposition):
+
+| Seam | Written | −3 realized | −5 realized | Shortfall (−3 / −5) |
+|---|---|---|---|---|
+| span1-en → span2-ja | 0.25 s | 0.595 s | 0.595 s | 0.345 / 0.345 |
+| span2-ja → span3-en | 0.25 s | 0.625 s | 0.637 s | 0.375 / 0.387 |
+| span3-en → span4-ja | 0.25 s | 0.595 s | 0.595 s | 0.345 / 0.345 |
+| span4-ja → span5a-en | 0.25 s | 0.660 s | 0.649 s | 0.410 / 0.399 |
+| span5a-en → span5b-ja (MID-LINE) | 0.00 s | 0.108 s | 0.108 s | 0.108 / 0.108 |
+
+Register read on both sides of every seam (criterion 7):
+**no register step at either seat** — before/after medians
+stand within +22.3/−0.8 cents of the transposed written
+line across all ten seam-sides, inside the one ±50 bar
+(PASS). The first vowel after every switch seats at its
+own tongue's station, line by line identical to v1's
+manifest (criterion 8: PASS at both seats) — transposition
+moved the pitch; it did not move a station.
+
+**What v2 does not claim.** These figures certify the two
+seats sang where the lowered sheet seated them. Whether
+the seat is now RIGHT — whether the chipmunk coordinate is
+closed — is the founder's ear to name, as it was v1's.
+Both seats stand delivered beside v1 for that judgement.
+
 ## Files
 
-- Sheets: `calibration-sheet.abc`, `switch-sheet.abc` (+ abc2midi conversions)
-- Build: `build_run.py`; resume driver: `resume_run.py`; logs: `build.log`, `resume.log`
-- Measurements: `measurements.json` (per-note, whole)
-- Renders: `members/<member>-<tongue>/` (manifest + vocal.wav + lines), `qveen-derived/{filed,alto,tenor}/`, `pilot/`
+- Sheets: `calibration-sheet.abc`, `switch-sheet.abc` (+ abc2midi conversions); v2: `switch-sheet-v2-minus3.abc`, `switch-sheet-v2-minus5.abc`
+- Build: `build_run.py`; resume driver: `resume_run.py`; logs: `build.log`, `resume.log`; v2 re-strike: `restrike_pilot_v2.py`
+- Measurements: `measurements.json` (per-note, whole); v2: `measurements-v2.json`
+- Renders: `members/<member>-<tongue>/` (manifest + vocal.wav + lines), `qveen-derived/{filed,alto,tenor}/`, `pilot/`; v2 seats: `pilot-v2-minus3/`, `pilot-v2-minus5/`, delivered as `pilot-switch-track-v2-minus3.wav`, `pilot-switch-track-v2-minus5.wav`
 
 The founder's ear is the final gate above every figure in
 this report; nothing here is called good until he names it.

@@ -527,6 +527,40 @@ the four Phase 1 criteria above, taken span by span, **plus**:
   started, and its criteria are sealed when its road exists,
   before its first strike, under the same law as this seal.
 
+### The founder's ear verdict on pilot v1 — and the v2 seats
+
+*The criteria above judge accuracy against the sheet. The
+founder's ear — the final gate this program names above
+every criterion — judges the sheet's seat itself. Its first
+verdict under this program is entered here, in the judging
+section it governs.*
+
+**The verdict, verbatim (2026-12-08 15:35 EST), on the
+pilot switch track v1:** "Sounds like chipmunks kinda
+high? The file you presented but it was definitely sung."
+
+**What it settles and what it orders.** SUNG is confirmed
+by the final gate: the pilot was sung. The placement is
+found too high: v1's written seat, not its singing, is the
+fault — a coordinate criteria 1–8 did not carry, now
+carried by this entry. Pilot v1 stands as struck, marked,
+never vanished. The correction was struck score-first: the
+switch sheet transposed down and re-struck at two seats —
+**−3 semitones** and **−5 semitones** (the −5 at her proven
+alto derived seat) — same spans, same switch points, judged
+by the same sealed criteria against the transposed line.
+Both seats PASS criteria 1–2 (−3: 37/40 aligned, median
+|cents| 13.2, register −2.7; −5: 38/40, median 10.0,
+register −2.7), with criteria 6–8 read per seat in the run
+report's addendum (no swallowed or doubled phoneme; no
+register step at any seam; no station moved). The full
+record: `studio-runs/polyglot-calibration-run1/` —
+RUN-REPORT.md addendum, `measurements-v2.json`,
+`pilot-switch-track-v2-minus3.wav`,
+`pilot-switch-track-v2-minus5.wav`. Which seat is RIGHT is
+the ear's to name next; the criteria certify only that both
+sang where they were seated.
+
 ## XI. Bookkeeping — the render matrix and the registers
 
 The strike's product is a **render matrix (member × tongue)**

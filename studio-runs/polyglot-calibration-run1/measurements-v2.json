@@ -1,0 +1,1115 @@
+{
+ "strike": "pilot switch track v2 -- corrective re-strike at the founder's ear verdict",
+ "verdict_of_record": "Sounds like chipmunks kinda high? The file you presented but it was definitely sung.",
+ "seats": {
+  "minus3": {
+   "notes": 40,
+   "aligned": 37,
+   "aligned_frac": 0.925,
+   "median_abs_cents": 13.2,
+   "median_signed_cents": -2.7,
+   "per_note": [
+    {
+     "line": "span1-en",
+     "note": 0,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.966,
+     "cents": -9.3
+    },
+    {
+     "line": "span1-en",
+     "note": 1,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.971,
+     "cents": 15.3
+    },
+    {
+     "line": "span1-en",
+     "note": 2,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.993,
+     "cents": -2.7
+    },
+    {
+     "line": "span1-en",
+     "note": 3,
+     "midi": 65,
+     "aligned": false,
+     "conf": 0.156
+    },
+    {
+     "line": "span1-en",
+     "note": 4,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.987,
+     "cents": 19.0
+    },
+    {
+     "line": "span1-en",
+     "note": 5,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.926,
+     "cents": -18.7
+    },
+    {
+     "line": "span1-en",
+     "note": 6,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": -7.4
+    },
+    {
+     "line": "span1-en",
+     "note": 7,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": -5.9
+    },
+    {
+     "line": "span1-en",
+     "note": 8,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.891,
+     "cents": -8.3
+    },
+    {
+     "line": "span1-en",
+     "note": 9,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.97,
+     "cents": 19.8
+    },
+    {
+     "line": "span2-ja",
+     "note": 0,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.974,
+     "cents": 20.5
+    },
+    {
+     "line": "span2-ja",
+     "note": 1,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.961,
+     "cents": -15.8
+    },
+    {
+     "line": "span2-ja",
+     "note": 2,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.973,
+     "cents": -8.3
+    },
+    {
+     "line": "span2-ja",
+     "note": 3,
+     "midi": 71,
+     "aligned": true,
+     "conf": 0.99,
+     "cents": 21.8
+    },
+    {
+     "line": "span2-ja",
+     "note": 4,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.984,
+     "cents": -16.9
+    },
+    {
+     "line": "span3-en",
+     "note": 0,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.96,
+     "cents": -12.4
+    },
+    {
+     "line": "span3-en",
+     "note": 1,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.967,
+     "cents": 22.4
+    },
+    {
+     "line": "span3-en",
+     "note": 2,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.994,
+     "cents": -2.6
+    },
+    {
+     "line": "span3-en",
+     "note": 3,
+     "midi": 65,
+     "aligned": false,
+     "conf": 0.193
+    },
+    {
+     "line": "span3-en",
+     "note": 4,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.986,
+     "cents": 19.9
+    },
+    {
+     "line": "span3-en",
+     "note": 5,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": -9.2
+    },
+    {
+     "line": "span3-en",
+     "note": 6,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": -6.6
+    },
+    {
+     "line": "span3-en",
+     "note": 7,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.981,
+     "cents": -6.6
+    },
+    {
+     "line": "span3-en",
+     "note": 8,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.702,
+     "cents": 26.8
+    },
+    {
+     "line": "span3-en",
+     "note": 9,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.964,
+     "cents": 17.8
+    },
+    {
+     "line": "span4-ja",
+     "note": 0,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.974,
+     "cents": 20.0
+    },
+    {
+     "line": "span4-ja",
+     "note": 1,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.951,
+     "cents": -15.2
+    },
+    {
+     "line": "span4-ja",
+     "note": 2,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.981,
+     "cents": -12.8
+    },
+    {
+     "line": "span4-ja",
+     "note": 3,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": -2.8
+    },
+    {
+     "line": "span4-ja",
+     "note": 4,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": 8.6
+    },
+    {
+     "line": "span5a-en",
+     "note": 0,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.907,
+     "cents": -0.6
+    },
+    {
+     "line": "span5a-en",
+     "note": 1,
+     "midi": 72,
+     "aligned": true,
+     "conf": 0.986,
+     "cents": 8.6
+    },
+    {
+     "line": "span5a-en",
+     "note": 2,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.995,
+     "cents": -2.2
+    },
+    {
+     "line": "span5a-en",
+     "note": 3,
+     "midi": 65,
+     "aligned": false,
+     "conf": 0.181
+    },
+    {
+     "line": "span5a-en",
+     "note": 4,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": 13.2
+    },
+    {
+     "line": "span5b-ja",
+     "note": 0,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": 19.6
+    },
+    {
+     "line": "span5b-ja",
+     "note": 1,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.955,
+     "cents": -19.1
+    },
+    {
+     "line": "span5b-ja",
+     "note": 2,
+     "midi": 68,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": -11.5
+    },
+    {
+     "line": "span5b-ja",
+     "note": 3,
+     "midi": 71,
+     "aligned": true,
+     "conf": 0.992,
+     "cents": 25.1
+    },
+    {
+     "line": "span5b-ja",
+     "note": 4,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.981,
+     "cents": -15.5
+    }
+   ],
+   "lines": [
+    {
+     "id": "span1-en",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9853,
+     "offset_s": 0.0
+    },
+    {
+     "id": "span2-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1246,
+     "offset_s": 2.5800970873786406
+    },
+    {
+     "id": "span3-en",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9853,
+     "offset_s": 5.330097087378641
+    },
+    {
+     "id": "span4-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.0898,
+     "offset_s": 7.910194174757281
+    },
+    {
+     "id": "span5a-en",
+     "lang": "en",
+     "asked_s": 0.8738,
+     "rendered_s": 0.7663,
+     "offset_s": 10.660194174757281
+    },
+    {
+     "id": "span5b-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1246,
+     "offset_s": 11.533980582524272
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.4977,
+     "realized_s": 1.2678,
+     "phonemes": 3
+    },
+    "Α": {
+     "asked_s": 1.7618,
+     "realized_s": 1.4978,
+     "phonemes": 9
+    },
+    "Ε": {
+     "asked_s": 1.6602,
+     "realized_s": 1.3959,
+     "phonemes": 3
+    },
+    "Ι": {
+     "asked_s": 0.7488,
+     "realized_s": 0.6339,
+     "phonemes": 3
+    },
+    "Ο": {
+     "asked_s": 0.9985,
+     "realized_s": 0.8429,
+     "phonemes": 4
+    },
+    "Ω": {
+     "asked_s": 0.1509,
+     "realized_s": 0.1279,
+     "phonemes": 3
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   },
+   "_out_dir": "pilot-v2-minus3",
+   "seams": [
+    {
+     "from": "span1-en",
+     "to": "span2-ja",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.5948,
+     "departing_shortfall_s": 0.3448,
+     "excess_over_written_s": 0.3448,
+     "explained_by_shortfall": true,
+     "register_before": 5.8,
+     "register_after": 2.3
+    },
+    {
+     "from": "span2-ja",
+     "to": "span3-en",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.6254,
+     "departing_shortfall_s": 0.3754,
+     "excess_over_written_s": 0.3754,
+     "explained_by_shortfall": true,
+     "register_before": 2.5,
+     "register_after": 5.0
+    },
+    {
+     "from": "span3-en",
+     "to": "span4-ja",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.5948,
+     "departing_shortfall_s": 0.3448,
+     "excess_over_written_s": 0.3448,
+     "explained_by_shortfall": true,
+     "register_before": 22.3,
+     "register_after": 2.4
+    },
+    {
+     "from": "span4-ja",
+     "to": "span5a-en",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.6602,
+     "departing_shortfall_s": 0.4102,
+     "excess_over_written_s": 0.4102,
+     "explained_by_shortfall": true,
+     "register_before": 2.9,
+     "register_after": 4.0
+    },
+    {
+     "from": "span5a-en",
+     "to": "span5b-ja",
+     "written_gap_s": 0.0,
+     "realized_gap_s": 0.1075,
+     "departing_shortfall_s": 0.1075,
+     "excess_over_written_s": 0.1075,
+     "explained_by_shortfall": true,
+     "register_before": 5.5,
+     "register_after": 0.2
+    }
+   ],
+   "criterion6_no_swallow_no_double": true,
+   "criterion7_register_within_bar": true,
+   "criterion8_stations": {
+    "span1-en": {
+     "stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "v1_stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "same_as_v1": true
+    },
+    "span2-ja": {
+     "stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "v1_stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "same_as_v1": true
+    },
+    "span3-en": {
+     "stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "v1_stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "same_as_v1": true
+    },
+    "span4-ja": {
+     "stations": [
+      "VV",
+      "Ε",
+      "Ι",
+      "Ο"
+     ],
+     "v1_stations": [
+      "VV",
+      "Ε",
+      "Ι",
+      "Ο"
+     ],
+     "same_as_v1": true
+    },
+    "span5a-en": {
+     "stations": [
+      "Α",
+      "Ω"
+     ],
+     "v1_stations": [
+      "Α",
+      "Ω"
+     ],
+     "same_as_v1": true
+    },
+    "span5b-ja": {
+     "stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "v1_stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "same_as_v1": true
+    }
+   },
+   "criterion8_pass": true,
+   "delivered_file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-switch-track-v2-minus3.wav",
+   "shift_semitones": -3
+  },
+  "minus5": {
+   "notes": 40,
+   "aligned": 38,
+   "aligned_frac": 0.95,
+   "median_abs_cents": 10.0,
+   "median_signed_cents": -2.7,
+   "per_note": [
+    {
+     "line": "span1-en",
+     "note": 0,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": -8.8
+    },
+    {
+     "line": "span1-en",
+     "note": 1,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": 10.0
+    },
+    {
+     "line": "span1-en",
+     "note": 2,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.994,
+     "cents": -2.7
+    },
+    {
+     "line": "span1-en",
+     "note": 3,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.477,
+     "cents": -44.4
+    },
+    {
+     "line": "span1-en",
+     "note": 4,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": 19.9
+    },
+    {
+     "line": "span1-en",
+     "note": 5,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.953,
+     "cents": 1.2
+    },
+    {
+     "line": "span1-en",
+     "note": 6,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.98,
+     "cents": -12.9
+    },
+    {
+     "line": "span1-en",
+     "note": 7,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.962,
+     "cents": -9.6
+    },
+    {
+     "line": "span1-en",
+     "note": 8,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.963,
+     "cents": -0.4
+    },
+    {
+     "line": "span1-en",
+     "note": 9,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.971,
+     "cents": 20.8
+    },
+    {
+     "line": "span2-ja",
+     "note": 0,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.972,
+     "cents": 20.6
+    },
+    {
+     "line": "span2-ja",
+     "note": 1,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.945,
+     "cents": -18.5
+    },
+    {
+     "line": "span2-ja",
+     "note": 2,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.94,
+     "cents": -5.4
+    },
+    {
+     "line": "span2-ja",
+     "note": 3,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.979,
+     "cents": 21.3
+    },
+    {
+     "line": "span2-ja",
+     "note": 4,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.973,
+     "cents": -14.3
+    },
+    {
+     "line": "span3-en",
+     "note": 0,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.953,
+     "cents": -5.1
+    },
+    {
+     "line": "span3-en",
+     "note": 1,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.957,
+     "cents": 29.9
+    },
+    {
+     "line": "span3-en",
+     "note": 2,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.994,
+     "cents": -3.1
+    },
+    {
+     "line": "span3-en",
+     "note": 3,
+     "midi": 63,
+     "aligned": false,
+     "conf": 0.138
+    },
+    {
+     "line": "span3-en",
+     "note": 4,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.985,
+     "cents": 18.5
+    },
+    {
+     "line": "span3-en",
+     "note": 5,
+     "midi": 65,
+     "aligned": true,
+     "conf": 0.886,
+     "cents": -3.9
+    },
+    {
+     "line": "span3-en",
+     "note": 6,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.982,
+     "cents": -9.3
+    },
+    {
+     "line": "span3-en",
+     "note": 7,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.978,
+     "cents": -6.7
+    },
+    {
+     "line": "span3-en",
+     "note": 8,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.938,
+     "cents": -1.1
+    },
+    {
+     "line": "span3-en",
+     "note": 9,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.969,
+     "cents": 17.9
+    },
+    {
+     "line": "span4-ja",
+     "note": 0,
+     "midi": 62,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": 21.5
+    },
+    {
+     "line": "span4-ja",
+     "note": 1,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.944,
+     "cents": -14.2
+    },
+    {
+     "line": "span4-ja",
+     "note": 2,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.958,
+     "cents": -10.9
+    },
+    {
+     "line": "span4-ja",
+     "note": 3,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.976,
+     "cents": -7.1
+    },
+    {
+     "line": "span4-ja",
+     "note": 4,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.946,
+     "cents": 10.0
+    },
+    {
+     "line": "span5a-en",
+     "note": 0,
+     "midi": 63,
+     "aligned": true,
+     "conf": 0.953,
+     "cents": -6.3
+    },
+    {
+     "line": "span5a-en",
+     "note": 1,
+     "midi": 70,
+     "aligned": true,
+     "conf": 0.98,
+     "cents": 4.8
+    },
+    {
+     "line": "span5a-en",
+     "note": 2,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.994,
+     "cents": -1.5
+    },
+    {
+     "line": "span5a-en",
+     "note": 3,
+     "midi": 63,
+     "aligned": false,
+     "conf": 0.137
+    },
+    {
+     "line": "span5a-en",
+     "note": 4,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.983,
+     "cents": 9.6
+    },
+    {
+     "line": "span5b-ja",
+     "note": 0,
+     "midi": 64,
+     "aligned": true,
+     "conf": 0.969,
+     "cents": 20.3
+    },
+    {
+     "line": "span5b-ja",
+     "note": 1,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.928,
+     "cents": -15.7
+    },
+    {
+     "line": "span5b-ja",
+     "note": 2,
+     "midi": 66,
+     "aligned": true,
+     "conf": 0.963,
+     "cents": -4.9
+    },
+    {
+     "line": "span5b-ja",
+     "note": 3,
+     "midi": 69,
+     "aligned": true,
+     "conf": 0.984,
+     "cents": 20.6
+    },
+    {
+     "line": "span5b-ja",
+     "note": 4,
+     "midi": 67,
+     "aligned": true,
+     "conf": 0.971,
+     "cents": -13.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "span1-en",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9853,
+     "offset_s": 0.0
+    },
+    {
+     "id": "span2-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.113,
+     "offset_s": 2.5800970873786406
+    },
+    {
+     "id": "span3-en",
+     "lang": "en",
+     "asked_s": 2.3301,
+     "rendered_s": 1.9853,
+     "offset_s": 5.330097087378641
+    },
+    {
+     "id": "span4-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.1014,
+     "offset_s": 7.910194174757281
+    },
+    {
+     "id": "span5a-en",
+     "lang": "en",
+     "asked_s": 0.8738,
+     "rendered_s": 0.7663,
+     "offset_s": 10.660194174757281
+    },
+    {
+     "id": "span5b-ja",
+     "lang": "ja",
+     "asked_s": 2.5,
+     "rendered_s": 2.113,
+     "offset_s": 11.533980582524272
+    }
+   ],
+   "nine_totals": {
+    "VV": {
+     "asked_s": 1.4977,
+     "realized_s": 1.2655,
+     "phonemes": 3
+    },
+    "Α": {
+     "asked_s": 1.7618,
+     "realized_s": 1.4909,
+     "phonemes": 9
+    },
+    "Ε": {
+     "asked_s": 1.6602,
+     "realized_s": 1.3983,
+     "phonemes": 3
+    },
+    "Ι": {
+     "asked_s": 0.7488,
+     "realized_s": 0.6327,
+     "phonemes": 3
+    },
+    "Ο": {
+     "asked_s": 0.9985,
+     "realized_s": 0.8429,
+     "phonemes": 4
+    },
+    "Ω": {
+     "asked_s": 0.1509,
+     "realized_s": 0.1279,
+     "phonemes": 3
+    }
+   },
+   "walls": [],
+   "judgement": {
+    "pitch_pass": true,
+    "register_pass": true
+   },
+   "_out_dir": "pilot-v2-minus5",
+   "seams": [
+    {
+     "from": "span1-en",
+     "to": "span2-ja",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.5948,
+     "departing_shortfall_s": 0.3448,
+     "excess_over_written_s": 0.3448,
+     "explained_by_shortfall": true,
+     "register_before": 10.2,
+     "register_after": 1.1
+    },
+    {
+     "from": "span2-ja",
+     "to": "span3-en",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.637,
+     "departing_shortfall_s": 0.387,
+     "excess_over_written_s": 0.387,
+     "explained_by_shortfall": true,
+     "register_before": 3.5,
+     "register_after": 12.4
+    },
+    {
+     "from": "span3-en",
+     "to": "span4-ja",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.5948,
+     "departing_shortfall_s": 0.3448,
+     "excess_over_written_s": 0.3448,
+     "explained_by_shortfall": true,
+     "register_before": 8.4,
+     "register_after": 3.7
+    },
+    {
+     "from": "span4-ja",
+     "to": "span5a-en",
+     "written_gap_s": 0.25,
+     "realized_gap_s": 0.6486,
+     "departing_shortfall_s": 0.3986,
+     "excess_over_written_s": 0.3986,
+     "explained_by_shortfall": true,
+     "register_before": 1.5,
+     "register_after": -0.8
+    },
+    {
+     "from": "span5a-en",
+     "to": "span5b-ja",
+     "written_gap_s": 0.0,
+     "realized_gap_s": 0.1075,
+     "departing_shortfall_s": 0.1075,
+     "excess_over_written_s": 0.1075,
+     "explained_by_shortfall": true,
+     "register_before": 4.0,
+     "register_after": 2.3
+    }
+   ],
+   "criterion6_no_swallow_no_double": true,
+   "criterion7_register_within_bar": true,
+   "criterion8_stations": {
+    "span1-en": {
+     "stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "v1_stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "same_as_v1": true
+    },
+    "span2-ja": {
+     "stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "v1_stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "same_as_v1": true
+    },
+    "span3-en": {
+     "stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "v1_stations": [
+      "Α",
+      "Ε",
+      "Ω"
+     ],
+     "same_as_v1": true
+    },
+    "span4-ja": {
+     "stations": [
+      "VV",
+      "Ε",
+      "Ι",
+      "Ο"
+     ],
+     "v1_stations": [
+      "VV",
+      "Ε",
+      "Ι",
+      "Ο"
+     ],
+     "same_as_v1": true
+    },
+    "span5a-en": {
+     "stations": [
+      "Α",
+      "Ω"
+     ],
+     "v1_stations": [
+      "Α",
+      "Ω"
+     ],
+     "same_as_v1": true
+    },
+    "span5b-ja": {
+     "stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "v1_stations": [
+      "VV",
+      "Α",
+      "Ι",
+      "Ο"
+     ],
+     "same_as_v1": true
+    }
+   },
+   "criterion8_pass": true,
+   "delivered_file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-switch-track-v2-minus5.wav",
+   "shift_semitones": -5
+  }
+ }
+}

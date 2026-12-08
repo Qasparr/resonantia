@@ -522,7 +522,23 @@ renders PASS the pitch and register criteria** (median
   mid-line, from filed material only; no register step at
   any seam; the seam tiling parts only by the duration
   model's measured shortfall, printed seam by seam in the
-  run report.
+  run report. **The founder's ear verdict on the pilot
+  (2026-12-08 15:35 EST), verbatim: "Sounds like chipmunks
+  kinda high? The file you presented but it was definitely
+  sung."** — SUNG confirmed by the final gate; the pilot's
+  written placement found too high. Pilot v1 stands as
+  struck, marked, never vanished. The corrective re-strike
+  (score-first, the switch sheet transposed entire) stands
+  beside it at two seats, both passing the program's sealed
+  criteria: **PILOT v2 −3** (`pilot-switch-track-v2-minus3.wav`;
+  37/40 aligned, median |cents| 13.2, register −2.7) and
+  **PILOT v2 −5, at her alto seat**
+  (`pilot-switch-track-v2-minus5.wav`; 38/40 aligned,
+  median |cents| 10.0, register −2.7) — placement variants
+  of the one pilot, entered as such, not new voices; no
+  register step at any seam and no station moved at either
+  seat (run report addendum; `measurements-v2.json`).
+  Which seat is right is the founder's ear to name.
 - The remaining members' calibrations stand in the matrix:
   Sol Rey, Ari Sparkz, Sage Archer, Lady Lilith in Japanese;
   Kurogane, Yami, Shion in English.

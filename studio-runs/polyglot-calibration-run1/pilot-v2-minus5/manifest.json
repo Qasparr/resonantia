@@ -1,0 +1,438 @@
+{
+  "title": "PILOT SWITCH TRACK v2 (minus5) -- Qveen Bee -- EN/JA -- filed material only -- placement -5 semitones -- Bleats TTS",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "span1-en",
+      "text": "Brightmoor ratchets — ratchet and righteous, ayy!",
+      "lang": "en",
+      "speaker": "Quoll",
+      "offset_s": 0.0,
+      "morae": 10,
+      "phonemes": 27,
+      "notes": 10,
+      "asked_s": 2.3301,
+      "rendered_s": 1.9853,
+      "frames": 171,
+      "seats": {
+        "Α": {
+          "asked_s": 0.1132,
+          "realized_s": 0.0954,
+          "phonemes": 2
+        },
+        "Ε": {
+          "asked_s": 0.5805,
+          "realized_s": 0.489,
+          "phonemes": 1
+        },
+        "Ω": {
+          "asked_s": 0.0503,
+          "realized_s": 0.0424,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/span1-en.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/lines/span1-en.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 87552,
+        "duration_s": 1.9853,
+        "peak": 0.1768,
+        "peak_dbfs": -15.05,
+        "rms": 0.0368,
+        "rms_dbfs": -28.69
+      }
+    },
+    {
+      "id": "span2-ja",
+      "text": "あきのうた",
+      "lang": "ja",
+      "speaker": "Quoll",
+      "offset_s": 2.5800970873786406,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.5,
+      "rendered_s": 2.113,
+      "frames": 182,
+      "seats": {
+        "VV": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4226,
+          "phonemes": 1
+        },
+        "Α": {
+          "asked_s": 0.7488,
+          "realized_s": 0.6339,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2113,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2113,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/span2-ja.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/lines/span2-ja.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 93184,
+        "duration_s": 2.113,
+        "peak": 0.1805,
+        "peak_dbfs": -14.87,
+        "rms": 0.0484,
+        "rms_dbfs": -26.3
+      }
+    },
+    {
+      "id": "span3-en",
+      "text": "Brightmoor ratchets — ratchet and righteous, ayy!",
+      "lang": "en",
+      "speaker": "Quoll",
+      "offset_s": 5.330097087378641,
+      "morae": 10,
+      "phonemes": 27,
+      "notes": 10,
+      "asked_s": 2.3301,
+      "rendered_s": 1.9853,
+      "frames": 171,
+      "seats": {
+        "Α": {
+          "asked_s": 0.1132,
+          "realized_s": 0.0954,
+          "phonemes": 2
+        },
+        "Ε": {
+          "asked_s": 0.5805,
+          "realized_s": 0.489,
+          "phonemes": 1
+        },
+        "Ω": {
+          "asked_s": 0.0503,
+          "realized_s": 0.0424,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/span3-en.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/lines/span3-en.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 87552,
+        "duration_s": 1.9853,
+        "peak": 0.1614,
+        "peak_dbfs": -15.84,
+        "rms": 0.0338,
+        "rms_dbfs": -29.42
+      }
+    },
+    {
+      "id": "span4-ja",
+      "text": "うみのこえ",
+      "lang": "ja",
+      "speaker": "Quoll",
+      "offset_s": 7.910194174757281,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.5,
+      "rendered_s": 2.1014,
+      "frames": 181,
+      "seats": {
+        "VV": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4203,
+          "phonemes": 1
+        },
+        "Ε": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4203,
+          "phonemes": 1
+        },
+        "Ι": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2101,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4203,
+          "phonemes": 2
+        }
+      },
+      "file": "lines/span4-ja.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/lines/span4-ja.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 92672,
+        "duration_s": 2.1014,
+        "peak": 0.1722,
+        "peak_dbfs": -15.28,
+        "rms": 0.0447,
+        "rms_dbfs": -26.98
+      }
+    },
+    {
+      "id": "span5a-en",
+      "text": "Brightmoor ratchets — ratchet and righteous, ayy!",
+      "lang": "en",
+      "speaker": "Quoll",
+      "offset_s": 10.660194174757281,
+      "morae": 5,
+      "phonemes": 15,
+      "notes": 5,
+      "asked_s": 0.8738,
+      "rendered_s": 0.7663,
+      "frames": 66,
+      "seats": {
+        "Α": {
+          "asked_s": 0.0377,
+          "realized_s": 0.0323,
+          "phonemes": 1
+        },
+        "Ω": {
+          "asked_s": 0.0503,
+          "realized_s": 0.0431,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/span5a-en.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/lines/span5a-en.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 33792,
+        "duration_s": 0.7663,
+        "peak": 0.1663,
+        "peak_dbfs": -15.58,
+        "rms": 0.0423,
+        "rms_dbfs": -27.47
+      }
+    },
+    {
+      "id": "span5b-ja",
+      "text": "あきのうた",
+      "lang": "ja",
+      "speaker": "Quoll",
+      "offset_s": 11.533980582524272,
+      "morae": 5,
+      "phonemes": 8,
+      "notes": 5,
+      "asked_s": 2.5,
+      "rendered_s": 2.113,
+      "frames": 182,
+      "seats": {
+        "VV": {
+          "asked_s": 0.4992,
+          "realized_s": 0.4226,
+          "phonemes": 1
+        },
+        "Α": {
+          "asked_s": 0.7488,
+          "realized_s": 0.6339,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2113,
+          "phonemes": 1
+        },
+        "Ο": {
+          "asked_s": 0.2496,
+          "realized_s": 0.2113,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/span5b-ja.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/lines/span5b-ja.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 93184,
+        "duration_s": 2.113,
+        "peak": 0.1786,
+        "peak_dbfs": -14.96,
+        "rms": 0.0505,
+        "rms_dbfs": -25.94
+      }
+    }
+  ],
+  "assembly": {
+    "file": "pilot-switch-track-v2-minus5.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/polyglot-calibration-run1/pilot-v2-minus5/pilot-switch-track-v2-minus5.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 618899,
+      "duration_s": 14.034,
+      "peak": 0.1805,
+      "peak_dbfs": -14.87,
+      "rms": 0.0386,
+      "rms_dbfs": -28.28
+    }
+  },
+  "nine": {
+    "stations": {
+      "Α": 9,
+      "Ω": 3,
+      "Ε": 3,
+      "Ι": 3,
+      "Ο": 4,
+      "VV": 3
+    },
+    "dispositions": {
+      "PASS_NATIVE": 53,
+      "HALF_SEATED_ONSET": 7,
+      "SEATED": 18,
+      "UNSEATED": 15
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 1.4977,
+      "realized_s": 1.2655,
+      "phonemes": 3
+    },
+    "Α": {
+      "asked_s": 1.7618,
+      "realized_s": 1.4909,
+      "phonemes": 9
+    },
+    "Ε": {
+      "asked_s": 1.6602,
+      "realized_s": 1.3983,
+      "phonemes": 3
+    },
+    "Ι": {
+      "asked_s": 0.7488,
+      "realized_s": 0.6327,
+      "phonemes": 3
+    },
+    "Ο": {
+      "asked_s": 0.9985,
+      "realized_s": 0.8429,
+      "phonemes": 4
+    },
+    "Ω": {
+      "asked_s": 0.1509,
+      "realized_s": 0.1279,
+      "phonemes": 3
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "span1-en": {},
+      "span2-ja": {},
+      "span3-en": {},
+      "span4-ja": {},
+      "span5a-en": {},
+      "span5b-ja": {}
+    }
+  },
+  "walls": [],
+  "bridge_wall_seconds": 266.36,
+  "wall_seconds": 275.09,
+  "pitch_path": {
+    "engaged": true,
+    "params": {
+      "vibrato_depth_cents": 35,
+      "vibrato_rate_hz": 5.5,
+      "scoop_cents": 70,
+      "overshoot_frac": 0.06
+    },
+    "per_line": {
+      "span1-en": {
+        "frames": 171,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 8,
+        "overshoots": 8,
+        "vibrato_spans": 1,
+        "scoops": 1
+      },
+      "span2-ja": {
+        "frames": 182,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 3,
+        "overshoots": 4,
+        "vibrato_spans": 5,
+        "scoops": 1
+      },
+      "span3-en": {
+        "frames": 171,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 8,
+        "overshoots": 8,
+        "vibrato_spans": 1,
+        "scoops": 1
+      },
+      "span4-ja": {
+        "frames": 181,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 3,
+        "overshoots": 4,
+        "vibrato_spans": 5,
+        "scoops": 1
+      },
+      "span5a-en": {
+        "frames": 66,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 4,
+        "overshoots": 4,
+        "vibrato_spans": 0,
+        "scoops": 1
+      },
+      "span5b-ja": {
+        "frames": 182,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 3,
+        "overshoots": 4,
+        "vibrato_spans": 5,
+        "scoops": 1
+      }
+    },
+    "f0_files": {
+      "span1-en": {
+        "staircase": "f0/span1-en.staircase.npy",
+        "emitted": "f0/span1-en.f0.npy"
+      },
+      "span2-ja": {
+        "staircase": "f0/span2-ja.staircase.npy",
+        "emitted": "f0/span2-ja.f0.npy"
+      },
+      "span3-en": {
+        "staircase": "f0/span3-en.staircase.npy",
+        "emitted": "f0/span3-en.f0.npy"
+      },
+      "span4-ja": {
+        "staircase": "f0/span4-ja.staircase.npy",
+        "emitted": "f0/span4-ja.f0.npy"
+      },
+      "span5a-en": {
+        "staircase": "f0/span5a-en.staircase.npy",
+        "emitted": "f0/span5a-en.f0.npy"
+      },
+      "span5b-ja": {
+        "staircase": "f0/span5b-ja.staircase.npy",
+        "emitted": "f0/span5b-ja.f0.npy"
+      }
+    }
+  }
+}
