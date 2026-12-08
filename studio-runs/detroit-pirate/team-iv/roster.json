@@ -1,0 +1,603 @@
+{
+  "team": "TEAM IV — seated from the Cleopatra dial, posted to A DETROIT PIRATE",
+  "seed_string": "A DETROIT PIRATE — TEAM IV — 27 SEATS — 2026-12-08",
+  "seed_int": 1888032424845327610,
+  "method": "random.Random(seed_int); per seat in roster order: sense, gender, lettering (4 axes), taro, gmega, register tongue, register style",
+  "run": 1,
+  "roster": [
+    {
+      "designation": "IV-01",
+      "station": "THE HEART",
+      "dial_group": "Heart",
+      "derivation": "LETTERED (the centre cluster)",
+      "cube_address": [
+        0,
+        0,
+        0
+      ],
+      "cube_class": "CENTRE",
+      "workstream": "TRACK SEAT · PRODUCTION GATE — holds the spec of record (133 BPM · 93 bars)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ESTJ",
+        "taro": "XVI · The Tower",
+        "gmega_hz": 22,
+        "register_tongue": "III",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "IV-02",
+      "station": "VOWEL A",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        1,
+        0,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "VOCAL PRODUCTION — Qasparr lead seat (the imagined voice of record)",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "M",
+        "lettering": "ESFJ",
+        "taro": "XXI · The World",
+        "gmega_hz": 22,
+        "register_tongue": "VII",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-03",
+      "station": "VOWEL E",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        -1,
+        0,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "VOCAL PRODUCTION — Qveen Bee feature seat",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "IX · The Hermit",
+        "gmega_hz": 13,
+        "register_tongue": "III",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-04",
+      "station": "VOWEL I",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        1,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "VOCAL PRODUCTION — Sage Archer feature seat",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "II · The High Priestess",
+        "gmega_hz": 31,
+        "register_tongue": "XI",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "IV-05",
+      "station": "VOWEL O",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        -1,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "VOCAL PRODUCTION — whisper choir I: the Latin motto chant (intro / outro)",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "M",
+        "lettering": "ENFP",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 31,
+        "register_tongue": "VI",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "IV-06",
+      "station": "VOWEL V (U)",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        0,
+        1
+      ],
+      "cube_class": "FACE",
+      "workstream": "VOCAL PRODUCTION — whisper choir II: the Black's pronunciation whispers",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "XII · The Hanged Man",
+        "gmega_hz": 31,
+        "register_tongue": "V",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "IV-07",
+      "station": "CARDINAL N",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARRANGEMENT — Grand Piano & keys",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "M",
+        "lettering": "ENFJ",
+        "taro": "XV · The Devil",
+        "gmega_hz": 31,
+        "register_tongue": "IX",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-08",
+      "station": "CARDINAL E",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARRANGEMENT — Violin & Harp (the strings)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "XII · The Hanged Man",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-09",
+      "station": "CARDINAL S",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        -1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARRANGEMENT — Rhythm: kick drums, high hats, toms, electric bass",
+      "traits": {
+        "sense": "VISVS",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "VII · The Chariot",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "IV-10",
+      "station": "CARDINAL W",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        -1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARRANGEMENT — 808 synthesizer, full orchestra & the 27-voice choir",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "INTP",
+        "taro": "XI · Justice",
+        "gmega_hz": 13,
+        "register_tongue": "IV",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-11",
+      "station": "CROSS-HAIR NE",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "INFP",
+        "taro": "X · Wheel of Fortune",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "IV-12",
+      "station": "CROSS-HAIR SE",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "M",
+        "lettering": "INTJ",
+        "taro": "XIII · Death",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-13",
+      "station": "CROSS-HAIR SW",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        -1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "ESFP",
+        "taro": "XVI · The Tower",
+        "gmega_hz": 13,
+        "register_tongue": "V",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "IV-14",
+      "station": "CROSS-HAIR NW",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        -1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ESTP",
+        "taro": "III · The Empress",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "IV-15",
+      "station": "I · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — American English",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "M",
+        "lettering": "INTP",
+        "taro": "IX · The Hermit",
+        "gmega_hz": 22,
+        "register_tongue": "VI",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-16",
+      "station": "II · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        -1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — American English",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "II · The High Priestess",
+        "gmega_hz": 22,
+        "register_tongue": "II",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "IV-17",
+      "station": "III · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — American English",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "F",
+        "lettering": "INTJ",
+        "taro": "0 · The Fool",
+        "gmega_hz": 31,
+        "register_tongue": "IX",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "IV-18",
+      "station": "IV · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        -1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — Pig Latin",
+      "traits": {
+        "sense": "VISVS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "III · The Empress",
+        "gmega_hz": 22,
+        "register_tongue": "VII",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "IV-19",
+      "station": "V · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        0,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — Pig Latin",
+      "traits": {
+        "sense": "VISVS",
+        "gender_run1": "M",
+        "lettering": "ENFJ",
+        "taro": "XIII · Death",
+        "gmega_hz": 13,
+        "register_tongue": "V",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "IV-20",
+      "station": "VI · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        0,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — French",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "F",
+        "lettering": "ESFJ",
+        "taro": "XXI · The World",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "IV-21",
+      "station": "VII · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        0,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — French",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "M",
+        "lettering": "ESFP",
+        "taro": "XI · Justice",
+        "gmega_hz": 31,
+        "register_tongue": "XI",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "IV-22",
+      "station": "VIII · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        0,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — Brightmoor Slang",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "F",
+        "lettering": "INTP",
+        "taro": "XII · The Hanged Man",
+        "gmega_hz": 13,
+        "register_tongue": "III",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "IV-23",
+      "station": "IX · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        1,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LYRIC DESK — Brightmoor Slang",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "INTP",
+        "taro": "I · The Magician",
+        "gmega_hz": 31,
+        "register_tongue": "II",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "IV-24",
+      "station": "X · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        1,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "GEMATRIA WEIGHING BENCH",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "M",
+        "lettering": "ESFP",
+        "taro": "XVI · The Tower",
+        "gmega_hz": 31,
+        "register_tongue": "IX",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "IV-25",
+      "station": "XI · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        -1,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "GEMATRIA WEIGHING BENCH",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "F",
+        "lettering": "ESTP",
+        "taro": "II · The High Priestess",
+        "gmega_hz": 31,
+        "register_tongue": "III",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "IV-26",
+      "station": "USE I",
+      "dial_group": "Uses",
+      "derivation": "SCROLL (the dial's law: 2 uses)",
+      "cube_address": [
+        0,
+        -1,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "SCORE / SHEET DESK — the sheet of record, score-first",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "M",
+        "lettering": "ISTJ",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 31,
+        "register_tongue": "X",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "IV-27",
+      "station": "USE II",
+      "dial_group": "Uses",
+      "derivation": "SCROLL (the dial's law: 2 uses)",
+      "cube_address": [
+        0,
+        0,
+        -1
+      ],
+      "cube_class": "FACE",
+      "workstream": "MIX / MASTER DESK — the finished record read back",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "M",
+        "lettering": "INFP",
+        "taro": "XX · Judgement",
+        "gmega_hz": 22,
+        "register_tongue": "VII",
+        "register_style": "UART stream"
+      }
+    }
+  ]
+}
