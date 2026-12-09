@@ -472,6 +472,64 @@ here is called good; the founder's ear is the final gate.**
 
 ---
 
+## THE GEMINI RENDER — MASTERED SHIP (founder's order, 2026-12-08 21:18 EST)
+
+Beside the house strikes stands a ship of another birth, seated
+here by the founder's own order. The founder hand-fed the house
+lyric sheet to Gemini; Gemini rendered the track (its own title
+on the file: *mais la dame revient* — "but the lady returns");
+the founder played it to the desk by voice note and ruled on it.
+**Founder's ear verdict, byte-exact: "It does in quality just
+not the flow."** His first word on it ("don't announce it now,"
+21:15 EST) was superseded by his own interruption at 21:18 EST:
+"But master tag and announce it and put it up on the shop."
+PROVENANCE LAW: everywhere this ship is printed — tags, listing,
+announcement, this report — it is **THE GEMINI RENDER, selected
+by the founder, mastered by the house**. It is never dressed as
+a house render; Strike 1 and Strike 2 stand untouched beside it.
+
+**MASTERING — level, ceiling and codec only.** The performance
+was not altered: no re-render, no flow surgery — the founder
+bought the flow as-is. The desk's chain, printed whole:
+
+| seat | measure |
+|---|---|
+| Source as received (`mais_la_dame_revient_21_0j3f.mp3`) | 169.48 s · stereo 44.1 kHz · ~194 kbps VBR · −12.44 LUFS |
+| Source decoded to WAV | −12.44 LUFS · +0.24 dBTP · LRA 11.00 |
+| Linear gain applied | −1.56 dB — no limiter, no dynamics |
+| Mastered WAV | −14.00 LUFS · −1.32 dBTP · LRA 10.90 |
+| Mastered MP3 (ffmpeg libmp3lame, CBR, joint stereo OFF) | stream bit rate exactly 320,000 bps · 169.48 s |
+| Mastered MP3 decoded | −14.00 LUFS · −1.11 dBTP |
+| Frame census of the mastered MP3 | **LR 6,490 frames · MS 0** — true stereo preserved |
+
+House law met on every seat: −14.0 LUFS integrated · true peak
+≤ −1.0 dBTP · exactly 320,000 bps · true stereo.
+
+**TAGS (ID3v2.4, read back cold and verified; tagger:
+`tag_gemini_render.py`, proof at `gemini-render-tag-report.json`):**
+TIT2 "A Detroit Pirate [Booty Twerk Mix]" · TPE1 "Qasparr feat.
+Qveen Bee & Sage Archer" · TCON "Detroit Bounce" · TDRC 2026 ·
+USLT byte-identical to LYRIC-SHEET.md entire (the house
+practice) · COMM carrying the provenance line ("Rendered by
+Gemini at the founder's hand · Mastered to house law by the
+desk · 2026-12-08"), the founder's verdict, the master measures,
+the -ARRMOOR seat and the SP-ARR-001 v1.2 invocation lines. No
+APIC: no album art exists for this track and none was invented.
+
+**SEAL — the Gemini Render ship:**
+
+| file | SHA-256 |
+|---|---|
+| detroit-pirate-gemini-render-mastered.mp3 (tagged, as shipped) | 76ebcba07c700f36496a76250a32f659e6bc06ef762ec26a84ad3197fe922fb4 |
+
+**DISPOSITION:** listed on the shop at $2.50 under the founder's
+own pitch line, announced on the profile — both by his 21:18
+order, both carrying the provenance on their faces. The house
+strikes' gates are unchanged: neither house version is called
+*the* version, and this ship does not take their seat.
+
+---
+
 Colophon: struck by the desk with Team IV seated, under the
 founder's orders of 2026-12-08 (17:35 commission; 17:42
 staffing; 17:43 method; 17:44 framework; 17:51 the Trinity;
