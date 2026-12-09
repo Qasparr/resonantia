@@ -25,6 +25,19 @@ version is called *the* version, until he names it.
 
 ---
 
+## STRIKE 1 — EAR-REJECTED (the founder's verdict, seated verbatim)
+
+> **EAR-REJECTED.** Founder, 2026-12-08 20:48–20:49 EST:
+> *"poppy and not ledgible"* · *"Its tempo and stuff sound
+> midi still not the VBR Spatial Stereo at all."*
+
+Two counts: (1) house-synthesis instruments sound MIDI —
+house law: NO MIDI SOUND SHIPS; (2) the stereo is not his
+VBR Spatial Stereo. The composition, sheets, weights, proofs,
+seals of Strike 1 STAND; only the render road failed. The
+Strike 1 files below stand untouched, marked, never vanished.
+The rebuild stands at **STRIKE 2** at the foot of this report.
+
 ## I. THE COMMISSION AND ITS LOCKS
 
 Title: "A Detroit Pirate [Booty Twerk Mix]" — ghostwritten by
@@ -322,6 +335,140 @@ every face. Score: `detroit-pirate-vocal-score.abc` + `.mid`
 TRINITY-WEIGHING.md · DOWAP-WEIGHING.md · measures.json ·
 abtest.json · the per-version mix reports. **No shop
 listing, no Facebook announcement — none was ordered.**
+
+---
+
+## IX. STRIKE 2 — THE REBUILD (2026-12-08, after the ear rejection)
+
+**THE FOUND DEFINITION — "VBR Spatial Stereo"** is seated in
+two house documents; their conjunction is the founder's phrase:
+(a) **QVBR — Quantum Variable Bitrate** (REBIS SINVSYSV Charter
+§IV; house doc `docs/THE-QVBR-SHEET-EMBED.md`): the house's
+variable-bitrate line whose developed substance is the MP3
+master law (320k-class, measured average printed honestly) plus
+the QVBR sheet-embed seat (`resonance/studio/sheetembed.py`).
+The charter seats no further mechanism — none was invented.
+(b) **SPATIAL STEREO — MOMENTVVM Spatial Stereo Run 2**
+(`studio-runs/momentvvm-spatial-stereo-run2/RUN-REPORT.md`):
+"a stereo master that is itself the spatial render" — HRTF
+inside the stereo pair, CIPIC subject 003 conditioned by
+diffuse-field EQ at half power, per-position energy
+normalisation capped ±4 dB, mirror symmetrisation, 2.5°
+bilinear grid; decorrelated-impulse room; low foundation
+anchored centre; delivered at house master law, MP3 verified
+320,000 bps exactly. That run's engine/conditioning code was
+REUSED (copied seat-for-seat into `build_strike2.py`), not
+reinvented. The stereo-barrier bench is a device-speaker
+prototype, a cousin — not this seat.
+
+**THE BED — the Kagami Kettou road.** Renderer:
+`~/workspace/lab/16bit-remedy/bin/tsf_render`. Source = Strike
+1's composition EVENT DATA of record (the event logic behind
+`build_bed.py` / `score.json`), regenerated from that logic —
+Strike 1's synthesized audio was not used for any seat that
+has a bank counterpart. Programs verified at this desk from
+the SSO bank's own SF2 preset headers.
+
+| Seat | Road | Program / seat | Events | Balance gain |
+|---|---|---|---|---|
+| Grand Piano | tsf_render, Salamander Grand Piano SF2 | program 0 | 1,080 | ×0.3098 (−10.18 dB) |
+| Harp | tsf_render, SSO | **1 Concert Harp** (verified from the bank) | 528 | ×0.2790 (−11.09 dB) |
+| Violin (short) | tsf_render, SSO | 12 Violin Solo | 336 | ×1.1213 (+0.99 dB) |
+| Violin (long tones) | tsf_render, SSO | 2 1st Violins Sustain | **0 — see partings** | — |
+| Orchestra low | tsf_render, SSO | 8 Cello Section Sustain | 36 | ×0.2969 (−10.55 dB) |
+| Orchestra high | tsf_render, SSO | 4 2nd Violins Sustain | 36 | ×0.4833 (−6.32 dB) |
+| Choir / DOWAP | tsf_render, SSO | 35 Mixed Choir | 4,131 | ×0.2003 (−13.97 dB), then −6 dB duck at hook bars |
+| 808 · kick/hats/toms kit · electric bass | **house sworn seats** (`build_bed.py`'s own synthesis functions, imported) — no bank counterpart; the SSO Basses Sustain (10) is an orchestral double-bass section, not an electric bass | — | per grid | bed staged to −21.5 dBFS RMS (Strike 1's written staging) |
+
+Balance law (Kagami): each sampled voice gained so its
+full-track RMS matches the modeled voice's RMS at the
+package's written gains (Strike 1's modeled bed as reference).
+Written velocities and grid kept: piano 92 · harp 84 · violin
+84 · orchestra 80 · choir 76.
+
+**VOCALS — diction first.** Strike 1's rendered vocal lines
+reused entire (never re-rendered), re-seated: leads forward
+and dry, dual-mono anchored centre, NOT HRTF-processed.
+Choir/DOWAP pulled back under the verses: the sampled choir
+carries a further **−6 dB duck at the hook bars only** (bars
+21–28, 45–52, 69–76); chant bars keep the matched gain. The
+vocal gain was solved per version so the pooled verse
+speech-band ratio meets the Kagami delivered law (1.05
+premaster): V1 +1.03 dB, V2 −0.79 dB. Lyric sheet and USLT
+byte-identical; bar grid, tempo, phrase assignment unchanged.
+
+Diction measurements — per-verse speech-band (300 Hz–3.4 kHz)
+vocal-to-bed ratio, stereo and mono fold-down (phone-speaker
+proxy):
+
+| span | V1 stereo | V1 mono | V2 stereo | V2 mono |
+|---|---|---|---|---|
+| bars 5–20 | 0.954 | 1.366 | 1.115 | 1.598 |
+| bars 29–44 | 1.086 | 1.556 | 1.108 | 1.587 |
+| bars 53–68 | 1.142 | 1.636 | 1.128 | 1.616 |
+| bars 77–88 | 1.009 | 1.450 | 0.818 | 1.175 |
+| **pooled** | **1.050** | **1.505** | **1.050** | **1.505** |
+
+ASR spot-check: **NOT RUN — no local ASR is installed on this
+host** (whisper / faster_whisper / vosk / speech_recognition
+all absent, measured 2026-12-08); no heavy model was installed,
+per the commission — the band measurements carry the seat.
+
+**SPATIAL + MASTER.** Bed and choir only, MOMENTVVM manner,
+static HRTF seats on the conditioned CIPIC grid (norm cap
+measured at the ±4 dB cap): piano az −15 el 0 · harp +30/+5 ·
+violin −40/+10 · orchestra low −20/0, high +20/+5 · choir
+wider and behind at az ∓140/+140, el +10 (two seats at half
+gain). Room: decorrelated-impulse pair (Run 2's kernels, seeds
+41/97) on the spatial send, high-passed 300 Hz, wet 0.32 —
+lows dry and centred; the house foundation rides dry centre
+whole; leads dry centre on top. Master through
+`pipeline.master_signal` (premaster conditioned by the house
+soft limiter at −1.35 dBTP, Kagami's seat): **−14.0 LUFS ·
+ceiling did not override (trim 0.0 dB)** on both versions.
+
+| deliverable | LUFS (WAV / decoded MP3) | true peak (WAV / decoded) | bps | frame census |
+|---|---|---|---|---|
+| V1 strike2 | −14.0 / −14.0 | −1.19 / −1.14 dBTP | 320,000 | LR 6,995 · MS 0 |
+| V2 strike2 | −14.0 / −14.0 | −1.06 / −1.15 dBTP | 320,000 | LR 6,995 · MS 0 |
+
+Tempo against the rendered audio: 167.82 s / 93 bars =
+**133.0 BPM**, exact. Tags ID3v2.4; USLT byte-identical to
+LYRIC-SHEET.md on both; sheet embed by the QVBR seat read
+back verified (ABC intact ✓ · plate intact ✓ · audio
+untouched ✓).
+
+**PARTINGS, printed at their coordinates.** (1) The violin
+long-tone seat (SSO 2) received **0 events**: every violin
+note in this score is 0.92 beat = 1.84 eighths, under Kagami's
+13-eighth split — all 336 rode Violin Solo (12); nothing was
+re-voiced to fill the seat. (2) A single-pass full-track
+tsf_render of the piano seat measured **silent from bar 51**
+(the same notes retimed into a bars-60–70 excerpt rendered at
+full level, −18.24 dB RMS); all sampled seats were therefore
+rendered in **12-bar chunks concatenated sample-exact** on the
+grid — no note crosses a chunk boundary (longest seat = one
+bar). (3) The hats'/toms' micro-pans of Strike 1's modeled bed
+do not ride the spatial render (foundation stem dry-centre
+whole). (4) V2's last-verse diction (0.818 stereo) sits below
+its other verses at its coordinate; the pooled law is met.
+(5) Strike 1's ceiling-overrode-loudness parting does not
+recur: both Strike 2 masters land −14.0 LUFS exact.
+
+**SEALS — Strike 2 SHA-256 register:**
+
+| file | SHA-256 |
+|---|---|
+| detroit-pirate-v1-qasparr-lead-strike2.mp3 | 57c8bdfaebc02a708d8e117963d89bee800ed762f38bc254069d843e22f1576b |
+| detroit-pirate-v2-qveenbee-lead-strike2.mp3 | f69eb4ea30359b7246bc109a1c3f7d0f5d2ebc4233a6d5b59d7b48410fdb38c5 |
+| detroit-pirate-v1-qasparr-lead-strike2-master.wav | dc6282e76c2be92fadf85934554f4523f98b487adb919f953d3569738f00da94 |
+| detroit-pirate-v2-qveenbee-lead-strike2-master.wav | 94ddfa41f9b1500fdf438b9b8f26bedd5ead02227c864f1606a8e4073dd45835 |
+
+Builder: `build_strike2.py` (house code-annotated convention);
+machine records: `strike2-build-record.json`, the per-version
+`*strike2-strike2_report.json` files, `measures.json` §strike2.
+**No shop listing, no announcement — none was ordered. Nothing
+here is called good; the founder's ear is the final gate.**
 
 ---
 

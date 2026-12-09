@@ -137,5 +137,238 @@
   "team-iv/ASSIGNMENT.md": "db9c00247ffd8758aa772b6dc09b9aaa7e2146cb9ef9337fd6ee03f4351acf9f",
   "team-iv/LEARNING-REGISTER.md": "e8eb4ab48649fbfbb5f7a219bbd197382f6a879836b62a1019a4abb537e6ef13",
   "abtest.json": "7d73461109860c8e9305e744d4661a7271553c7c22d5784e325e596131ba65a9"
+ },
+ "strike2": {
+  "road": "Kagami Kettou road: tsf_render + Salamander (piano 0) + SSO (harp 1, violin solo 12, orch 4/8, choir 35); house seats for 808/kit/electric bass; MOMENTVVM Run 2 CIPIC 003 conditioned grid spatial on bed+choir only; leads dry dual-mono centre",
+  "masters": {
+   "detroit-pirate-v1-qasparr-lead-strike2.mp3": {
+    "lufs_after": -14.0,
+    "true_peak_dbtp": -1.19,
+    "mp3_bitrate": 320000,
+    "mp3_seconds": 167.856,
+    "frame_census": {
+     "LR": 6995,
+     "MS": 0,
+     "joint_other": 0,
+     "dual": 0,
+     "mono": 0
+    },
+    "uslt_byte_identical": true,
+    "sheet_extract": {
+     "refusal": null,
+     "abc_intact": true,
+     "plate_intact": true,
+     "audio_untouched": true
+    },
+    "diction": {
+     "bars5-20": {
+      "stereo": 0.954,
+      "mono_fold": 1.366
+     },
+     "bars29-44": {
+      "stereo": 1.086,
+      "mono_fold": 1.556
+     },
+     "bars53-68": {
+      "stereo": 1.142,
+      "mono_fold": 1.636
+     },
+     "bars77-88": {
+      "stereo": 1.009,
+      "mono_fold": 1.45
+     },
+     "pooled": {
+      "stereo": 1.05,
+      "mono_fold": 1.5052
+     },
+     "vocal_gain_db": 1.03,
+     "pre_gain_pooled": {
+      "stereo": 0.9324,
+      "mono_fold": 1.3366
+     }
+    },
+    "sha256": "57c8bdfaebc02a708d8e117963d89bee800ed762f38bc254069d843e22f1576b",
+    "master_wav": "detroit-pirate-v1-qasparr-lead-strike2-master.wav",
+    "master_wav_sha256": "dc6282e76c2be92fadf85934554f4523f98b487adb919f953d3569738f00da94"
+   },
+   "detroit-pirate-v2-qveenbee-lead-strike2.mp3": {
+    "lufs_after": -14.0,
+    "true_peak_dbtp": -1.06,
+    "mp3_bitrate": 320000,
+    "mp3_seconds": 167.856,
+    "frame_census": {
+     "LR": 6995,
+     "MS": 0,
+     "joint_other": 0,
+     "dual": 0,
+     "mono": 0
+    },
+    "uslt_byte_identical": true,
+    "sheet_extract": {
+     "refusal": null,
+     "abc_intact": true,
+     "plate_intact": true,
+     "audio_untouched": true
+    },
+    "diction": {
+     "bars5-20": {
+      "stereo": 1.115,
+      "mono_fold": 1.598
+     },
+     "bars29-44": {
+      "stereo": 1.108,
+      "mono_fold": 1.587
+     },
+     "bars53-68": {
+      "stereo": 1.128,
+      "mono_fold": 1.616
+     },
+     "bars77-88": {
+      "stereo": 0.818,
+      "mono_fold": 1.175
+     },
+     "pooled": {
+      "stereo": 1.05,
+      "mono_fold": 1.5052
+     },
+     "vocal_gain_db": -0.79,
+     "pre_gain_pooled": {
+      "stereo": 1.1505,
+      "mono_fold": 1.6492
+     }
+    },
+    "sha256": "f69eb4ea30359b7246bc109a1c3f7d0f5d2ebc4233a6d5b59d7b48410fdb38c5",
+    "master_wav": "detroit-pirate-v2-qveenbee-lead-strike2-master.wav",
+    "master_wav_sha256": "94ddfa41f9b1500fdf438b9b8f26bedd5ead02227c864f1606a8e4073dd45835"
+   }
+  },
+  "decoded_mp3_judgement": {
+   "v1": {
+    "lufs": -14.0,
+    "dbtp": -1.14,
+    "seconds": 167.82
+   },
+   "v2": {
+    "lufs": -14.0,
+    "dbtp": -1.15,
+    "seconds": 167.82
+   }
+  },
+  "tempo": {
+   "bars": 93,
+   "seconds": 167.82,
+   "bpm_from_grid": 133.0
+  },
+  "build_record": {
+   "programs_verified_from_bank_phdr": {
+    "harp": 1,
+    "vln_long": 2,
+    "orch_hi": 4,
+    "orch_lo": 8,
+    "vln_solo": 12,
+    "choir": 35,
+    "piano": 0
+   },
+   "velocities": {
+    "piano": 92,
+    "harp": 84,
+    "violin": 84,
+    "orch": 80,
+    "choir": 76
+   },
+   "seats": {
+    "piano": [
+     -15,
+     0
+    ],
+    "harp": [
+     30,
+     5
+    ],
+    "violin": [
+     -40,
+     10
+    ],
+    "orch_lo": [
+     -20,
+     0
+    ],
+    "orch_hi": [
+     20,
+     5
+    ],
+    "choir_a": [
+     -140,
+     10
+    ],
+    "choir_b": [
+     140,
+     10
+    ]
+   },
+   "room_wet": 0.32,
+   "dowap_duck_db": -6.0,
+   "events": {
+    "piano": 1080,
+    "harp": 528,
+    "violin": 336,
+    "orch_lo": 36,
+    "orch_hi": 36,
+    "choir": 4131
+   },
+   "violin_split": {
+    "solo_short": 336,
+    "sustain_long": 0
+   },
+   "balance_gains": {
+    "piano": {
+     "modeled_rms": 0.039765,
+     "sampled_rms": 0.128365,
+     "gain": 0.3098,
+     "gain_db": -10.18
+    },
+    "harp": {
+     "modeled_rms": 0.031376,
+     "sampled_rms": 0.112476,
+     "gain": 0.279,
+     "gain_db": -11.09
+    },
+    "violin": {
+     "modeled_rms": 0.058852,
+     "sampled_rms": 0.052488,
+     "gain": 1.1213,
+     "gain_db": 0.99
+    },
+    "orch_lo": {
+     "modeled_rms": 0.025834,
+     "sampled_rms": 0.087021,
+     "gain": 0.2969,
+     "gain_db": -10.55
+    },
+    "orch_hi": {
+     "modeled_rms": 0.027528,
+     "sampled_rms": 0.056957,
+     "gain": 0.4833,
+     "gain_db": -6.32
+    },
+    "choir": {
+     "modeled_rms": 0.039089,
+     "sampled_rms": 0.195175,
+     "gain": 0.2003,
+     "gain_db": -13.97
+    }
+   },
+   "hrtf_norm_cap_db": 4.0,
+   "bed_premaster_rms_db": -21.5
+  },
+  "asr_spot_check": "NOT RUN \u2014 no local ASR installed on this host (whisper / faster_whisper / vosk / speech_recognition all absent, measured 2026-12-08); the speech-band measurements carry the diction seat per the commission",
+  "partings": [
+   "Violin long-tone seat (SSO 2, 1st Violins Sustain) received 0 events: every violin note in the score is 0.92 beat = 1.84 eighths, under Kagami's 13-eighth split; all 336 notes rode Violin Solo (12). The empty seat prints; nothing was re-voiced to fill it.",
+   "Single-pass full-track tsf_render of the piano seat measured silent from bar 51 (the same notes retimed into a bars-60-70 excerpt rendered at full level, -18.24 dB RMS). All sampled seats were therefore rendered in 12-bar chunks concatenated sample-exact on the grid; no note crosses a chunk boundary (longest seat = one bar).",
+   "Electric bass: the SSO bank holds Basses Sustain (10), an orchestral double-bass section \u2014 not an electric bass. The seat stands on the house's sworn synthesis (build_bed.py bass_note), printed as such.",
+   "The house foundation stem (kick/hats/toms/808/bass) rides dry and centred whole, per the low-foundation law; the hats'/toms' micro-pans of Strike 1's modeled bed do not ride the spatial render.",
+   "Diction, last verse (bars 77-88): V1 stereo ratio 1.009, V2 0.818 \u2014 the trade sits lower in V2 at its coordinate; the pooled law (1.05) is met on both versions.",
+   "Strike 1 parting carried forward in reverse: Strike 1's ceiling overrode its loudness (-14.48 LUFS); Strike 2's ceiling did not override (trim 0.0 dB, -14.0 LUFS exact on both, WAV and decoded MP3 alike)."
+  ]
  }
 }

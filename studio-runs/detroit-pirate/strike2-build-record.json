@@ -1,0 +1,102 @@
+{
+ "programs_verified_from_bank_phdr": {
+  "harp": 1,
+  "vln_long": 2,
+  "orch_hi": 4,
+  "orch_lo": 8,
+  "vln_solo": 12,
+  "choir": 35,
+  "piano": 0
+ },
+ "velocities": {
+  "piano": 92,
+  "harp": 84,
+  "violin": 84,
+  "orch": 80,
+  "choir": 76
+ },
+ "seats": {
+  "piano": [
+   -15,
+   0
+  ],
+  "harp": [
+   30,
+   5
+  ],
+  "violin": [
+   -40,
+   10
+  ],
+  "orch_lo": [
+   -20,
+   0
+  ],
+  "orch_hi": [
+   20,
+   5
+  ],
+  "choir_a": [
+   -140,
+   10
+  ],
+  "choir_b": [
+   140,
+   10
+  ]
+ },
+ "room_wet": 0.32,
+ "dowap_duck_db": -6.0,
+ "events": {
+  "piano": 1080,
+  "harp": 528,
+  "violin": 336,
+  "orch_lo": 36,
+  "orch_hi": 36,
+  "choir": 4131
+ },
+ "violin_split": {
+  "solo_short": 336,
+  "sustain_long": 0
+ },
+ "balance_gains": {
+  "piano": {
+   "modeled_rms": 0.039765,
+   "sampled_rms": 0.128365,
+   "gain": 0.3098,
+   "gain_db": -10.18
+  },
+  "harp": {
+   "modeled_rms": 0.031376,
+   "sampled_rms": 0.112476,
+   "gain": 0.279,
+   "gain_db": -11.09
+  },
+  "violin": {
+   "modeled_rms": 0.058852,
+   "sampled_rms": 0.052488,
+   "gain": 1.1213,
+   "gain_db": 0.99
+  },
+  "orch_lo": {
+   "modeled_rms": 0.025834,
+   "sampled_rms": 0.087021,
+   "gain": 0.2969,
+   "gain_db": -10.55
+  },
+  "orch_hi": {
+   "modeled_rms": 0.027528,
+   "sampled_rms": 0.056957,
+   "gain": 0.4833,
+   "gain_db": -6.32
+  },
+  "choir": {
+   "modeled_rms": 0.039089,
+   "sampled_rms": 0.195175,
+   "gain": 0.2003,
+   "gain_db": -13.97
+  }
+ },
+ "hrtf_norm_cap_db": 4.0,
+ "bed_premaster_rms_db": -21.5
+}

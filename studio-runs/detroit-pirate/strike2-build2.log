@@ -1,0 +1,104 @@
+detroit-pirate-v1-qasparr-lead-strike2.mp3 {"lufs_before": -14.62, "gain_applied_db": 0.62, "trim_db": 0.0, "lufs_after": -14.0, "sample_peak_db": -1.22, "true_peak_dbtp": -1.19, "ceiling_overrode_loudness": false, "target_lufs": -14.0, "ceiling_dbtp": -1.0, "ship": "detroit-pirate-v1-qasparr-lead-strike2.mp3", "mp3_bitrate": 320000, "mp3_seconds": 167.856, "id3_frames": ["APIC", "COMM", "TCON", "TDRC", "TIT2", "TPE1", "TRCK", "TXXX", "USLT"], "uslt_byte_identical": true, "frame_census": {"LR": 6995, "MS": 0, "joint_other": 0, "dual": 0, "mono": 0}, "sheet_extract": {"refusal": null, "abc_intact": true, "plate_intact": true, "audio_untouched": true}, "diction": {"bars5-20": {"stereo": 0.954, "mono_fold": 1.366}, "bars29-44": {"stereo": 1.086, "mono_fold": 1.556}, "bars53-68": {"stereo": 1.142, "mono_fold": 1.636}, "bars77-88": {"stereo": 1.009, "mono_fold": 1.45}, "pooled": {"stereo": 1.05, "mono_fold": 1.5052}, "vocal_gain_db": 1.03, "pre_gain_pooled": {"stereo": 0.9324, "mono_fold": 1.3366}}, "placements": 107, "sha256": "57c8bdfaebc02a708d8e117963d89bee800ed762f38bc254069d843e22f1576b", "master_wav": "detroit-pirate-v1-qasparr-lead-strike2-master.wav", "master_wav_sha256": "dc6282e76c2be92fadf85934554f4523f98b487adb919f953d3569738f00da94"}
+detroit-pirate-v2-qveenbee-lead-strike2.mp3 {"lufs_before": -15.29, "gain_applied_db": 1.29, "trim_db": 0.0, "lufs_after": -14.0, "sample_peak_db": -1.13, "true_peak_dbtp": -1.06, "ceiling_overrode_loudness": false, "target_lufs": -14.0, "ceiling_dbtp": -1.0, "ship": "detroit-pirate-v2-qveenbee-lead-strike2.mp3", "mp3_bitrate": 320000, "mp3_seconds": 167.856, "id3_frames": ["APIC", "COMM", "TCON", "TDRC", "TIT2", "TPE1", "TRCK", "TXXX", "USLT"], "uslt_byte_identical": true, "frame_census": {"LR": 6995, "MS": 0, "joint_other": 0, "dual": 0, "mono": 0}, "sheet_extract": {"refusal": null, "abc_intact": true, "plate_intact": true, "audio_untouched": true}, "diction": {"bars5-20": {"stereo": 1.115, "mono_fold": 1.598}, "bars29-44": {"stereo": 1.108, "mono_fold": 1.587}, "bars53-68": {"stereo": 1.128, "mono_fold": 1.616}, "bars77-88": {"stereo": 0.818, "mono_fold": 1.175}, "pooled": {"stereo": 1.05, "mono_fold": 1.5052}, "vocal_gain_db": -0.79, "pre_gain_pooled": {"stereo": 1.1505, "mono_fold": 1.6492}}, "placements": 107, "sha256": "f69eb4ea30359b7246bc109a1c3f7d0f5d2ebc4233a6d5b59d7b48410fdb38c5", "master_wav": "detroit-pirate-v2-qveenbee-lead-strike2-master.wav", "master_wav_sha256": "94ddfa41f9b1500fdf438b9b8f26bedd5ead02227c864f1606a8e4073dd45835"}
+{
+ "programs_verified_from_bank_phdr": {
+  "harp": 1,
+  "vln_long": 2,
+  "orch_hi": 4,
+  "orch_lo": 8,
+  "vln_solo": 12,
+  "choir": 35,
+  "piano": 0
+ },
+ "velocities": {
+  "piano": 92,
+  "harp": 84,
+  "violin": 84,
+  "orch": 80,
+  "choir": 76
+ },
+ "seats": {
+  "piano": [
+   -15,
+   0
+  ],
+  "harp": [
+   30,
+   5
+  ],
+  "violin": [
+   -40,
+   10
+  ],
+  "orch_lo": [
+   -20,
+   0
+  ],
+  "orch_hi": [
+   20,
+   5
+  ],
+  "choir_a": [
+   -140,
+   10
+  ],
+  "choir_b": [
+   140,
+   10
+  ]
+ },
+ "room_wet": 0.32,
+ "dowap_duck_db": -6.0,
+ "events": {
+  "piano": 1080,
+  "harp": 528,
+  "violin": 336,
+  "orch_lo": 36,
+  "orch_hi": 36,
+  "choir": 4131
+ },
+ "violin_split": {
+  "solo_short": 336,
+  "sustain_long": 0
+ },
+ "balance_gains": {
+  "piano": {
+   "modeled_rms": 0.039765,
+   "sampled_rms": 0.128365,
+   "gain": 0.3098,
+   "gain_db": -10.18
+  },
+  "harp": {
+   "modeled_rms": 0.031376,
+   "sampled_rms": 0.112476,
+   "gain": 0.279,
+   "gain_db": -11.09
+  },
+  "violin": {
+   "modeled_rms": 0.058852,
+   "sampled_rms": 0.052488,
+   "gain": 1.1213,
+   "gain_db": 0.99
+  },
+  "orch_lo": {
+   "modeled_rms": 0.025834,
+   "sampled_rms": 0.087021,
+   "gain": 0.2969,
+   "gain_db": -10.55
+  },
+  "orch_hi": {
+   "modeled_rms": 0.027528,
+   "sampled_rms": 0.056957,
+   "gain": 0.4833,
+   "gain_db": -6.32
+  },
+  "choir": {
+   "modeled_rms": 0.039089,
+   "sampled_rms": 0.195175,
+   "gain": 0.2003,
+   "gain_db": -13.97
+  }
+ },
+ "hrtf_norm_cap_db": 4.0,
+ "bed_premaster_rms_db": -21.5
+}
