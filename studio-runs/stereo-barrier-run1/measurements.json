@@ -1,0 +1,34 @@
+{
+  "source_master": "/home/hatch/workspace/resonance/studio-runs/kagami-ketto-run1/final-strike/01-full-render-kagami-kettou-final-strike.wav",
+  "loudness_method": "measure-and-correct with true-peak limiting (ffmpeg loudnorm analysis of the rendered float file; 4x-oversampled lookahead limiter set to ceiling-minus-pending-gain; re-analysis; exact computed gain; verifying re-analysis of the delivered file)",
+  "A": {
+    "file": "/home/hatch/workspace/your_files/stereo-barrier-A-master-as-is.wav",
+    "sample_rate": 48000,
+    "integrated_lufs": -13.62,
+    "true_peak_dbtp": -6.42,
+    "interchannel_correlation": 0.8701985062749017,
+    "ms_ratio_low_lt150hz": 0.005047291865574573,
+    "ms_ratio_mid_150hz_4khz": 0.1122099934825862,
+    "ms_ratio_high_gt4khz": 0.052970982191499566,
+    "rms_left": 0.1620580443433407,
+    "rms_right": 0.1634256875756799,
+    "centroid_left_hz": 2778.3004765385685,
+    "centroid_right_hz": 2770.22233691679
+  },
+  "B": {
+    "file": "/home/hatch/workspace/your_files/stereo-barrier-B-tritonal-chain.wav",
+    "sample_rate": 48000,
+    "integrated_lufs": -14.3,
+    "true_peak_dbtp": -1.02,
+    "interchannel_correlation": 0.908863218566412,
+    "ms_ratio_low_lt150hz": 0.0024727972945073158,
+    "ms_ratio_mid_150hz_4khz": 0.08270292289396476,
+    "ms_ratio_high_gt4khz": 0.1543494650814407,
+    "rms_left": 0.156697999948423,
+    "rms_right": 0.1555198171511867,
+    "centroid_left_hz": 2677.6337466149535,
+    "centroid_right_hz": 2688.145504987633
+  },
+  "mp3_bitrate_a_bps": 320000,
+  "mp3_bitrate_b_bps": 320000
+}
