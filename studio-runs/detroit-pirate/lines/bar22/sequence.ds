@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "elle est à nous the lady belongs to detroit",
+    "lang": "en",
+    "speaker": "Quoll",
+    "ph_seq": "en/eh en/l en/eh en/aa en/n en/uw en/dh en/ax en/l en/ey en/d en/iy en/b en/ih en/l en/ao en/ng en/z en/t en/uw en/d en/ih en/t en/r en/oy en/t",
+    "ph_dur": "0.1103 0.1103 0.1161 0.2206 0.0580 0.0580 0.1103 0.1103 0.0580 0.0580 0.1103 0.1103 0.0580 0.0580 0.0290 0.0290 0.0290 0.0290 0.0580 0.0580 0.0580 0.0580 0.0290 0.0290 0.0290 0.0290",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "2 1 1 2 2 2 2 2 4 2 2 4",
+    "note_seq": "A3 B3 C#4 B3 A3 B3 C#4 E4 C#4 B3 A3 G3",
+    "note_dur": "0.2256 0.1128 0.2256 0.1128 0.2256 0.1128 0.2256 0.1128 0.1128 0.1128 0.1128 0.1128",
+    "note_slur": "0 1 1 1 1 1 1 1 1 1 1 1"
+  }
+]

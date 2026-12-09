@@ -1,0 +1,130 @@
+{
+  "bank_dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+  "vocoder_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02",
+  "lab_dir": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger",
+  "out_dir": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/trinity-alto",
+  "threads": 4,
+  "lines": [
+    {
+      "id": "trinity-alto",
+      "speaker": "Quoll",
+      "tokens": [
+        28,
+        44,
+        41,
+        41,
+        46,
+        20,
+        27,
+        14,
+        44,
+        41,
+        25
+      ],
+      "languages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ph_midi": [
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        60,
+        60,
+        60,
+        60
+      ],
+      "word_div": [
+        3,
+        4,
+        2,
+        2
+      ],
+      "word_dur": [
+        35,
+        35,
+        37,
+        37
+      ],
+      "ph_names": [
+        "l",
+        "uw",
+        "t",
+        "t",
+        "w",
+        "er",
+        "k",
+        "b",
+        "uw",
+        "t",
+        "iy"
+      ],
+      "ph_note": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "ph_is_vowel": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "ph_is_rest": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "assembly": {
+    "file": "line.wav",
+    "total_s": 1.6692,
+    "offsets_s": {
+      "trinity-alto": 0.0
+    }
+  },
+  "pitch_path": {
+    "vibrato_depth_cents": 35,
+    "vibrato_rate_hz": 5.5,
+    "scoop_cents": 70,
+    "overshoot_frac": 0.06
+  },
+  "save_f0": true
+}

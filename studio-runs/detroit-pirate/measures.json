@@ -1,0 +1,141 @@
+{
+ "masters": {
+  "detroit-pirate-v1-qasparr-lead.mp3": {
+   "sha256": "03fec6342e6eaab19eca275a91c88d5ce0b5407178d4d502e4c2163cb8628291",
+   "bytes": 6754379,
+   "bitrate": 320000,
+   "seconds": 167.856,
+   "channels": 2,
+   "id3_frames": [
+    "APIC",
+    "COMM",
+    "TCON",
+    "TDRC",
+    "TIT2",
+    "TPE1",
+    "TRCK",
+    "TXXX",
+    "USLT"
+   ],
+   "uslt_matches_sheet": true,
+   "frame_census": {
+    "LR": 6995,
+    "MS": 0,
+    "joint_other": 0,
+    "dual": 0,
+    "mono": 0
+   }
+  },
+  "detroit-pirate-v1-trinity.mp3": {
+   "sha256": "2b6bd7085e58ff04da0d01417b86e3b52188629e95d2081d27c33af2a358d557",
+   "bytes": 6754450,
+   "bitrate": 320000,
+   "seconds": 167.856,
+   "channels": 2,
+   "id3_frames": [
+    "APIC",
+    "COMM",
+    "TCON",
+    "TDRC",
+    "TIT2",
+    "TPE1",
+    "TRCK",
+    "TXXX",
+    "USLT"
+   ],
+   "uslt_matches_sheet": true,
+   "frame_census": {
+    "LR": 6995,
+    "MS": 0,
+    "joint_other": 0,
+    "dual": 0,
+    "mono": 0
+   }
+  },
+  "detroit-pirate-v2-qveenbee-lead.mp3": {
+   "sha256": "8aaae64fea9b1c5e810d0420409d446102f825c73e2db2d4f9a8b15704aac88b",
+   "bytes": 6754433,
+   "bitrate": 320000,
+   "seconds": 167.856,
+   "channels": 2,
+   "id3_frames": [
+    "APIC",
+    "COMM",
+    "TCON",
+    "TDRC",
+    "TIT2",
+    "TPE1",
+    "TRCK",
+    "TXXX",
+    "USLT"
+   ],
+   "uslt_matches_sheet": true,
+   "frame_census": {
+    "LR": 6995,
+    "MS": 0,
+    "joint_other": 0,
+    "dual": 0,
+    "mono": 0
+   }
+  },
+  "detroit-pirate-v1-joint-stereo-ABTEST.mp3": {
+   "sha256": "bd76cd4a22ecc0fb8a514685c28ee66227b53d47599c26f3e500dee669e8ed03",
+   "bytes": 6723299,
+   "bitrate": 320000,
+   "seconds": 167.856,
+   "channels": 2,
+   "id3_frames": [
+    "COMM",
+    "TIT2",
+    "TPE1"
+   ],
+   "uslt_matches_sheet": false,
+   "frame_census": {
+    "LR": 1,
+    "MS": 6224,
+    "joint_other": 770,
+    "dual": 0,
+    "mono": 0
+   }
+  }
+ },
+ "tempo": {
+  "master_wav_seconds": 167.82,
+  "bars": 93,
+  "bar_seconds": 1.8045,
+  "bpm_from_grid": 133.0,
+  "spec_bpm": 133.0
+ },
+ "pitch_readbacks": {
+  "V1 bar05 QASPARR chant (written base A2=45)": 110.2,
+  "V1 bar22 QVEEN alto (written base G3=55 line)": 246.4,
+  "V2 bar05 QVEEN lead (alto seat)": 241.0,
+  "V2 bar53 ARCHER second lead (base 55)": 196.9,
+  "LV bar80A QVEEN phrase (alto)": 247.8,
+  "LV bar80B QASPARR phrase (chant base 45)": 117.9,
+  "whisper bar02 (quiet path)": 147.0
+ },
+ "lv_seam_bar80": {
+  "phrase_b_expected_offset_s": 0.0,
+  "first_energy_rise_offset_s": null,
+  "note": "offset from the bar midpoint in the V1 master"
+ },
+ "seal_register": {
+  "detroit-pirate-v1-qasparr-lead.mp3": "03fec6342e6eaab19eca275a91c88d5ce0b5407178d4d502e4c2163cb8628291",
+  "detroit-pirate-v1-trinity.mp3": "2b6bd7085e58ff04da0d01417b86e3b52188629e95d2081d27c33af2a358d557",
+  "detroit-pirate-v2-qveenbee-lead.mp3": "8aaae64fea9b1c5e810d0420409d446102f825c73e2db2d4f9a8b15704aac88b",
+  "detroit-pirate-v1-joint-stereo-ABTEST.mp3": "bd76cd4a22ecc0fb8a514685c28ee66227b53d47599c26f3e500dee669e8ed03",
+  "LYRIC-SHEET.md": "00a852db887e16a71bb4ff7ae2eef1b2ba0e51d2e17d9f51fa243ea0b8f7a1cb",
+  "GEMATRIA-TABLE.md": "158722ecd32b3442b2e82dd71ab55c267e501a92066d51968cab72381b2f22fc",
+  "TRINITY-WEIGHING.md": "37f474b0b777f0e3b9d58849cd2e48d26ce1fdf9e284ac3debe0c08d3270832f",
+  "DOWAP-WEIGHING.md": "e4e2702093e0a7fe3e000f7967ef857e8b898e7184c8377d746c555c4a163121",
+  "WHISPER-SOURCE-BLACKS-PRONTIATION.md": "2ea50122e242fd5a49e2f6b3e07f1ec7fb96a6acb225c4f61da61b25f269985d",
+  "detroit-pirate-vocal-score.abc": "32f374b8e058050e3b978fba3eeedd7c6f9f7b5f92e5d2339e62ea154c6a427a",
+  "detroit-pirate-vocal-score.mid": "3358f2ad57c2e3f498bf271e62566f5e8acac4dcbedea9c6c5e8563e5d3cbadb",
+  "sheets/INDEX.md": "02496ebda9c194f0d8875dca16330eb24e12b73cb1a844acc9e1fbcbf3754a25",
+  "team-iv/ROSTER.md": "46a49ee1ebbd0e63fc99fd8040fdf22aeabd88ebdf0aae31ad631c009b5077c2",
+  "team-iv/ASSIGNMENT.md": "db9c00247ffd8758aa772b6dc09b9aaa7e2146cb9ef9337fd6ee03f4351acf9f",
+  "team-iv/LEARNING-REGISTER.md": "e8eb4ab48649fbfbb5f7a219bbd197382f6a879836b62a1019a4abb537e6ef13",
+  "abtest.json": "7d73461109860c8e9305e744d4661a7271553c7c22d5784e325e596131ba65a9"
+ }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "loot twerk booty",
+    "lang": "en",
+    "speaker": "Quoll",
+    "ph_seq": "en/l en/uw en/t en/t en/w en/er en/k en/b en/uw en/t en/iy",
+    "ph_dur": "0.1354 0.1354 0.1354 0.1016 0.1016 0.1016 0.1016 0.2148 0.2148 0.2148 0.2148",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "3 4 2 2",
+    "note_seq": "A3 A3 C4 C4",
+    "note_dur": "0.4060 0.4060 0.4286 0.4286",
+    "note_slur": "0 1 1 1"
+  }
+]

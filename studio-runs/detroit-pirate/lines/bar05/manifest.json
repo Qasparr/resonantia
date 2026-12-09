@@ -1,0 +1,146 @@
+{
+  "title": "DETROIT PIRATE bar 5 — QASPARR — Bleats TTS",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "bar05",
+      "text": "what up doe — welcome to the strait class in session",
+      "lang": "en",
+      "speaker": "Civet",
+      "offset_s": 0.0,
+      "morae": 12,
+      "phonemes": 33,
+      "notes": 12,
+      "asked_s": 1.5792,
+      "rendered_s": 1.428,
+      "frames": 123,
+      "seats": {
+        "VV": {
+          "asked_s": 0.058,
+          "realized_s": 0.0517,
+          "phonemes": 1
+        },
+        "Ε": {
+          "asked_s": 0.0232,
+          "realized_s": 0.0207,
+          "phonemes": 1
+        },
+        "Η": {
+          "asked_s": 0.0967,
+          "realized_s": 0.0862,
+          "phonemes": 2
+        },
+        "Ο": {
+          "asked_s": 0.1103,
+          "realized_s": 0.0983,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/bar05.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/bar05/lines/bar05.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 62976,
+        "duration_s": 1.428,
+        "peak": 0.0919,
+        "peak_dbfs": -20.73,
+        "rms": 0.0146,
+        "rms_dbfs": -36.73
+      }
+    }
+  ],
+  "assembly": {
+    "file": "line.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/bar05/line.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 69643,
+      "duration_s": 1.5792,
+      "peak": 0.0919,
+      "peak_dbfs": -20.73,
+      "rms": 0.0139,
+      "rms_dbfs": -37.17
+    }
+  },
+  "nine": {
+    "stations": {
+      "Ο": 1,
+      "Η": 2,
+      "VV": 1,
+      "Ε": 1
+    },
+    "dispositions": {
+      "PASS_NATIVE": 21,
+      "UNSEATED": 7,
+      "HALF_SEATED_ONSET": 2,
+      "SEATED": 3
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 0.058,
+      "realized_s": 0.0517,
+      "phonemes": 1
+    },
+    "Ε": {
+      "asked_s": 0.0232,
+      "realized_s": 0.0207,
+      "phonemes": 1
+    },
+    "Η": {
+      "asked_s": 0.0967,
+      "realized_s": 0.0862,
+      "phonemes": 2
+    },
+    "Ο": {
+      "asked_s": 0.1103,
+      "realized_s": 0.0983,
+      "phonemes": 1
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "bar05": {}
+    }
+  },
+  "walls": [],
+  "bridge_wall_seconds": 115.32,
+  "wall_seconds": 128.07,
+  "pitch_path": {
+    "engaged": true,
+    "params": {
+      "vibrato_depth_cents": 10,
+      "vibrato_rate_hz": 5.0,
+      "scoop_cents": 40,
+      "overshoot_frac": 0.03
+    },
+    "per_line": {
+      "bar05": {
+        "frames": 123,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 6,
+        "overshoots": 6,
+        "vibrato_spans": 0,
+        "scoops": 1
+      }
+    },
+    "f0_files": {
+      "bar05": {
+        "staircase": "f0/bar05.staircase.npy",
+        "emitted": "f0/bar05.f0.npy"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# SHEETS — A DETROIT PIRATE (one per part)
+
+- 01-qasparr-lead-v1.png
+- 01-qasparr-lead-v1.abc
+- 02-qasparr-feature-v2.png
+- 02-qasparr-feature-v2.abc
+- 03-qveen-bee-feature-v1.png
+- 03-qveen-bee-feature-v1.abc
+- 04-qveen-bee-lead-v2.png
+- 04-qveen-bee-lead-v2.abc
+- 05-sage-archer-v1.png
+- 05-sage-archer-v1.abc
+- 06-sage-archer-v2.png
+- 06-sage-archer-v2.abc
+- 07-whisper-choir-i-latin.png
+- 07-whisper-choir-i-latin.abc
+- 08-whisper-choir-ii-blacks.png
+- 08-whisper-choir-ii-blacks.abc
+- 09-grand-piano.png
+- 09-grand-piano.abc
+- 10-violin.png
+- 10-violin.abc
+- 11-harp.png
+- 11-harp.abc
+- 12-electric-bass.png
+- 12-electric-bass.abc
+- 13-kick-hats-toms.png
+- 13-kick-hats-toms.abc
+- 14-808.png
+- 14-808.abc
+- 15-full-orchestra.png
+- 15-full-orchestra.abc
+- 16-choir-27.png
+- 16-choir-27.abc

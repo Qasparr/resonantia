@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "latin still supplies a formidable stock of legal terms and phrases",
+    "lang": "en",
+    "speaker": "Quoll",
+    "ph_seq": "en/l en/ae en/t en/ih en/n en/s en/t en/ih en/l en/s en/ax en/p en/l en/ay en/z en/ax en/f en/ao en/r en/m en/ih en/d en/ax en/b en/ax en/l en/s en/t en/aa en/k en/ah en/v en/l en/iy en/g en/ax en/l en/t en/er en/m en/z en/ae en/n en/d en/f en/r en/ey en/z en/ax en/z",
+    "ph_dur": "0.0871 0.0871 0.0193 0.0193 0.0193 0.0435 0.0435 0.0435 0.0435 0.0290 0.0290 0.0435 0.0435 0.0435 0.0435 0.0580 0.0580 0.0580 0.0580 0.0290 0.0290 0.0871 0.0871 0.0193 0.0193 0.0193 0.0290 0.0290 0.0290 0.0290 0.0290 0.0290 0.0580 0.0580 0.0193 0.0193 0.0193 0.0290 0.0290 0.0290 0.0290 0.0193 0.0193 0.0193 0.0387 0.0387 0.0387 0.0193 0.0193 0.0193",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "2 3 4 2 4 1 3 2 2 3 4 2 2 3 4 3 3 3",
+    "note_seq": "D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3 D3",
+    "note_dur": "0.1692 0.0564 0.1692 0.0564 0.1692 0.0564 0.1692 0.0564 0.1692 0.0564 0.1128 0.0564 0.1128 0.0564 0.1128 0.0564 0.1128 0.0564",
+    "note_slur": "0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1"
+  }
+]

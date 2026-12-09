@@ -1,0 +1,9 @@
+[render_diffsinger] 1 lines, speakers ['Quoll']
+[render_diffsinger] [dur] bar22: 133 frames (1.54s)
+[render_diffsinger] [pitch-path] bar22: {'frames': 133, 'glides_vowel_vowel': 1, 'glides_consonant': 10, 'overshoots': 11, 'vibrato_spans': 0, 'scoops': 1}
+[render_diffsinger] [var] bar22: voicing mean -32.51 tension mean 1.23
+[render_diffsinger] [acoustic] bar22: mel (1, 133, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] bar22.wav: 68096 samples (peak 0.177, gain 1.000)
+[render_diffsinger] [assembly] line.wav: 79592 samples (peak 0.177, gain 1.000)

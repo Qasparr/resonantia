@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "what up doe — welcome to the strait class in session",
+    "lang": "en",
+    "speaker": "Civet",
+    "ph_seq": "en/w en/ah en/t en/ah en/p en/d en/ow en/w en/eh en/l en/k en/ax en/m en/t en/uw en/dh en/ax en/s en/t en/r en/ey en/t en/k en/l en/ae en/s en/ih en/n en/s en/eh en/sh en/ax en/n",
+    "ph_dur": "0.0655 0.0655 0.0655 0.0517 0.0517 0.0983 0.0983 0.0345 0.0345 0.0345 0.0345 0.0345 0.0345 0.0517 0.0517 0.0517 0.0517 0.0207 0.0207 0.0207 0.0207 0.0207 0.0259 0.0259 0.0259 0.0259 0.0517 0.0517 0.0517 0.0517 0.0345 0.0345 0.0345",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "3 2 2 3 3 2 2 5 4 2 2 3",
+    "note_seq": "C3 A2 A2 A2 B2 A2 A2 A2 A2 B2 A2 G2",
+    "note_dur": "0.2256 0.1128 0.2256 0.1128 0.1128 0.1128 0.1128 0.1128 0.1128 0.1128 0.1128 0.1128",
+    "note_slur": "0 1 1 1 1 1 1 1 1 1 1 1"
+  }
+]

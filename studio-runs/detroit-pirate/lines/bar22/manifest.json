@@ -1,0 +1,168 @@
+{
+  "title": "DETROIT PIRATE bar 22 — QVEEN — Bleats TTS",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "bar22",
+      "text": "elle est à nous the lady belongs to detroit",
+      "lang": "en",
+      "speaker": "Quoll",
+      "offset_s": 0.0,
+      "morae": 12,
+      "phonemes": 26,
+      "notes": 12,
+      "asked_s": 1.8048,
+      "rendered_s": 1.5441,
+      "frames": 133,
+      "seats": {
+        "VV": {
+          "asked_s": 0.1161,
+          "realized_s": 0.099,
+          "phonemes": 2
+        },
+        "Α": {
+          "asked_s": 0.2206,
+          "realized_s": 0.1881,
+          "phonemes": 1
+        },
+        "Ε": {
+          "asked_s": 0.058,
+          "realized_s": 0.0495,
+          "phonemes": 1
+        },
+        "Η": {
+          "asked_s": 0.2264,
+          "realized_s": 0.193,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.1103,
+          "realized_s": 0.094,
+          "phonemes": 1
+        },
+        "Ω": {
+          "asked_s": 0.058,
+          "realized_s": 0.0495,
+          "phonemes": 2
+        }
+      },
+      "file": "lines/bar22.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/bar22/lines/bar22.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 68096,
+        "duration_s": 1.5441,
+        "peak": 0.1774,
+        "peak_dbfs": -15.02,
+        "rms": 0.0414,
+        "rms_dbfs": -27.65
+      }
+    }
+  ],
+  "assembly": {
+    "file": "line.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/bar22/line.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 79592,
+      "duration_s": 1.8048,
+      "peak": 0.1774,
+      "peak_dbfs": -15.02,
+      "rms": 0.0383,
+      "rms_dbfs": -28.33
+    }
+  },
+  "nine": {
+    "stations": {
+      "Η": 2,
+      "Α": 1,
+      "VV": 2,
+      "Ε": 1,
+      "Ι": 1,
+      "Ω": 2
+    },
+    "dispositions": {
+      "SEATED": 7,
+      "PASS_NATIVE": 14,
+      "UNSEATED": 3,
+      "HALF_SEATED_ONSET": 2
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 0.1161,
+      "realized_s": 0.099,
+      "phonemes": 2
+    },
+    "Α": {
+      "asked_s": 0.2206,
+      "realized_s": 0.1881,
+      "phonemes": 1
+    },
+    "Ε": {
+      "asked_s": 0.058,
+      "realized_s": 0.0495,
+      "phonemes": 1
+    },
+    "Η": {
+      "asked_s": 0.2264,
+      "realized_s": 0.193,
+      "phonemes": 2
+    },
+    "Ι": {
+      "asked_s": 0.1103,
+      "realized_s": 0.094,
+      "phonemes": 1
+    },
+    "Ω": {
+      "asked_s": 0.058,
+      "realized_s": 0.0495,
+      "phonemes": 2
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "bar22": {}
+    }
+  },
+  "walls": [],
+  "bridge_wall_seconds": 118.23,
+  "wall_seconds": 132.88,
+  "pitch_path": {
+    "engaged": true,
+    "params": {
+      "vibrato_depth_cents": 35,
+      "vibrato_rate_hz": 5.5,
+      "scoop_cents": 70,
+      "overshoot_frac": 0.06
+    },
+    "per_line": {
+      "bar22": {
+        "frames": 133,
+        "glides_vowel_vowel": 1,
+        "glides_consonant": 10,
+        "overshoots": 11,
+        "vibrato_spans": 0,
+        "scoops": 1
+      }
+    },
+    "f0_files": {
+      "bar22": {
+        "staircase": "f0/bar22.staircase.npy",
+        "emitted": "f0/bar22.f0.npy"
+      }
+    }
+  }
+}

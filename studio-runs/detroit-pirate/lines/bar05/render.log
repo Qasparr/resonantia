@@ -1,0 +1,16 @@
+[render_diffsinger] 1 lines, speakers ['Civet']
+[render_diffsinger] [dur] bar05: 123 frames (1.43s)
+[render_diffsinger] [pitch-path] bar05: {'frames': 123, 'glides_vowel_vowel': 0, 'glides_consonant': 6, 'overshoots': 6, 'vibrato_spans': 0, 'scoops': 1}
+[render_diffsinger] [var] bar05: voicing mean -41.62 tension mean 0.42
+[render_diffsinger] [acoustic] bar05: mel (1, 123, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] bar05.wav: 62976 samples (peak 0.092, gain 1.000)
+[render_diffsinger] [assembly] line.wav: 69643 samples (peak 0.092, gain 1.000)
+[render_diffsinger] 1 lines, speakers ['Civet']
+[render_diffsinger] [dur] bar05: 123 frames (1.43s)
+[render_diffsinger] [pitch-path] bar05: {'frames': 123, 'glides_vowel_vowel': 0, 'glides_consonant': 6, 'overshoots': 6, 'vibrato_spans': 0, 'scoops': 1}
+[render_diffsinger] [var] bar05: voicing mean -35.07 tension mean 1.65
+[render_diffsinger] [acoustic] bar05: mel (1, 123, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)

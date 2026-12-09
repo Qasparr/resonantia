@@ -1,0 +1,596 @@
+{
+ "master": {
+  "lufs_before": -18.89,
+  "gain_applied_db": 4.89,
+  "trim_db": -0.45,
+  "lufs_after": -14.46,
+  "sample_peak_db": -1.45,
+  "true_peak_dbtp": -1.02,
+  "ceiling_overrode_loudness": true,
+  "target_lufs": -14.0,
+  "ceiling_dbtp": -1.0,
+  "ship": "detroit-pirate-v1-trinity.mp3",
+  "mp3_bitrate": 320000,
+  "mp3_seconds": 167.856,
+  "id3_frames": [
+   "APIC",
+   "COMM",
+   "TCON",
+   "TDRC",
+   "TIT2",
+   "TPE1",
+   "TRCK",
+   "TXXX",
+   "USLT"
+  ],
+  "uslt_byte_identical": true,
+  "placements": 113
+ },
+ "placements": [
+  {
+   "bar": 1,
+   "source_bar": 1,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 2,
+   "source_bar": 2,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 3,
+   "source_bar": 3,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 4,
+   "source_bar": 4,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 5,
+   "source_bar": 5,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 6,
+   "source_bar": 6,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 7,
+   "source_bar": 7,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 8,
+   "source_bar": 8,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 9,
+   "source_bar": 9,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 10,
+   "source_bar": 10,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 11,
+   "source_bar": 11,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 12,
+   "source_bar": 12,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 13,
+   "source_bar": 13,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 14,
+   "source_bar": 14,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 15,
+   "source_bar": 15,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 16,
+   "source_bar": 16,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 17,
+   "source_bar": 17,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 18,
+   "source_bar": 18,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 19,
+   "source_bar": 19,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 20,
+   "source_bar": 20,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 21,
+   "source_bar": 21,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 22,
+   "source_bar": 22,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 23,
+   "source_bar": 23,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 24,
+   "source_bar": 24,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 25,
+   "source_bar": 25,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 26,
+   "source_bar": 26,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 27,
+   "source_bar": 27,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 28,
+   "source_bar": 28,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 29,
+   "source_bar": 29,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 30,
+   "source_bar": 30,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 31,
+   "source_bar": 31,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 32,
+   "source_bar": 32,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 33,
+   "source_bar": 33,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 34,
+   "source_bar": 34,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 35,
+   "source_bar": 35,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 36,
+   "source_bar": 36,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 37,
+   "source_bar": 37,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 38,
+   "source_bar": 38,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 39,
+   "source_bar": 39,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 40,
+   "source_bar": 40,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 41,
+   "source_bar": 41,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 42,
+   "source_bar": 42,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 43,
+   "source_bar": 43,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 44,
+   "source_bar": 44,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 45,
+   "source_bar": 21,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 46,
+   "source_bar": 22,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 47,
+   "source_bar": 23,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 48,
+   "source_bar": 24,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 49,
+   "source_bar": 25,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 50,
+   "source_bar": 26,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 51,
+   "source_bar": 27,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 52,
+   "source_bar": 28,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 53,
+   "source_bar": 53,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 54,
+   "source_bar": 54,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 55,
+   "source_bar": 55,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 56,
+   "source_bar": 56,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 57,
+   "source_bar": 57,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 58,
+   "source_bar": 58,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 59,
+   "source_bar": 59,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 60,
+   "source_bar": 60,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 61,
+   "source_bar": 61,
+   "voice": "ARCHER"
+  },
+  {
+   "bar": 62,
+   "source_bar": 62,
+   "voice": "ARCHER"
+  },
+  {
+   "bar": 63,
+   "source_bar": 63,
+   "voice": "ARCHER"
+  },
+  {
+   "bar": 64,
+   "source_bar": 64,
+   "voice": "ARCHER"
+  },
+  {
+   "bar": 65,
+   "source_bar": 65,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 66,
+   "source_bar": 66,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 67,
+   "source_bar": 67,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 68,
+   "source_bar": 68,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 69,
+   "source_bar": 21,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 70,
+   "source_bar": 22,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 71,
+   "source_bar": 23,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 72,
+   "source_bar": 24,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 73,
+   "source_bar": 25,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 74,
+   "source_bar": 26,
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 75,
+   "source_bar": 27,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 76,
+   "source_bar": 28,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 89,
+   "source_bar": 1,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 90,
+   "source_bar": 2,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 91,
+   "source_bar": 91,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 92,
+   "source_bar": 92,
+   "voice": "WHISPER"
+  },
+  {
+   "bar": 93,
+   "source_bar": 93,
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 77,
+   "source_bar": "LV77A",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 77,
+   "source_bar": "LV77B",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 78,
+   "source_bar": "LV78A",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 78,
+   "source_bar": "LV78B",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 79,
+   "source_bar": "LV79A",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 79,
+   "source_bar": "LV79B",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 80,
+   "source_bar": "LV80A",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 80,
+   "source_bar": "LV80B",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 81,
+   "source_bar": "LV81A",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 81,
+   "source_bar": "LV81B",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 82,
+   "source_bar": "LV82A",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 82,
+   "source_bar": "LV82B",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 83,
+   "source_bar": "LV83A",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 83,
+   "source_bar": "LV83B",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 84,
+   "source_bar": "LV84A",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 84,
+   "source_bar": "LV84B",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 85,
+   "source_bar": "LV85A",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 85,
+   "source_bar": "LV85B",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 86,
+   "source_bar": "LV86A",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 86,
+   "source_bar": "LV86B",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 87,
+   "source_bar": "LV87A",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 87,
+   "source_bar": "LV87B",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 88,
+   "source_bar": "LV88A",
+   "voice": "QVEEN"
+  },
+  {
+   "bar": 88,
+   "source_bar": "LV88B",
+   "voice": "QASPARR"
+  },
+  {
+   "bar": 77,
+   "source_bar": "adlib77",
+   "voice": "ARCHER-ADLIB"
+  },
+  {
+   "bar": 88,
+   "source_bar": "adlib88",
+   "voice": "ARCHER-ADLIB"
+  },
+  {
+   "bar": 21,
+   "source_bar": "trinity",
+   "voice": "TRINITY-CHANT"
+  },
+  {
+   "bar": 21,
+   "source_bar": "trinity-alto",
+   "voice": "TRINITY-CHANT"
+  },
+  {
+   "bar": 45,
+   "source_bar": "trinity",
+   "voice": "TRINITY-CHANT"
+  },
+  {
+   "bar": 45,
+   "source_bar": "trinity-alto",
+   "voice": "TRINITY-CHANT"
+  },
+  {
+   "bar": 69,
+   "source_bar": "trinity",
+   "voice": "TRINITY-CHANT"
+  },
+  {
+   "bar": 69,
+   "source_bar": "trinity-alto",
+   "voice": "TRINITY-CHANT"
+  }
+ ]
+}

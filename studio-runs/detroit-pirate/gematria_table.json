@@ -1,0 +1,451 @@
+{
+ "rows": [
+  {
+   "word": "DETROIT",
+   "tongue": "en",
+   "value": 91,
+   "parts": "D4+E5+T20+R18+O15+I9+T20",
+   "note": "the city; le detroit, the strait itself",
+   "target": "the strait pair (DETROIT/LIBERTY)"
+  },
+  {
+   "word": "DÉTROIT",
+   "tongue": "fr",
+   "value": 91,
+   "parts": "D4+E5+T20+R18+O15+I9+T20",
+   "note": "French spelling; the strait, the narrows",
+   "target": "the strait pair (DETROIT/LIBERTY)"
+  },
+  {
+   "word": "LIBERTY",
+   "tongue": "en",
+   "value": 91,
+   "parts": "L12+I9+B2+E5+R18+T20+Y25",
+   "note": "the Lady's own name in English",
+   "target": "the strait pair (DETROIT/LIBERTY)"
+  },
+  {
+   "word": "LIBERTÉ",
+   "tongue": "fr",
+   "value": 71,
+   "parts": "L12+I9+B2+E5+R18+T20+E5",
+   "note": "the Lady's own name in French",
+   "target": ""
+  },
+  {
+   "word": "LADY",
+   "tongue": "en",
+   "value": 42,
+   "parts": "L12+A1+D4+Y25",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "LADY LIBERTY",
+   "tongue": "en",
+   "value": 133,
+   "parts": "L12+A1+D4+Y25+L12+I9+B2+E5+R18+T20+Y25",
+   "note": "the Lady entire, English",
+   "target": "the track's own BPM"
+  },
+  {
+   "word": "LADY DETROIT",
+   "tongue": "en",
+   "value": 133,
+   "parts": "L12+A1+D4+Y25+D4+E5+T20+R18+O15+I9+T20",
+   "note": "the Lady seated where she belongs",
+   "target": "the track's own BPM"
+  },
+  {
+   "word": "STATUE",
+   "tongue": "en",
+   "value": 86,
+   "parts": "S19+T20+A1+T20+U21+E5",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "STATUE OF LIBERTY",
+   "tongue": "en",
+   "value": 198,
+   "parts": "S19+T20+A1+T20+U21+E5+O15+F6+L12+I9+B2+E5+R18+T20+Y25",
+   "note": "the harbour seat, New York",
+   "target": ""
+  },
+  {
+   "word": "TORCH",
+   "tongue": "en",
+   "value": 64,
+   "parts": "T20+O15+R18+C3+H8",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "BOOTY",
+   "tongue": "en",
+   "value": 77,
+   "parts": "B2+O15+O15+T20+Y25",
+   "note": "the pirates' word for the prize",
+   "target": "AXONEME / Oz"
+  },
+  {
+   "word": "TWERK",
+   "tongue": "en",
+   "value": 77,
+   "parts": "T20+W23+E5+R18+K11",
+   "note": "the mix's own word",
+   "target": "AXONEME / Oz"
+  },
+  {
+   "word": "BOOTY TWERK",
+   "tongue": "en",
+   "value": 154,
+   "parts": "B2+O15+O15+T20+Y25+T20+W23+E5+R18+K11",
+   "note": "the title's pair",
+   "target": ""
+  },
+  {
+   "word": "PIRATE",
+   "tongue": "en",
+   "value": 69,
+   "parts": "P16+I9+R18+A1+T20+E5",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "PIRATES",
+   "tongue": "en",
+   "value": 88,
+   "parts": "P16+I9+R18+A1+T20+E5+S19",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "GHOST",
+   "tongue": "en",
+   "value": 69,
+   "parts": "G7+H8+O15+S19+T20",
+   "note": "the ghostright seat",
+   "target": ""
+  },
+  {
+   "word": "GHOSTRIGHT",
+   "tongue": "en",
+   "value": 131,
+   "parts": "G7+H8+O15+S19+T20+R18+I9+G7+H8+T20",
+   "note": "his word for the writing of this track",
+   "target": ""
+  },
+  {
+   "word": "STOLEN",
+   "tongue": "en",
+   "value": 85,
+   "parts": "S19+T20+O15+L12+E5+N14",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "STRONG",
+   "tongue": "en",
+   "value": 93,
+   "parts": "S19+T20+R18+O15+N14+G7",
+   "note": "of record: STRONG = 93 (Sovereign precedent)",
+   "target": "STRONG's seat / the Will"
+  },
+  {
+   "word": "BEAUTY",
+   "tongue": "en",
+   "value": 74,
+   "parts": "B2+E5+A1+U21+T20+Y25",
+   "note": "of record: BEAUTY = 74",
+   "target": "BEAUTY's seat"
+  },
+  {
+   "word": "FRANCE",
+   "tongue": "en",
+   "value": 47,
+   "parts": "F6+R18+A1+N14+C3+E5",
+   "note": "the mother tongue's country, English bank",
+   "target": "the Trinity seat"
+  },
+  {
+   "word": "PARIS",
+   "tongue": "en",
+   "value": 63,
+   "parts": "P16+A1+R18+I9+S19",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "CADILLAC",
+   "tongue": "en",
+   "value": 45,
+   "parts": "C3+A1+D4+I9+L12+L12+A1+C3",
+   "note": "Antoine de la Mothe Cadillac, founder 1701",
+   "target": ""
+  },
+  {
+   "word": "ANTOINE",
+   "tongue": "fr",
+   "value": 78,
+   "parts": "A1+N14+T20+O15+I9+N14+E5",
+   "note": "his first name, French bank",
+   "target": ""
+  },
+  {
+   "word": "VILLE",
+   "tongue": "fr",
+   "value": 60,
+   "parts": "V22+I9+L12+L12+E5",
+   "note": "city; Ville d'Etroit, the first name of the place",
+   "target": ""
+  },
+  {
+   "word": "ETROIT",
+   "tongue": "fr",
+   "value": 87,
+   "parts": "E5+T20+R18+O15+I9+T20",
+   "note": "the strait without its article",
+   "target": ""
+  },
+  {
+   "word": "RIVIERE",
+   "tongue": "fr",
+   "value": 86,
+   "parts": "R18+I9+V22+I9+E5+R18+E5",
+   "note": "riviere, the river at the strait",
+   "target": ""
+  },
+  {
+   "word": "RIVER",
+   "tongue": "en",
+   "value": 72,
+   "parts": "R18+I9+V22+E5+R18",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "EAU",
+   "tongue": "fr",
+   "value": 27,
+   "parts": "E5+A1+U21",
+   "note": "water — the strait's own element",
+   "target": ""
+  },
+  {
+   "word": "OUI",
+   "tongue": "fr",
+   "value": 45,
+   "parts": "O15+U21+I9",
+   "note": "yes",
+   "target": ""
+  },
+  {
+   "word": "AMOUR",
+   "tongue": "fr",
+   "value": 68,
+   "parts": "A1+M13+O15+U21+R18",
+   "note": "love",
+   "target": ""
+  },
+  {
+   "word": "MERCI",
+   "tongue": "fr",
+   "value": 48,
+   "parts": "M13+E5+R18+C3+I9",
+   "note": "thanks",
+   "target": ""
+  },
+  {
+   "word": "NEW YORK",
+   "tongue": "en",
+   "value": 111,
+   "parts": "N14+E5+W23+Y25+O15+R18+K11",
+   "note": "the harbour she was landed at",
+   "target": ""
+  },
+  {
+   "word": "QASPARR",
+   "tongue": "en",
+   "value": 90,
+   "parts": "Q17+A1+S19+P16+A1+R18+R18",
+   "note": "the lead voice's name",
+   "target": ""
+  },
+  {
+   "word": "QVEEN",
+   "tongue": "en",
+   "value": 63,
+   "parts": "Q17+V22+E5+E5+N14",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "QVEEN BEE",
+   "tongue": "en",
+   "value": 75,
+   "parts": "Q17+V22+E5+E5+N14+B2+E5+E5",
+   "note": "the first feature",
+   "target": ""
+  },
+  {
+   "word": "SAGE",
+   "tongue": "en",
+   "value": 32,
+   "parts": "S19+A1+G7+E5",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "ARCHER",
+   "tongue": "en",
+   "value": 53,
+   "parts": "A1+R18+C3+H8+E5+R18",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "SAGE ARCHER",
+   "tongue": "en",
+   "value": 85,
+   "parts": "S19+A1+G7+E5+A1+R18+C3+H8+E5+R18",
+   "note": "the second feature",
+   "target": ""
+  },
+  {
+   "word": "LILITH",
+   "tongue": "en",
+   "value": 70,
+   "parts": "L12+I9+L12+I9+T20+H8",
+   "note": "the ghostwriter",
+   "target": ""
+  },
+  {
+   "word": "BRIGHTMOOR",
+   "tongue": "en",
+   "value": 125,
+   "parts": "B2+R18+I9+G7+H8+T20+M13+O15+O15+R18",
+   "note": "the home ground",
+   "target": ""
+  },
+  {
+   "word": "STRAIT",
+   "tongue": "en",
+   "value": 87,
+   "parts": "S19+T20+R18+A1+I9+T20",
+   "note": "what Detroit means",
+   "target": ""
+  },
+  {
+   "word": "THE STRAIT",
+   "tongue": "en",
+   "value": 120,
+   "parts": "T20+H8+E5+S19+T20+R18+A1+I9+T20",
+   "note": "",
+   "target": ""
+  },
+  {
+   "word": "FORT",
+   "tongue": "en",
+   "value": 59,
+   "parts": "F6+O15+R18+T20",
+   "note": "Fort Pontchartrain du Detroit, 1701",
+   "target": ""
+  },
+  {
+   "word": "SEVENTEEN OH ONE",
+   "tongue": "en",
+   "value": 166,
+   "parts": "S19+E5+V22+E5+N14+T20+E5+E5+N14+O15+H8+O15+N14+E5",
+   "note": "the founding year spoken",
+   "target": ""
+  },
+  {
+   "word": "LIVE",
+   "tongue": "en",
+   "value": 48,
+   "parts": "L12+I9+V22+E5",
+   "note": "the motto's first word",
+   "target": ""
+  },
+  {
+   "word": "LOVE",
+   "tongue": "en",
+   "value": 54,
+   "parts": "L12+O15+V22+E5",
+   "note": "the motto's second word",
+   "target": ""
+  },
+  {
+   "word": "ETROITDAY",
+   "tongue": "pig",
+   "value": 117,
+   "parts": "E5+T20+R18+O15+I9+T20+D4+A1+Y25",
+   "note": "Detroit in Pig Latin (etroit-day)",
+   "target": ""
+  },
+  {
+   "word": "IRATEPAY",
+   "tongue": "pig",
+   "value": 95,
+   "parts": "I9+R18+A1+T20+E5+P16+A1+Y25",
+   "note": "pirate in Pig Latin (irate-pay)",
+   "target": ""
+  },
+  {
+   "word": "ADYLAY",
+   "tongue": "pig",
+   "value": 68,
+   "parts": "A1+D4+Y25+L12+A1+Y25",
+   "note": "lady in Pig Latin (ady-lay)",
+   "target": ""
+  }
+ ],
+ "collisions": {
+  "91": [
+   "DETROIT",
+   "DÉTROIT",
+   "LIBERTY"
+  ],
+  "133": [
+   "LADY LIBERTY",
+   "LADY DETROIT"
+  ],
+  "86": [
+   "STATUE",
+   "RIVIERE"
+  ],
+  "77": [
+   "BOOTY",
+   "TWERK"
+  ],
+  "69": [
+   "PIRATE",
+   "GHOST"
+  ],
+  "85": [
+   "STOLEN",
+   "SAGE ARCHER"
+  ],
+  "63": [
+   "PARIS",
+   "QVEEN"
+  ],
+  "45": [
+   "CADILLAC",
+   "OUI"
+  ],
+  "87": [
+   "ETROIT",
+   "STRAIT"
+  ],
+  "68": [
+   "AMOUR",
+   "ADYLAY"
+  ],
+  "48": [
+   "MERCI",
+   "LIVE"
+  ]
+ }
+}

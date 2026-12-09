@@ -1,0 +1,9 @@
+[render_diffsinger] 1 lines, speakers ['Quoll']
+[render_diffsinger] [dur] trinity-alto: 121 frames (1.40s)
+[render_diffsinger] [pitch-path] trinity-alto: {'frames': 121, 'glides_vowel_vowel': 0, 'glides_consonant': 1, 'overshoots': 1, 'vibrato_spans': 0, 'scoops': 1}
+[render_diffsinger] [var] trinity-alto: voicing mean -31.36 tension mean 2.12
+[render_diffsinger] [acoustic] trinity-alto: mel (1, 121, 128)
+/home/hatch/workspace/resonance/diffsinger-lab/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[render_diffsinger] [vocoder] trinity-alto.wav: 61952 samples (peak 0.157, gain 1.000)
+[render_diffsinger] [assembly] line.wav: 73612 samples (peak 0.157, gain 1.000)

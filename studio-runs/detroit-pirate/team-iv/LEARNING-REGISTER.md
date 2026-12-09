@@ -240,6 +240,43 @@ register's emptiest art still records what it holds.
 
 **HANDS FORWARD:** OPEN.
 
+
+---
+
+## FOUND — the strike's benches report (2026-12-08, at their hours)
+
+- **LOGICA (IV-24/25, joint):** the gematria battery verifies
+  50/50 on two independent implementations, zero disagreements
+  (DETROIT = LIBERTY 91 · LADY LIBERTY 133 · BOOTY = TWERK 77 ·
+  LOOT 62 at its coordinate). The Trinity in four tongues
+  weighs: BUTIN 66 (the 66 Tongues count), OOTLAY 88
+  (= PIRATES), PILLER 72 (= RIVER) — finds, printed. DOWAP in
+  Punjabi: no attested table in the record; DERIVED by the
+  Painti, 78 = ANTOINE's seat (a find); fallback Hebrew 97
+  beside it, neither vanishing.
+- **GRAMMATICA (IV-15…23):** the 93 bars hold in four tongues
+  with switches at phrase and mid-line seats; the desk bar
+  (founder's order 18:13 EST) seats verbatim at bars 5–8 on a
+  denser 0.175-beat cell — density printed, words untouched.
+  The last verse trades 24 phrases through the Trinity's
+  tongues, checker-clean.
+- **GEOMETRIA (IV-26):** the vocal score strikes 93 bars /
+  1,226 notes; sixteen per-part sheets render in the Familia
+  Serif face — LilyPond's absence printed on every face, no
+  silent substitution.
+- **MVSICA (IV-07…10):** the bed strikes all commissioned
+  seats as house synthesis; the choir's hook seat is DOWAP —
+  doo-wop figures under the Bee's line (order 18:10 EST).
+- **RHETORICA (IV-02…06):** her sung seats hold the alto
+  placement (the -5 lesson); a bank wall was named and fixed
+  at its coordinate (phoneme 'h' for 'hh' in one dictionary
+  entry — the desk's own word, the bench's catch).
+
+**HANDS FORWARD:** the two versions and the joint-stereo A/B
+bloom to the founder's ear, which is the root above this team;
+the trinity chant rides as a hook-architecture candidate on
+the same gate. What the ear rules, the register records next.
+
 ---
 
 Colophon: opened by the desk at the seating of Team IV, under the

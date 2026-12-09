@@ -1,0 +1,12 @@
+{
+ "walls": [
+  {
+   "voice": "QVEEN",
+   "wall": "assembly: print gain 0.3922 applied by the bridge to land its peak on the -1 dBFS print ceiling (recorded, not silent)"
+  },
+  {
+   "voice": "ARCHER",
+   "wall": "assembly: print gain 0.9884 applied by the bridge to land its peak on the -1 dBFS print ceiling (recorded, not silent)"
+  }
+ ]
+}

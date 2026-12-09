@@ -1,0 +1,11 @@
+{
+ "experiment": "joint-stereo A/B (18:15 EST tap)",
+ "master_of_record": "detroit-pirate-v1-qasparr-lead.mp3",
+ "master_sha256": "03fec6342e6eaab19eca275a91c88d5ce0b5407178d4d502e4c2163cb8628291",
+ "encoder": "ffmpeg libmp3lame (lame CLI not on host)",
+ "mode": "joint_stereo 1, 320 kbps CBR",
+ "encoder_frame_accounting_raw": "NOT REPORTED by this encoder road \u2014 printed as the coordinate; ffprobe frame census stands in MEASURES",
+ "abtest_file": "detroit-pirate-v1-joint-stereo-ABTEST.mp3",
+ "abtest_sha256": "bd76cd4a22ecc0fb8a514685c28ee66227b53d47599c26f3e500dee669e8ed03",
+ "abtest_bytes": 6723299
+}

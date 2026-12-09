@@ -1,0 +1,123 @@
+{
+  "title": "THE 77 PIRATE TRINITY — alto harmony — Bleats TTS",
+  "engine": "DiffSinger (OpenVPI, Apache 2.0) via resonance.studio.diffsinger",
+  "bank": {
+    "name": "Lem the Shapeshifter DS 2.5",
+    "dir": "/home/hatch/workspace/resonance/diffsinger-lab/banks/Lem-the-Shapeshifter-DS-2.5-dur26/lem_v2_5",
+    "vocoder": "/home/hatch/workspace/resonance/diffsinger-lab/DiffSinger/checkpoints/pc_nsf_hifigan_44.1k_hop512_128bin_2025.02"
+  },
+  "sample_rate": 44100,
+  "hop": 512,
+  "lines": [
+    {
+      "id": "trinity-alto",
+      "text": "loot twerk booty",
+      "lang": "en",
+      "speaker": "Quoll",
+      "offset_s": 0.0,
+      "morae": 4,
+      "phonemes": 11,
+      "notes": 4,
+      "asked_s": 1.6692,
+      "rendered_s": 1.4048,
+      "frames": 121,
+      "seats": {
+        "VV": {
+          "asked_s": 0.3502,
+          "realized_s": 0.2943,
+          "phonemes": 2
+        },
+        "Ι": {
+          "asked_s": 0.2148,
+          "realized_s": 0.1805,
+          "phonemes": 1
+        }
+      },
+      "file": "lines/trinity-alto.wav",
+      "measured": {
+        "file": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/trinity-alto/lines/trinity-alto.wav",
+        "sample_rate": 44100,
+        "channels": 1,
+        "samples": 61952,
+        "duration_s": 1.4048,
+        "peak": 0.1573,
+        "peak_dbfs": -16.07,
+        "rms": 0.0398,
+        "rms_dbfs": -28.0
+      }
+    }
+  ],
+  "assembly": {
+    "file": "line.wav",
+    "measured": {
+      "file": "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/lines/trinity-alto/line.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "samples": 73612,
+      "duration_s": 1.6692,
+      "peak": 0.1573,
+      "peak_dbfs": -16.07,
+      "rms": 0.0365,
+      "rms_dbfs": -28.75
+    }
+  },
+  "nine": {
+    "stations": {
+      "VV": 2,
+      "Ι": 1
+    },
+    "dispositions": {
+      "PASS_NATIVE": 7,
+      "SEATED": 3,
+      "UNSEATED": 1
+    }
+  },
+  "seat_totals": {
+    "VV": {
+      "asked_s": 0.3502,
+      "realized_s": 0.2943,
+      "phonemes": 2
+    },
+    "Ι": {
+      "asked_s": 0.2148,
+      "realized_s": 0.1805,
+      "phonemes": 1
+    }
+  },
+  "calibration": {
+    "applied": false,
+    "factors": {},
+    "trained_by": [],
+    "per_line": {
+      "trinity-alto": {}
+    }
+  },
+  "walls": [],
+  "bridge_wall_seconds": 88.61,
+  "wall_seconds": 99.7,
+  "pitch_path": {
+    "engaged": true,
+    "params": {
+      "vibrato_depth_cents": 35,
+      "vibrato_rate_hz": 5.5,
+      "scoop_cents": 70,
+      "overshoot_frac": 0.06
+    },
+    "per_line": {
+      "trinity-alto": {
+        "frames": 121,
+        "glides_vowel_vowel": 0,
+        "glides_consonant": 1,
+        "overshoots": 1,
+        "vibrato_spans": 0,
+        "scoops": 1
+      }
+    },
+    "f0_files": {
+      "trinity-alto": {
+        "staircase": "f0/trinity-alto.staircase.npy",
+        "emitted": "f0/trinity-alto.f0.npy"
+      }
+    }
+  }
+}

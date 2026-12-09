@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/resonance/studio-runs/detroit-pirate/render_lastverse.py", line 39, in <module>
+    from render_vocals import render_group, harvest
+ImportError: cannot import name 'render_group' from 'render_vocals' (/home/hatch/workspace/resonance/studio-runs/detroit-pirate/render_vocals.py)

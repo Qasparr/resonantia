@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "loot twerk booty",
+    "lang": "en",
+    "speaker": "Civet",
+    "ph_seq": "en/l en/uw en/t en/t en/w en/er en/k en/b en/uw en/t en/iy",
+    "ph_dur": "0.1157 0.1157 0.1157 0.0868 0.0868 0.0868 0.0868 0.1835 0.1835 0.1835 0.1835",
+    "ph_dur_source": "realized (duration model frames)",
+    "ph_num": "3 4 2 2",
+    "note_seq": "A2 A2 C3 C3",
+    "note_dur": "0.4060 0.4060 0.4286 0.4286",
+    "note_slur": "0 1 1 1"
+  }
+]

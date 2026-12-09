@@ -1,0 +1,15 @@
+[
+  {
+    "offset": 0.0,
+    "text": "a french city that forgot it was french a lady",
+    "lang": "en",
+    "speaker": "Civet",
+    "ph_seq": "en/ax en/f en/r en/eh en/n en/ch en/s en/ih en/t en/iy en/dh en/ae en/t en/f en/er en/g en/aa en/t en/ih en/t en/w en/aa en/z en/f en/r en/eh en/n en/ch en/ax en/l en/ey en/d en/iy",
+    "ph_dur": "0.1625 0.0163 0.0163 0.0163 0.0163 0.0163 0.0813 0.0813 0.0406 0.0406 0.0542 0.0542 0.0542 0.0406 0.0406 0.0542 0.0542 0.0542 0.0406 0.0406 0.0542 0.0542 0.0542 0.0163 0.0163 0.0163 0.0163 0.0163 0.1625 0.0406 0.0406 0.0813 0.0813",
+    "ph_dur_source": "asked (word budgets, equal split within a mora)",
+    "ph_num": "1 5 2 2 3 2 3 2 3 5 1 2 2",
+    "note_seq": "C3 A2 A2 A2 B2 A2 A2 A2 A2 B2 A2 G2 G2",
+    "note_dur": "0.1579 0.0789 0.1579 0.0789 0.1579 0.0789 0.1579 0.0789 0.1579 0.0789 0.1579 0.0789 0.1579",
+    "note_slur": "0 1 1 1 1 1 1 1 1 1 1 1 1"
+  }
+]
