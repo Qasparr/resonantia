@@ -530,6 +530,104 @@ strikes' gates are unchanged: neither house version is called
 
 ---
 
+
+## STRIKE 3 — THE HUMANIZED PERFORMANCE (founder's order by tap, 2026-12-13 10:00 EST)
+
+> **STRIKE 2 EAR-REJECTED.** Founder, 2026-12-09: "Sounds midi
+> instruments still." Strike 1 stands ear-rejected above under
+> his verbatim words. Neither strike is vanished; both stand
+> marked. His chosen road, by tap 2026-12-13: "Humanize the
+> performance and re-strike."
+
+The diagnosis the road answers: Strike 2 changed the samples
+but the event grid stayed perfect — every attack on the beat,
+one fixed velocity per part, no performer. Strike 3 changes
+**only the event data** and re-runs Strike 2's road entire:
+same composition, Salamander + SSO banks via tsf_render,
+house 808/kit/electric-bass seats, VBR Spatial Stereo
+(QVBR + MOMENTVVM Run 2 CIPIC seat, bed+choir spatialised,
+leads dry dual-mono centre), same seated vocal renders
+(lyric sheet byte-identical, desk bar bars 5–8, 24-phrase
+Trinity trade, whisper intro/outro, DOWAP duck −6 dB at hooks),
+same master law. Builder: `build_strike3.py` (seed 279).
+
+**The performer, as written:** common phrase push/pull against
+the 133 BPM grid (4-bar sinusoidal arcs, peak offset 12 ms,
+peak tempo deviation ~1.05%, grid restored at every phrase
+boundary; 93 bars exact) applied to the bed only — **the
+vocal renders are unwarped**, seated on the grid for
+legibility, printed here as the choice it is. Piano stabs
+rolled low→high with beat pocket; harp 16ths swung; violin
+phrase arcs with legato overlap and a bow-change seat at
+phrase ends; orchestra desks spread (~9 ms, second desk
+softer) entering behind the beat; the 27 choir singers each
+carrying a fixed personal latency bias plus per-entry jitter,
+own velocity, own duration; kick ahead, hats/bass swung,
+808 locked to the kick's pocket, tom fills accelerando.
+Velocities phrase-shaped throughout (crescendi into hooks,
+verse valleys); no repeated figure at identical velocity.
+
+**PROOF — before/after event statistics, measured from the
+rendered data.** Strike 2 before: onset deviation 0.00 ms
+everywhere; one velocity per part (piano 92 · harp 84 ·
+violin 84 · orch 80 · choir 76). Strike 3 after:
+
+| part | events | onset dev mean (ms) | sd (ms) | range (ms) | dynamics |
+|---|---|---|---|---|---|
+| piano | 1080 | +8.37 | 11.68 | -26.6 … +37.2 | vel 89.5±10.3 (66–122, 56 unique) |
+| harp | 528 | +8.19 | 13.50 | -20.2 … +34.2 | vel 77.6±10.6 (52–106, 53 unique) |
+| violin | 336 | +2.47 | 12.39 | -34.1 … +29.7 | vel 76.4±8.2 (60–99, 38 unique) |
+| orch_lo | 72 | -11.46 | 12.19 | -41.5 … +20.1 | vel 69.9±12.5 (50–92, 35 unique) |
+| orch_hi | 72 | -9.12 | 11.46 | -35.5 … +16.5 | vel 69.5±13.1 (47–91, 36 unique) |
+| choir | 4131 | -1.67 | 19.13 | -64.8 … +65.8 | vel 78.8±10.8 (51–112, 62 unique) |
+| kick | 360 | -2.42 | 9.39 | -20.2 … +24.1 | gain 0.912±0.089 (346 unique) |
+| hats | 672 | +5.98 | 11.76 | -18.8 … +31.2 | gain 0.249±0.055 (538 unique) |
+| 808 | 168 | -2.14 | 8.69 | -17.6 … +16.0 | gain 0.804±0.068 (159 unique) |
+| bass | 672 | +6.10 | 10.91 | -19.1 … +31.2 | gain 0.343±0.025 (463 unique) |
+| toms | 33 | -1.65 | 3.26 | -9.0 … +4.5 | gain 0.405±0.038 (33 unique) |
+
+**Ships.** Diction law held: pooled verse ratio 1.05 stereo
+both versions (mono fold 1.5071 /
+1.5072); vocal gains
++0.74 dB / -1.08 dB.
+167.856 s / 93 bars = 133.0 BPM grid exact. Tags ID3v2.4;
+USLT byte-identical to LYRIC-SHEET.md; sheet embed read back
+verified (ABC intact ✓ · plate intact ✓ · audio untouched ✓).
+
+| deliverable | LUFS | true peak | bps | frame census |
+|---|---|---|---|---|
+| V1 strike3 | -14.0 | -1.17 dBTP | 320,000 | LR 6,995 · MS 0 |
+| V2 strike3 | -14.0 | -1.15 dBTP | 320,000 | LR 6,995 · MS 0 |
+
+**PARTINGS, printed.** (1) The 12-bar chunked render road
+(Strike 2's coordinate) now carries humanized onsets across
+chunk seams; a note struck within ~65 ms of a seam can have
+its tail clipped at the seam — the same class of seam Strike 2
+printed, widened by the stagger, not hidden. (2) The bed's
+mean onset sits a few ms behind the unwarped vocal grid
+(piano +8.4 ms, harp +8.2 ms mean deviation) — the laid-back
+pocket is the design; whether it reads as feel or as drag is
+the ear's seat, not the table's. (3) 808/kit/electric bass
+remain house synthesis seats (no bank counterpart), humanized
+in placement and gain only.
+
+**SEALS — Strike 3 SHA-256 register:**
+
+| file | SHA-256 |
+|---|---|
+| detroit-pirate-v1-qasparr-lead-strike3.mp3 | 8a133c679c3fc853e334d9b3cf58a4374b7d69e3bc84b32d0af99a971b77e3c6 |
+| detroit-pirate-v2-qveenbee-lead-strike3.mp3 | 072da934d5896b8304491209b8e05892d3f6267a3c828cc7f72a8a76781d56d3 |
+| detroit-pirate-v1-qasparr-lead-strike3-master.wav | 739c3b941aed76189db9293d5b3d918e2543dc328d8186220ae1d71167d659cc |
+| detroit-pirate-v2-qveenbee-lead-strike3-master.wav | 55cbec8271eaaf37ed464f5b8e53b34311cd0407b566da3a6fa5f76d05ad6c6a |
+
+Machine records: `strike3-build-record.json`, the per-version
+`*strike3-strike3_report.json` files, `measures.json` §strike3.
+**No shop listing, no announcement — none was ordered.
+Nothing here is called good; the founder's ear is the final
+gate, and neither version is called *the* version.**
+
+---
+
 Colophon: struck by the desk with Team IV seated, under the
 founder's orders of 2026-12-08 (17:35 commission; 17:42
 staffing; 17:43 method; 17:44 framework; 17:51 the Trinity;
