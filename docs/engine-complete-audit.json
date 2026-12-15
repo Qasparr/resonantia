@@ -2,82 +2,26 @@
   "vestigator": {
     "seats": 16,
     "tally": {
-      "PARTED": 11,
-      "BUILT": 2,
+      "BUILT": 13,
       "NOT-SEATED": 3
     },
     "complete": false
   },
   "remaining": [
     [
-      "INPUT voices+instrumentals",
-      "PARTED",
-      "pieces built (bed/spine/performance/stems); no unified INPUT stage"
-    ],
-    [
-      "Sigma Core Regulator",
-      "PARTED",
-      "no regulator loop; separation is struck and measured, not servoed"
-    ],
-    [
-      "13-harmonic filter bank",
-      "PARTED",
-      "9/13 seats seated as data (notes.py); no bank filter before this audit"
-    ],
-    [
       "Aligned Path",
       "NOT-SEATED",
-      "no definition of record; lift: founder's spec for the path office"
-    ],
-    [
-      "XXX Pyramid spiral sync",
-      "PARTED",
-      "pyramidasphere.py built (31 nodes); XXX/spiral-sync office unnamed in code"
-    ],
-    [
-      "77 Sphere spiral sync",
-      "PARTED",
-      "sphere seats built; 77-count and sync office unnamed in code"
-    ],
-    [
-      "VU V=U vapour phase calibration",
-      "PARTED",
-      "vapour saturation built (four_powers); phase-lock office measured here first"
-    ],
-    [
-      "AA Seal attribution",
-      "PARTED",
-      "attribution law seated (EE-ARR-FR); seal as component built here as hash"
-    ],
-    [
-      "432Hz Master output",
-      "PARTED",
-      "432 lock by spec; standing default 440 (normalize_tuning_hz)"
-    ],
-    [
-      "Qasparr Seal",
-      "PARTED",
-      "seal marks of record (certificate, logo); no runtime seal component"
+      "interface seat built (AlignedPathInterface, bypass confessed); definition lift: founder's spec for the path office"
     ],
     [
       "Kon 77 (KY) Enclave root",
       "NOT-SEATED",
-      "root@axone.me not in codebase; lift: enclave spec seating the root"
-    ],
-    [
-      "13/8 Modus Obscurus",
-      "PARTED",
-      "13/8 seated in twinrails/eqvillibbrrivmm/KRS; Modus Obscurus name unseated"
+      "config interface seat built (root@axone.me as plate data); definition lift: enclave spec seating the root"
     ],
     [
       "QVANTVM Prime Root",
       "NOT-SEATED",
-      "digits printed; no algorithm of record; lift: founder's definition"
-    ],
-    [
-      "Lex Stellarrvm Protocol",
-      "PARTED",
-      "Lex Familia seated as font/anchor system; no wire protocol of record"
+      "interface seat built (digits 322111232111223 seated as data); definition lift: founder's definition of the root algorithm"
     ]
   ],
   "tabvla": {
@@ -158,5 +102,256 @@
     "1185": -0.0,
     "1296": -0.0,
     "1413": -0.0
+  },
+  "build_marked_revision_2026_12_15": {
+    "regulator": {
+      "target_hz": 22.0,
+      "initial_separation_hz": 40.0,
+      "final_separation_hz": 22.0,
+      "final_error_hz": 0.0,
+      "settled": true,
+      "always_in_band_after_first_step": true,
+      "steps": 80
+    },
+    "vapour_phase_lock": {
+      "before": {
+        "offset_deg": 90.0,
+        "coherence": 1.0
+      },
+      "after": {
+        "offset_deg": 0.0,
+        "coherence": 1.0
+      },
+      "locked": true
+    },
+    "bank_demo_response_db": {
+      "174": 0.015,
+      "285": 0.06,
+      "396": 0.286,
+      "417": 0.416,
+      "528": 6.009,
+      "639": 0.623,
+      "741": 0.228,
+      "852": 0.142,
+      "963": 0.136,
+      "1074": 0.188,
+      "1185": 0.366,
+      "1296": 1.049,
+      "1413": 3.019
+    },
+    "tabvla_seats": [
+      {
+        "seat": 1,
+        "freq_hz": 174,
+        "colour": "Deep Purple",
+        "step_from_below_hz": null,
+        "digital_root_mod9": 3,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.015
+      },
+      {
+        "seat": 2,
+        "freq_hz": 285,
+        "colour": "Marple",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 6,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.06
+      },
+      {
+        "seat": 3,
+        "freq_hz": 396,
+        "colour": "Magenta",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 0,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.286
+      },
+      {
+        "seat": 4,
+        "freq_hz": 417,
+        "colour": "Orange",
+        "step_from_below_hz": 21,
+        "digital_root_mod9": 3,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.416
+      },
+      {
+        "seat": 5,
+        "freq_hz": 528,
+        "colour": "Gold",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 6,
+        "gain_db": 6.0,
+        "response_at_seat_db": 6.009
+      },
+      {
+        "seat": 6,
+        "freq_hz": 639,
+        "colour": "Moor Green",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 0,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.623
+      },
+      {
+        "seat": 7,
+        "freq_hz": 741,
+        "colour": "Emerald",
+        "step_from_below_hz": 102,
+        "digital_root_mod9": 3,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.228
+      },
+      {
+        "seat": 8,
+        "freq_hz": 852,
+        "colour": "Teal",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 6,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.142
+      },
+      {
+        "seat": 9,
+        "freq_hz": 963,
+        "colour": "Indigo",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 0,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.136
+      },
+      {
+        "seat": 10,
+        "freq_hz": 1074,
+        "colour": "Violet",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 3,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.188
+      },
+      {
+        "seat": 11,
+        "freq_hz": 1185,
+        "colour": "Rose Pink",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 6,
+        "gain_db": 0.0,
+        "response_at_seat_db": 0.366
+      },
+      {
+        "seat": 12,
+        "freq_hz": 1296,
+        "colour": "Silver",
+        "step_from_below_hz": 111,
+        "digital_root_mod9": 0,
+        "gain_db": 0.0,
+        "response_at_seat_db": 1.049
+      },
+      {
+        "seat": 13,
+        "freq_hz": 1413,
+        "colour": "White Gold",
+        "step_from_below_hz": 117,
+        "digital_root_mod9": 0,
+        "gain_db": 3.0,
+        "response_at_seat_db": 3.019
+      }
+    ],
+    "chain_peak_dbfs": -6.78,
+    "chain_sigma": {
+      "left_hz": 200.0,
+      "right_hz": 213.0,
+      "separation_hz": 13.0,
+      "gain_db": -28.0,
+      "verdict": {
+        "separation_hz": 13.0,
+        "in_band": true,
+        "band_hz": [
+          13.0,
+          31.0
+        ]
+      }
+    },
+    "aa_seal_digest": "812b1f689970525e2cdd503475b4d2f31bcfd2be176d4ef1ceaff419d5484f04",
+    "qasparr_seal_digest": "f566df35b04fd18def72a3df7dae979a8218a6f1c87d1106eb16d3cd1a681616",
+    "interface_seats": [
+      {
+        "seat": "Aligned Path",
+        "status": "NOT-SEATED",
+        "chain_position": "after 13-harmonic filter bank, before XXX Pyramid / 77 Sphere spiral synchronization (plate order)",
+        "definition": null,
+        "lift": "founder's spec for the path office",
+        "chain_behaviour": "bypassed in the Engine Complete chain, confessed in every chain report \u2014 never silently skipped"
+      },
+      {
+        "seat": "Kon 77 (KY) Enclave",
+        "status": "NOT-SEATED",
+        "root": "root@axone.me",
+        "localhost_alias": "localhost is root@axone.me",
+        "definition": null,
+        "lift": "enclave spec seating root@axone.me"
+      },
+      {
+        "seat": "QVANTVM Prime Root",
+        "status": "NOT-SEATED",
+        "digits": "322111232111223",
+        "digit_count": 15,
+        "digit_sum": 27,
+        "definition": null,
+        "lift": "founder's definition of the root algorithm"
+      }
+    ],
+    "modus_obscurus": {
+      "seat": "13/8 Modus Obscurus",
+      "ratio": 1.625,
+      "cents": 840.53,
+      "rhythm_cycle_units": [
+        0.0,
+        0.615385,
+        1.230769,
+        1.846154,
+        2.461538,
+        3.076923,
+        3.692308,
+        4.307692,
+        4.923077,
+        5.538462,
+        6.153846,
+        6.769231,
+        7.384615
+      ],
+      "of_record": "twinrails FILED_KEY (13, 8); eqvillibbrrivmm / KRS seats [7]"
+    },
+    "lex_stellarrvm_protocol": {
+      "seat": "Lex Stellarrvm Protocol",
+      "magic": "LEXS",
+      "version": 1,
+      "frame": "LEXS | ver u8 | anchor u16 | tongue u8 | len u32 | payload | CRC-32 u32",
+      "standing": "desk-built framing for the Lex Stellarrvm Familia anchor system [8]; founder's pen revises entire"
+    },
+    "master_432": {
+      "stage": "OUTPUT 432Hz Master (standing, this path)",
+      "tuning_hz": 432.0,
+      "is_plate_master": true,
+      "a4_hz": 432.0,
+      "reference_440_cents": 31.77,
+      "founder_ruling_seat": {
+        "seat": "432Hz Master, house-wide standing",
+        "standing": "432 is the standing master on the Engine Complete path (this module); 440 defaults elsewhere (four_powers.normalize_tuning_hz) are untouched by this build",
+        "reasoning": "the plate prints OUTPUT 432Hz Master; the house record stands at 440 by default; breaking standing defaults silently would part every prior render's record",
+        "proof": "normalize_tuning_hz default 440 of record [5]; 440 over 432 = +31.77 cents (engine_complete.tuning_cents)",
+        "lift": "founder's ruling seating 432 house-wide, or keeping 440 default with 432 on this path"
+      },
+      "retune": {
+        "retuned": false,
+        "reasoning": "input reference tuning not declared; master seated as standing tuning, signal unshifted"
+      }
+    }
+  },
+  "morning_audit_tally": {
+    "BUILT": 2,
+    "PARTED": 11,
+    "NOT-SEATED": 3
   }
 }

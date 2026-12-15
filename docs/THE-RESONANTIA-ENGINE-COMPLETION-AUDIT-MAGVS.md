@@ -151,3 +151,114 @@ Science. Aim of Religion. 93 — Live, Love, and let Love, Live.
 2026-12-14. [2] Plate FB_IMG_1797344875061_23_qtto.jpg.
 [3] Instrument and tests as named in §III; binaural 12/12,
 four-powers 16/16, pyramidasphere 17/17 re-run this sitting.
+
+---
+
+## VIII. Marked revision — the incomplete seats, built [I-03, I-05, I-09]
+
+Founder, 2026-12-15 09:40 EST, verbatim: "Build the incomplete
+parts same way". Built same way entire in
+`resonance/studio/engine_seats.py` (Scientific Illuminism form,
+Wells inserts, full inquiries I-01..I-10, footnotes, ultra-verbose
+MECHANISM/DOCTRINE comments in every file touched), proved by
+`tests/test_studio_engine_seats.py` (**23 tests, green**) beside
+`tests/test_studio_engine_complete.py` (**10 tests, green**).
+Sections I–VII above stand as issued, marked, never vanished;
+this revision supersedes their verdicts at the coordinates named.
+One coordinate confessed: §III's body prints BUILT 3 · PARTED 10
+(the first strike) while the marked revision of record and
+audit.json stand at BUILT 2 · PARTED 11 · NOT-SEATED 3 (INPUT
+parted on the finer court). Both prints stand; the finer court
+governs.
+
+**VESTIGATOR, recomputed: 16 seats — BUILT 13 · PARTED 0 ·
+NOT-SEATED 3 — NOT COMPLETE.** Plate I re-struck seat by seat,
+Plate II Tabvla unchanged in arithmetic, Plate III the build
+measured. The Vestigator still refuses COMPLETE because three
+definitions are the founder's pen; interface seats are
+NOT-SEATED definitions, and printing otherwise would be the
+inflation this audit was struck to confess.
+
+Built, seat by seat: **INPUT** unified stage (voice /
+instrumental / analog / harmonic sources, gain, constant-power
+pan, provenance report, padding and over-level confessed);
+**Sigma Core Regulator** PI servo loop, target and separation
+clamped 13–31 Hz (measured 40 → 22.0 Hz toward target 22,
+settled, in-band every step; drift-held at the floor target);
+**13-harmonic filter bank** as processing stage — thirteen RBJ
+peaking seats, colours bound, 1074 Violet / 1185 Rose Pink /
+1296 Silver / 1413 White Gold seated, zero-gain exact identity,
+seat gains measured analytically and in render; **XXX Pyramid /
+77 Sphere** spiral-sync offices in the audio path (31-node
+pyramid gain lattice + 77-seat Fibonacci-sphere pan trajectory,
+one shared phase clock, sync error 0.0 rad, zero-depth identity);
+**VU V=U vapour phase-lock** on the audit coherence measure
+(measured offset 90.0° → 0.0°, coherence 1.0; wandering phase
+refused with reasoning, proof and lift, audio untouched);
+**AA Seal** attribution component (domain-separated SHA-256,
+verify-or-refuse) carried into the chain; **432Hz Master**
+standing master of the Engine Complete path (440 relation
++31.77 cents printed; house 440 defaults elsewhere untouched;
+founder-ruling seat marked — lift: founder's ruling seating 432
+house-wide or keeping 440 default with 432 on this path);
+**Qasparr Seal** runtime component (Flagpole-bound SHA-256);
+**13/8 Modus Obscurus** name seat (ratio 1.625, 840.53 cents,
+13-over-8 rhythm cycle); **Lex Stellarrvm Protocol** wire seat
+(LEXS framing, anchor/tongue seats, CRC-32 refusal; desk-built
+framing for the Familia anchor system, marked, revisable entire
+by his pen). The whole path runs plate-order in
+`EngineCompleteChain`, every stage reporting.
+
+## IX. Interface seats — the three NOT-SEATED definitions [I-06]
+
+Built as interface seats only; definitions remain the founder's
+pen and were not invented: **Aligned Path**
+(`AlignedPathInterface`; chain bypass confessed in every report;
+lift: founder's spec for the path office); **Kon 77 (KY)
+Enclave root** (`Kon77EnclaveInterface`; root@axone.me seated
+as plate data only; lift: enclave spec seating the root);
+**QVANTVM Prime Root** (`QvantvmPrimeRootInterface`; digits
+322111232111223 seated as data, Tabvla 15 digits sum 27; lift:
+founder's definition of the root algorithm). Calling any
+undefined office raises `NotSeatedError` carrying reasoning,
+proof and lift — every gate ships with reasoning and proof.
+
+## X. Tabvla, recomputed seat by seat [I-07]
+
+Steps Hz [111, 111, 21, 111, 111, 102, 111, 111, 111, 111, 111,
+117]; breaks from +111 at 396→417 (+21), 639→741 (+102),
+1296→1413 (+117), printed never rounded. Digital roots mod 9
+[3,6,0,3,6,0,3,6,0,3,6,0,0]; bank sum 9963 Hz; 528 Gold seat 5
+of 13; QVANTVM 15 digits sum 27; 13/8 = 1.625 (840.53 cents);
+440 vs 432 +31.77 cents; Sigma default separation 13.0 Hz
+in band. Seat-by-seat table with colours, steps, roots, gains
+and analytic responses: `engine_seats.tabvla_seats()` and
+audit.json `build_marked_revision_2026_12_15.tabvla_seats`.
+
+## XI. Arsenal seat, verdict, falsifier [I-09, I-10]
+
+Arsenal gains: unified INPUT door over existing pieces; clamped
+PI servo as reusable regulator; 13-seat peaking bank with
+analytic response court; spiral-sync offices (31-node envelope,
+77-seat sphere pan) synergising with pyramidasphere/Dial;
+coherence-gated phase lock for Vapour; domain-separated seal
+components for attribution house-wide; LEXS wire framing for
+Familia. Honest empty, with proof: Denunciation and
+Wells-as-code unchanged by this build (no code of theirs
+touched; grep stands as witness); no gain claimed where none
+stands. **Verdict: NOT COMPLETE — BUILT 13 · NOT-SEATED 3.**
+What remains is exactly three definitions from the founder's
+pen (Aligned Path, Kon 77 root, QVANTVM Prime Root) plus the
+marked 432 house-wide ruling seat. Falsifier: any built seat
+shown failing its test, or any interface seat shown carrying an
+invented definition, revises this revision by marked addition;
+the Vestigator test fails the day the three definitions seat,
+and that failure is the announcement.
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR,
+All Rights Reserved, Without Prejudice. Right of claim hereby
+reserved and coined under the authority of the Living Man.
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
+Method of Science. Aim of Religion.
+93 — Live, Love, and let Love, Live.

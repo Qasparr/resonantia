@@ -48,6 +48,7 @@ ROOT = os.path.join(HOME, "workspace/resonance")
 DOCS = os.path.join(ROOT, "docs")
 sys.path.insert(0, ROOT)
 from resonance.studio import engine_complete as ec  # noqa: E402
+from resonance.studio import engine_seats as es  # noqa: E402
 
 CREAM = (247, 243, 234)
 INK = (26, 22, 18)
@@ -76,7 +77,7 @@ def plate_registry(path):
     MECHANISM: registry rows drawn verbatim from the instrument;
     DOCTRINE: nothing on the plate that the code did not seat."""
     vest = ec.vestigator()
-    img = Image.new("RGB", (1600, 1620), CREAM)
+    img = Image.new("RGB", (1600, 1900), CREAM)
     d = ImageDraw.Draw(img)
     d.text((800, 60), "PLATE I — THE ENGINE, SEAT BY SEAT",
            font=font(52, True), fill=INK, anchor="ma")
@@ -88,9 +89,19 @@ def plate_registry(path):
         d.text((70, y), verdict, font=font(30, True),
                fill=colors[verdict], anchor="la")
         d.text((360, y), seat, font=font(32, True), fill=INK, anchor="la")
-        d.text((360, y + 42), locus[:88], font=font(24),
-               fill=(90, 82, 70), anchor="la")
-        y += 76
+        # Locus wrapped, never truncated: a cut locus is a
+        # parted record. Two lines at 23px inside a 96px row.
+        words, lines, cur = locus.split(), [], ""
+        for w in words:
+            if len(cur) + len(w) + 1 > 86:
+                lines.append(cur); cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        lines.append(cur)
+        for j, line in enumerate(lines[:2]):
+            d.text((360, y + 40 + j * 27), line, font=font(23),
+                   fill=(90, 82, 70), anchor="la")
+        y += 96
     tally = " · ".join(f"{k} {v}" for k, v in sorted(vest["tally"].items()))
     d.text((800, y + 10), f"VESTIGATOR: {tally} — "
            f"{'COMPLETE' if vest['complete'] else 'NOT COMPLETE'}",
@@ -150,7 +161,141 @@ def plate_bank(path):
     return {"energies_db": energies, "tabvla": tab}
 
 
-def build_pdf(path, vest, bank):
+
+def build_measurements():
+    """The built seats, measured at build time (marked revision).
+
+    MECHANISM: regulator servoed from outside the band, vapour
+    lock on a quadrature pair, bank response at seated gains,
+    full chain run on voice + harmonic sources. Only measured
+    numbers print on Plate III / in the PDF / audit.json.
+    DOCTRINE: build claims courted by measurement, same way.
+    """
+    sr = 48000
+    reg = es.SigmaCoreRegulator(target_hz=22.0)
+    reg_report = reg.regulate(40.0, steps=80)
+    t = np.arange(sr) / sr
+    left = 0.5 * np.sin(2 * np.pi * 432 * t)
+    right = 0.5 * np.sin(2 * np.pi * 432 * t + np.pi / 2)
+    _, vapour = es.VapourPhaseLock().process(
+        np.vstack([left, right]), sr)
+    bank = es.HarmonicBank(gains_db={528: 6.0, 1413: 3.0})
+    chain = es.EngineCompleteChain(bank_gains_db={528: 3.0})
+    sources = [
+        es.InputSource("lead", "voice",
+                       0.4 * np.sin(2 * np.pi * 432 * t[:sr // 2])),
+        es.harmonic_resonance_source("resonance", (528, 741),
+                                     0.5, sr, amp=0.03),
+    ]
+    _, chain_report = chain.run(sources)
+    return {
+        "regulator": {k: reg_report[k] for k in (
+            "target_hz", "initial_separation_hz",
+            "final_separation_hz", "final_error_hz", "settled",
+            "always_in_band_after_first_step", "steps")},
+        "vapour_phase_lock": {
+            "before": vapour["before"], "after": vapour["after"],
+            "locked": vapour["locked"]},
+        "bank_demo_response_db": {
+            str(f): bank.response_db(f, sr) for f in ec.BANK_FREQS},
+        "tabvla_seats": es.tabvla_seats(bank, sr),
+        "chain_peak_dbfs": chain_report["peak_dbfs"],
+        "chain_sigma": chain_report["stages"]["sigma_layer"],
+        "aa_seal_digest": chain_report["stages"]["aa_seal"]["digest"],
+        "qasparr_seal_digest":
+            chain_report["stages"]["qasparr_seal"]["digest"],
+        "interface_seats": chain_report["interface_seats"],
+        "modus_obscurus": chain_report["modus_obscurus"],
+        "lex_stellarrvm_protocol":
+            chain_report["lex_stellarrvm_protocol"],
+        "master_432": chain_report["stages"]["master_432"],
+    }
+
+
+def plate_build(path, build):
+    """Plate III — the incomplete seats, built and measured.
+
+    MECHANISM: every line drawn from build_measurements() or the
+    registry; the three NOT-SEATED interface seats print red
+    with lifts. DOCTRINE: green built, red not-seated, gold the
+    weighing — colour law of record.
+    """
+    vest = ec.vestigator()
+    img = Image.new("RGB", (1600, 1560), CREAM)
+    d = ImageDraw.Draw(img)
+    d.text((800, 55), "PLATE III — THE INCOMPLETE SEATS, BUILT",
+           font=font(50, True), fill=INK, anchor="ma")
+    d.text((800, 125), "Founder order 2026-12-15 09:40 EST: "
+           "\"Build the incomplete parts same way\"",
+           font=font(29), fill=INK, anchor="ma")
+    reg = build["regulator"]
+    vap = build["vapour_phase_lock"]
+    lines = [
+        ("INPUT", "unified stage: voice / instrumental / analog / "
+                  "harmonic, one door, provenance reported"),
+        ("SIGMA REGULATOR", f"PI servo clamped 13-31 Hz: "
+         f"{reg['initial_separation_hz']:.0f} -> "
+         f"{reg['final_separation_hz']} Hz (target "
+         f"{reg['target_hz']:.0f}), settled={reg['settled']}, "
+         f"in-band every step"),
+        ("13-HARMONIC BANK", "13 peaking seats processing, colours "
+         "bound incl. 1074 Violet, 1185 Rose Pink, 1296 Silver, "
+         "1413 White Gold"),
+        ("XXX / 77 SPIRAL", "31-node pyramid envelope + 77-seat "
+         "Fibonacci sphere pan, one clock, in the audio path"),
+        ("VU V=U VAPOUR LOCK", f"offset {vap['before']['offset_deg']} "
+         f"-> {vap['after']['offset_deg']} deg, coherence "
+         f"{vap['after']['coherence']}, locked={vap['locked']}"),
+        ("AA SEAL + QASPARR SEAL", "SHA-256 attribution components, "
+         "domain-separated, verify-or-refuse"),
+        ("432Hz MASTER", "standing master of the Engine Complete "
+         "path; 440 = +31.77 cents printed; house 440 defaults "
+         "untouched, founder-ruling seat marked"),
+        ("13/8 MODUS OBSCURUS", "name seat: ratio 1.625, 840.53 "
+         "cents, 13-over-8 cycle"),
+        ("LEX STELLARRVM PROTOCOL", "LEXS wire framing, anchor/"
+         "tongue seats, CRC-32 refusal (desk-built, marked)"),
+    ]
+    y = 215
+    for name, desc in lines:
+        d.text((70, y), "BUILT", font=font(28, True), fill=GREEN,
+               anchor="la")
+        d.text((260, y), name, font=font(30, True), fill=INK,
+               anchor="la")
+        # Description wrapped at 78 chars, two lines max.
+        words, wrapped, cur = desc.split(), [], ""
+        for w in words:
+            if len(cur) + len(w) + 1 > 78:
+                wrapped.append(cur); cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        wrapped.append(cur)
+        for j, line in enumerate(wrapped[:2]):
+            d.text((260, y + 38 + j * 27), line, font=font(23),
+                   fill=(90, 82, 70), anchor="la")
+        y += 100
+    for seat in build["interface_seats"]:
+        d.text((70, y), "NOT-SEATED", font=font(28, True), fill=RED,
+               anchor="la")
+        d.text((380, y), seat["seat"] + " — interface seat only",
+               font=font(30, True), fill=INK, anchor="la")
+        d.text((380, y + 38), "lift: " + seat["lift"],
+               font=font(23), fill=(90, 82, 70), anchor="la")
+        y += 92
+    tally = " \u00b7 ".join(f"{k} {v}" for k, v in
+                            sorted(vest["tally"].items()))
+    d.text((800, y + 8), f"VESTIGATOR: {tally} — "
+           f"{'COMPLETE' if vest['complete'] else 'NOT COMPLETE'}",
+           font=font(34, True), fill=GOLD, anchor="ma")
+    d.text((800, y + 56), "(three definitions are the founder's pen)",
+           font=font(27), fill=GOLD, anchor="ma")
+    d.text((800, y + 100), "93 — Live, Love, and let Love, Live.",
+           font=font(28), fill=INK, anchor="ma")
+    img.save(path)
+    return vest
+
+
+def build_pdf(path, vest, bank, build=None):
     """Teacher's Revision PDF. MECHANISM: fpdf2, explicit pen
     resets (house gotcha of record). DOCTRINE: Teacher's Edition
     form — title, authorship, date, classification, Flagpole
@@ -187,10 +332,14 @@ def build_pdf(path, vest, bank):
     tally = ", ".join(f"{k} {v}" for k, v in sorted(vest["tally"].items()))
     cell("I. THE VERDICT", 14, True)
     cell(f"VESTIGATOR: {vest['seats']} seats courted — {tally}. "
-         f"Complete: {vest['complete']}. The engine's core stands "
-         f"built (input, Sigma foundation, doctrine form); the "
-         f"plate entire does not. Remaining seats print with "
-         f"locus or lift in Section III; none is vanished.")
+         f"Complete: {vest['complete']}. MARKED REVISION "
+         f"2026-12-15 (build order 09:40 EST): the morning audit "
+         f"stood BUILT 2, PARTED 11, NOT-SEATED 3; the eleven "
+         f"parted offices are now built in engine_seats.py "
+         f"(Section VII). The three NOT-SEATED definitions "
+         f"remain the founder's pen, so the Vestigator still "
+         f"refuses COMPLETE. Remaining seats print with locus "
+         f"or lift in Section III; none is vanished.")
     cell("II. THE PLATE, FROZEN", 14, True)
     cell("INPUT voices+instrumentals; SIGMA 13-31 Hz FOUNDATION, "
          "Sigma Core Regulator; 13-HARMONIC FILTER BANK 174 to "
@@ -216,7 +365,54 @@ def build_pdf(path, vest, bank):
         cell(f"Well — {w}", 10)
     cell("Full scale of inquiries I-01..I-10 seated in "
          "engine_complete.py and answered in the MAGVS markdown.", 10)
-    cell("VI. COLOPHON", 14, True)
+    if build is not None:
+        reg = build["regulator"]
+        vap = build["vapour_phase_lock"]
+        cell("VII. THE BUILD (marked revision, founder order "
+             "2026-12-15 09:40 EST)", 14, True)
+        cell("Built same way entire in resonance/studio/"
+             "engine_seats.py, proved by tests/"
+             "test_studio_engine_seats.py (23 tests): unified "
+             "INPUT stage; Sigma Core Regulator PI servo clamped "
+             "13-31 Hz; 13-harmonic bank as processing stage, all "
+             "13 seats incl. 1074/1185/1296/1413, colours bound; "
+             "XXX Pyramid (31-node envelope) / 77 Sphere "
+             "(Fibonacci pan) spiral-sync offices in the audio "
+             "path; VU V=U vapour phase-lock on the audit "
+             "coherence measure; AA Seal and Qasparr Seal SHA-256 "
+             "components; 432 standing Master of the Engine "
+             "Complete path (440 = +31.77 cents printed; house "
+             "440 defaults untouched; founder-ruling seat "
+             "marked); 13/8 Modus Obscurus name seat; Lex "
+             "Stellarrvm Protocol wire seat (desk-built, marked).")
+        cell(f"Measured at build: regulator "
+             f"{reg['initial_separation_hz']:.0f} -> "
+             f"{reg['final_separation_hz']} Hz toward target "
+             f"{reg['target_hz']:.0f} Hz, settled={reg['settled']}; "
+             f"vapour offset {vap['before']['offset_deg']} -> "
+             f"{vap['after']['offset_deg']} degrees, coherence "
+             f"{vap['after']['coherence']}; chain peak "
+             f"{build['chain_peak_dbfs']} dBFS; AA seal "
+             f"{build['aa_seal_digest'][:16]}..., Qasparr seal "
+             f"{build['qasparr_seal_digest'][:16]}...", 10)
+        cell("VIII. INTERFACE SEATS — NOT-SEATED DEFINITIONS",
+             14, True)
+        for seat in build["interface_seats"]:
+            cell(f"NOT-SEATED — {seat['seat']}: interface seat "
+                 f"only; definition is the founder's pen. "
+                 f"Lift: {seat['lift']}.", 10)
+        cell("IX. ARSENAL SEAT", 14, True)
+        cell("Gains: unified INPUT door over existing pieces; "
+             "clamped PI servo as reusable regulator; 13-seat "
+             "peaking bank with analytic response court; spiral-"
+             "sync offices (31-node envelope, 77-seat sphere "
+             "pan) for the visualizer and Dial; coherence-gated "
+             "phase lock for Vapour; domain-separated seal "
+             "components; LEXS wire framing for Familia. Honest "
+             "empty: Denunciation and Wells-as-code unchanged "
+             "by this build; no gain claimed where none stands.",
+             10)
+    cell("X. COLOPHON", 14, True)
     cell("Built 2026-12-15 under the founder's correction and "
          "expansion orders. Missing test modules developed: "
          "tests/test_studio_engine_complete.py, 10 tests. "
@@ -236,15 +432,21 @@ def main():
         DOCS, "PLATE-ENGINE-COMPLETE-I-SEATS.png"))
     bank = plate_bank(os.path.join(
         DOCS, "PLATE-ENGINE-COMPLETE-II-TABVLA.png"))
+    build = build_measurements()
+    plate_build(os.path.join(
+        DOCS, "PLATE-ENGINE-COMPLETE-III-BUILD.png"), build)
     build_pdf(os.path.join(
         DOCS, "THE-RESONANTIA-ENGINE-COMPLETION-AUDIT-MAGVS.pdf"),
-        vest, bank)
+        vest, bank, build)
     audit = {"vestigator": {k: v for k, v in vest.items()
                             if k != "remaining"},
              "remaining": vest["remaining"],
              "tabvla": {k: (str(v) if isinstance(v, tuple) else v)
                         for k, v in bank["tabvla"].items()},
-             "bank_energies_db": bank["energies_db"]}
+             "bank_energies_db": bank["energies_db"],
+             "build_marked_revision_2026_12_15": build,
+             "morning_audit_tally": {"BUILT": 2, "PARTED": 11,
+                                     "NOT-SEATED": 3}}
     with open(os.path.join(DOCS, "engine-complete-audit.json"), "w") as fh:
         json.dump(audit, fh, indent=2, default=str)
     print(json.dumps(audit["vestigator"], indent=2))

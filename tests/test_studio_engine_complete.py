@@ -23,6 +23,12 @@
 #  current registry — if a future build seats every office, that
 #  test must be revised by marked addition, and its failure will
 #  be the announcement that completion arrived. [I-09, I-10]
+#  MARKED REVISION 2026-12-15 (build order 09:40 EST): the
+#  eleven parted offices were built in engine_seats.py; the
+#  Vestigator test below now asserts BUILT 13 · NOT-SEATED 3,
+#  still NOT complete — the three definitions are the founder's
+#  pen. The morning assertion (BUILT 2) stands in git history,
+#  marked, never vanished.
 #
 #  WELLS: [Measurement] estimators named in engine_complete.py.
 #  [Law] attribution digest verified, never merely printed.
@@ -128,10 +134,13 @@ def t_tabvla_recomputes_plate():
 
 
 def t_vestigator_refuses_complete():
-    # The audit law as code: parted seats, no COMPLETE verdict.
+    # The audit law as code: NOT-SEATED definitions remain, so
+    # no COMPLETE verdict — marked revision 2026-12-15, BUILT
+    # 13 (eleven parted offices built in engine_seats.py),
+    # NOT-SEATED 3 (founder's pen), PARTED 0.
     v = ec.vestigator()
     assert v["seats"] == 16 and not v["complete"]
-    assert v["tally"]["BUILT"] == 2
+    assert v["tally"] == {"BUILT": 13, "NOT-SEATED": 3}
     assert all(lift for _, _, lift in v["remaining"])
     print("  ok: t_vestigator_refuses_complete")
 

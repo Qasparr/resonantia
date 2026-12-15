@@ -60,6 +60,14 @@
 #  Correspondence is never promoted to derivation; efficacy
 #  (healing, consciousness, resonance physics as outcome) is never
 #  claimed by this instrument — it measures signal, not souls.
+#  MARKED REVISION (2026-12-15, build order 09:40 EST): the
+#  eleven PARTED offices were built the same day in
+#  resonance/studio/engine_seats.py; the registry below now
+#  stands BUILT 13 · PARTED 0 · NOT-SEATED 3. The morning
+#  audit's verdict (BUILT 2 · PARTED 11 · NOT-SEATED 3) stands
+#  in the MAGVS and git history, marked, never vanished. This
+#  instrument's measurements are unchanged; only the registry
+#  loci moved, each naming its built seat or its lift.
 #
 #  WELLS INSERTS (each well drawn only where genuine):
 #  [Well: Measurement] Method travels with number: every figure
@@ -142,36 +150,61 @@ MODUS_OBSCURUS = (13, 8)           # plate: "13/8 Modus Obscurus"
 # MECHANISM: data the Vestigator counts; DOCTRINE: a seat without
 # a locus or a lift is a claim, and this table refuses to print one.
 SEAT_REGISTRY = (
-    ("INPUT voices+instrumentals", "PARTED",
-     "pieces built (bed/spine/performance/stems); no unified INPUT stage"),
+    # MARKED REVISION 2026-12-15 (build order 09:40 EST, "Build
+    # the incomplete parts same way"): the audit registry of the
+    # morning (BUILT 2 · PARTED 11 · NOT-SEATED 3) stands in the
+    # MAGVS and audit history, marked, never vanished. The eleven
+    # parted offices are now built in resonance/studio/
+    # engine_seats.py and proved by tests/test_studio_engine_
+    # seats.py; their loci below name the built seat. The three
+    # NOT-SEATED definitions remain the founder's pen — interface
+    # seats only — so the Vestigator still refuses COMPLETE:
+    # BUILT 13 · PARTED 0 · NOT-SEATED 3. Nothing inflated.
+    ("INPUT voices+instrumentals", "BUILT",
+     "engine_seats.UnifiedInput: voice/instrumental/analog/harmonic "
+     "sources, gain+constant-power pan, provenance report"),
     ("SIGMA 13-31Hz foundation", "BUILT",
      "pipeline sigma 200/213Hz=13Hz default; fixed/drift clause; FFT-judged"),
-    ("Sigma Core Regulator", "PARTED",
-     "no regulator loop; separation is struck and measured, not servoed"),
-    ("13-harmonic filter bank", "PARTED",
-     "9/13 seats seated as data (notes.py); no bank filter before this audit"),
+    ("Sigma Core Regulator", "BUILT",
+     "engine_seats.SigmaCoreRegulator: PI servo, target+separation "
+     "clamped 13-31Hz, trace reported"),
+    ("13-harmonic filter bank", "BUILT",
+     "engine_seats.HarmonicBank: 13 RBJ peaking seats incl. "
+     "1074/1185/1296/1413, colours bound, processing stage"),
     ("Aligned Path", "NOT-SEATED",
-     "no definition of record; lift: founder's spec for the path office"),
-    ("XXX Pyramid spiral sync", "PARTED",
-     "pyramidasphere.py built (31 nodes); XXX/spiral-sync office unnamed in code"),
-    ("77 Sphere spiral sync", "PARTED",
-     "sphere seats built; 77-count and sync office unnamed in code"),
-    ("VU V=U vapour phase calibration", "PARTED",
-     "vapour saturation built (four_powers); phase-lock office measured here first"),
-    ("AA Seal attribution", "PARTED",
-     "attribution law seated (EE-ARR-FR); seal as component built here as hash"),
-    ("432Hz Master output", "PARTED",
-     "432 lock by spec; standing default 440 (normalize_tuning_hz)"),
-    ("Qasparr Seal", "PARTED",
-     "seal marks of record (certificate, logo); no runtime seal component"),
+     "interface seat built (AlignedPathInterface, bypass confessed); "
+     "definition lift: founder's spec for the path office"),
+    ("XXX Pyramid spiral sync", "BUILT",
+     "engine_seats.SpiralSync pyramid office: 31-node gain lattice "
+     "in the audio path, shared phase clock"),
+    ("77 Sphere spiral sync", "BUILT",
+     "engine_seats.SpiralSync sphere office: 77 Fibonacci-sphere "
+     "seats, spiral pan trajectory in the audio path"),
+    ("VU V=U vapour phase calibration", "BUILT",
+     "engine_seats.VapourPhaseLock: coherence-gated phase-offset "
+     "calibration/lock on the audit coherence measure"),
+    ("AA Seal attribution", "BUILT",
+     "engine_seats.AASeal component: domain-separated SHA-256 "
+     "attribution record + verify, carried into the chain"),
+    ("432Hz Master output", "BUILT",
+     "engine_seats.EngineMaster: 432 standing master of the Engine "
+     "Complete path; 440 = +31.77 cents; house 440 defaults "
+     "untouched, founder-ruling seat marked"),
+    ("Qasparr Seal", "BUILT",
+     "engine_seats.QasparrSeal runtime component: Flagpole-bound "
+     "SHA-256 seal + verify"),
     ("Kon 77 (KY) Enclave root", "NOT-SEATED",
-     "root@axone.me not in codebase; lift: enclave spec seating the root"),
-    ("13/8 Modus Obscurus", "PARTED",
-     "13/8 seated in twinrails/eqvillibbrrivmm/KRS; Modus Obscurus name unseated"),
+     "config interface seat built (root@axone.me as plate data); "
+     "definition lift: enclave spec seating the root"),
+    ("13/8 Modus Obscurus", "BUILT",
+     "engine_seats.ModusObscurus name seat: ratio 1.625, 840.53 "
+     "cents, 13-over-8 rhythm cycle; 13/8 of record twinrails"),
     ("QVANTVM Prime Root", "NOT-SEATED",
-     "digits printed; no algorithm of record; lift: founder's definition"),
-    ("Lex Stellarrvm Protocol", "PARTED",
-     "Lex Familia seated as font/anchor system; no wire protocol of record"),
+     "interface seat built (digits 322111232111223 seated as data); "
+     "definition lift: founder's definition of the root algorithm"),
+    ("Lex Stellarrvm Protocol", "BUILT",
+     "engine_seats.LexStellarrvmProtocol wire seat: LEXS framing, "
+     "anchor/tongue seats, CRC-32 refusal; desk-built, marked"),
     ("Scientific Illuminism Doctrine", "BUILT",
      "standing form of every house document and source file"),
 )
