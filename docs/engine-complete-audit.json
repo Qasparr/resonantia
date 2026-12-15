@@ -1,0 +1,157 @@
+{
+  "vestigator": {
+    "seats": 16,
+    "tally": {
+      "BUILT": 3,
+      "PARTED": 10,
+      "NOT-SEATED": 3
+    },
+    "complete": false
+  },
+  "remaining": [
+    [
+      "Sigma Core Regulator",
+      "PARTED",
+      "no regulator loop; separation is struck and measured, not servoed"
+    ],
+    [
+      "13-harmonic filter bank",
+      "PARTED",
+      "9/13 seats seated as data (notes.py); no bank filter before this audit"
+    ],
+    [
+      "Aligned Path",
+      "NOT-SEATED",
+      "no definition of record; lift: founder's spec for the path office"
+    ],
+    [
+      "XXX Pyramid spiral sync",
+      "PARTED",
+      "pyramidasphere.py built (31 nodes); XXX/spiral-sync office unnamed in code"
+    ],
+    [
+      "77 Sphere spiral sync",
+      "PARTED",
+      "sphere seats built; 77-count and sync office unnamed in code"
+    ],
+    [
+      "VU V=U vapour phase calibration",
+      "PARTED",
+      "vapour saturation built (four_powers); phase-lock office measured here first"
+    ],
+    [
+      "AA Seal attribution",
+      "PARTED",
+      "attribution law seated (EE-ARR-FR); seal as component built here as hash"
+    ],
+    [
+      "432Hz Master output",
+      "PARTED",
+      "432 lock by spec; standing default 440 (normalize_tuning_hz)"
+    ],
+    [
+      "Qasparr Seal",
+      "PARTED",
+      "seal marks of record (certificate, logo); no runtime seal component"
+    ],
+    [
+      "Kon 77 (KY) Enclave root",
+      "NOT-SEATED",
+      "root@axone.me not in codebase; lift: enclave spec seating the root"
+    ],
+    [
+      "13/8 Modus Obscurus",
+      "PARTED",
+      "13/8 seated in twinrails/eqvillibbrrivmm/KRS; Modus Obscurus name unseated"
+    ],
+    [
+      "QVANTVM Prime Root",
+      "NOT-SEATED",
+      "digits printed; no algorithm of record; lift: founder's definition"
+    ],
+    [
+      "Lex Stellarrvm Protocol",
+      "PARTED",
+      "Lex Familia seated as font/anchor system; no wire protocol of record"
+    ]
+  ],
+  "tabvla": {
+    "bank_seats": 13,
+    "steps_hz": [
+      111,
+      111,
+      21,
+      111,
+      111,
+      102,
+      111,
+      111,
+      111,
+      111,
+      111,
+      117
+    ],
+    "step_breaks": [
+      [
+        396,
+        417,
+        21
+      ],
+      [
+        639,
+        741,
+        102
+      ],
+      [
+        1296,
+        1413,
+        117
+      ]
+    ],
+    "digital_roots_mod9": [
+      3,
+      6,
+      0,
+      3,
+      6,
+      0,
+      3,
+      6,
+      0,
+      3,
+      6,
+      0,
+      0
+    ],
+    "bank_sum_hz": 9963,
+    "brightest_center_is_seat_5_of_13": 5,
+    "qvANTVM_digits": 15,
+    "qvANTVM_digit_sum": 27,
+    "modus_obscurus_ratio": 1.625,
+    "modus_obscurus_cents": 840.53,
+    "tuning_440_vs_432_cents": 31.77,
+    "sigma_default_separation_hz": {
+      "separation_hz": 13.0,
+      "in_band": true,
+      "band_hz": [
+        13.0,
+        31.0
+      ]
+    }
+  },
+  "bank_energies_db": {
+    "174": -0.0,
+    "285": -0.0,
+    "396": -0.0,
+    "417": 0.0,
+    "528": -0.0,
+    "639": -0.0,
+    "741": -0.0,
+    "852": -0.0,
+    "963": -0.0,
+    "1074": -0.0,
+    "1185": -0.0,
+    "1296": -0.0,
+    "1413": -0.0
+  }
+}
