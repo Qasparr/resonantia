@@ -142,8 +142,8 @@ MODUS_OBSCURUS = (13, 8)           # plate: "13/8 Modus Obscurus"
 # MECHANISM: data the Vestigator counts; DOCTRINE: a seat without
 # a locus or a lift is a claim, and this table refuses to print one.
 SEAT_REGISTRY = (
-    ("INPUT voices+instrumentals", "BUILT",
-     "studio pipeline produce(): bed + spine/performance intake"),
+    ("INPUT voices+instrumentals", "PARTED",
+     "pieces built (bed/spine/performance/stems); no unified INPUT stage"),
     ("SIGMA 13-31Hz foundation", "BUILT",
      "pipeline sigma 200/213Hz=13Hz default; fixed/drift clause; FFT-judged"),
     ("Sigma Core Regulator", "PARTED",

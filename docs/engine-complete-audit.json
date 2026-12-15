@@ -2,13 +2,18 @@
   "vestigator": {
     "seats": 16,
     "tally": {
-      "BUILT": 3,
-      "PARTED": 10,
+      "PARTED": 11,
+      "BUILT": 2,
       "NOT-SEATED": 3
     },
     "complete": false
   },
   "remaining": [
+    [
+      "INPUT voices+instrumentals",
+      "PARTED",
+      "pieces built (bed/spine/performance/stems); no unified INPUT stage"
+    ],
     [
       "Sigma Core Regulator",
       "PARTED",

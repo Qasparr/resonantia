@@ -59,10 +59,12 @@ NOT COMPLETE.** Plate I prints the registry entire; the instrument
 is `resonance/studio/engine_complete.py`, tests
 `tests/test_studio_engine_complete.py` (10 tests, green).
 
-- **BUILT** — INPUT (studio pipeline intake); SIGMA foundation
-  (200/213 Hz = 13.0 Hz separation, band floor exact, fixed/drift
-  clause, FFT-judged); Scientific Illuminism Doctrine form.
-- **PARTED** — Sigma Core Regulator (struck and measured, no servo
+- **BUILT** — SIGMA foundation (200/213 Hz = 13.0 Hz separation,
+  band floor exact, fixed/drift clause, FFT-judged); Scientific
+  Illuminism Doctrine form.
+- **PARTED** — INPUT (bed/spine/performance/stems built; no unified
+  INPUT stage — finer court, marked revision same day); Sigma Core
+  Regulator (struck and measured, no servo
   loop); 13-harmonic bank (9/13 seats as data in `core/notes.py`,
   no bank filter before this audit's measurement instrument);
   XXX Pyramid / 77 Sphere (pyramidasphere built, 31 nodes; the
@@ -126,8 +128,8 @@ touched, ultra-verbose MECHANISM/DOCTRINE comments throughout.
 
 ## VII. Verdict and remaining road [I-09, I-10]
 
-**Not complete.** The core the plate promises first — input, Sigma
-foundation, doctrine form — stands built and measured. Completion
+**Not complete.** The Sigma foundation and doctrine form stand built and measured;
+input stands in pieces. Completion
 requires, in order: the 13-seat bank as a processing stage (not
 only measurement), 432 as standing Master or founder's ruling
 keeping 440 default, regulator loop or plate revision, spiral-sync

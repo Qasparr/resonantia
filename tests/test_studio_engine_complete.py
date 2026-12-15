@@ -131,7 +131,7 @@ def t_vestigator_refuses_complete():
     # The audit law as code: parted seats, no COMPLETE verdict.
     v = ec.vestigator()
     assert v["seats"] == 16 and not v["complete"]
-    assert v["tally"]["BUILT"] == 3
+    assert v["tally"]["BUILT"] == 2
     assert all(lift for _, _, lift in v["remaining"])
     print("  ok: t_vestigator_refuses_complete")
 
