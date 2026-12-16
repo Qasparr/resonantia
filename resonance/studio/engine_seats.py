@@ -145,6 +145,7 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from resonance.studio import engine_complete as ec
+from resonance.studio.qvantvm_prime import QvantvmPrimeRoot  # built 2026-12-16
 
 # scipy is used the house way (see resonance/core/edit.py): when
 # present, its lfilter runs the same biquad math in C; when absent,
@@ -1321,7 +1322,15 @@ class Kon77EnclaveInterface:
 
 @dataclass
 class QvantvmPrimeRootInterface:
-    """QVANTVM Prime Root — digits seated; algorithm NOT-SEATED."""
+    """QVANTVM Prime Root interface — SUPERSEDED 2026-12-16.
+
+    Marked, never vanished: this was the NOT-SEATED interface
+    seat of 2026-12-15. The built office is QvantvmPrimeRoot in
+    resonance/studio/qvantvm_prime.py (founder order 'Build the
+    qvantvm prime number'). This class stands as the record of
+    the prior standing and still refuses, honestly, because it
+    is not the built seat.
+    """
     name: str = "QVANTVM Prime Root"
     digits: str = ec.QVANTVM_PRIME_ROOT     # 322111232111223
     status: str = "NOT-SEATED"
@@ -1379,8 +1388,8 @@ class EngineCompleteChain:
         default_factory=AlignedPathInterface)
     kon77: Kon77EnclaveInterface = field(
         default_factory=Kon77EnclaveInterface)
-    qvantvm: QvantvmPrimeRootInterface = field(
-        default_factory=QvantvmPrimeRootInterface)
+    qvantvm: QvantvmPrimeRoot = field(
+        default_factory=QvantvmPrimeRoot)
 
     def run(self, sources):
         """Run seated InputSources through the whole plate path.

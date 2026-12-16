@@ -389,6 +389,9 @@ def t_chain_runs_plate_order_and_confesses_bypass():
     assert es.AASeal().verify(
         out, {**stages["aa_seal"]})
     assert len(report["interface_seats"]) == 3
+    # MARKED REVISION 2026-12-16: QVANTVM seat now BUILT in chain.
+    assert report["interface_seats"][2]["status"] == "BUILT"
+    assert report["interface_seats"][2]["duel"]["agree"] is True
     assert report["vestigator"]["complete"] is False
     print("  ok: t_chain_runs_plate_order_and_confesses_bypass")
 
@@ -406,16 +409,17 @@ def t_tabvla_seats_recomputed_breaks_printed():
     print("  ok: t_tabvla_seats_recomputed_breaks_printed")
 
 
-def t_vestigator_built_13_not_seated_3_still_refuses():
+def t_vestigator_built_14_not_seated_2_still_refuses():
+    # MARKED REVISION 2026-12-16: QVANTVM Prime Root built under
+    # founder order; prior BUILT 13 / NOT-SEATED 3 marked in MAGVS.
     v = ec.vestigator()
     assert v["seats"] == 16
-    assert v["tally"] == {"BUILT": 13, "NOT-SEATED": 3}
+    assert v["tally"] == {"BUILT": 14, "NOT-SEATED": 2}
     assert v["complete"] is False
     assert [s for s, _, _ in v["remaining"]] == [
-        "Aligned Path", "Kon 77 (KY) Enclave root",
-        "QVANTVM Prime Root"]
+        "Aligned Path", "Kon 77 (KY) Enclave root"]
     assert all(lift for _, _, lift in v["remaining"])
-    print("  ok: t_vestigator_built_13_not_seated_3_still_refuses")
+    print("  ok: t_vestigator_built_14_not_seated_2_still_refuses")
 
 
 if __name__ == "__main__":

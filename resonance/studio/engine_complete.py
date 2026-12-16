@@ -199,9 +199,14 @@ SEAT_REGISTRY = (
     ("13/8 Modus Obscurus", "BUILT",
      "engine_seats.ModusObscurus name seat: ratio 1.625, 840.53 "
      "cents, 13-over-8 rhythm cycle; 13/8 of record twinrails"),
-    ("QVANTVM Prime Root", "NOT-SEATED",
-     "interface seat built (digits 322111232111223 seated as data); "
-     "definition lift: founder's definition of the root algorithm"),
+    ("QVANTVM Prime Root", "BUILT",
+     "MARKED REVISION 2026-12-16 (founder order 'Build the qvantvm "
+     "prime number' + 'Seal of the Duel is the Key?'): built in "
+     "resonance/studio/qvantvm_prime.py — court entire (palindrome, "
+     "3^3 x 37 x 322433665777, SEAL=37 literal prime factor), "
+     "Seal-of-the-Duel two-witness derivation, fail-closed; "
+     "desk-built definition, founder's pen revises. Prior "
+     "NOT-SEATED interface standing marked, never vanished."),
     ("Lex Stellarrvm Protocol", "BUILT",
      "engine_seats.LexStellarrvmProtocol wire seat: LEXS framing, "
      "anchor/tongue seats, CRC-32 refusal; desk-built, marked"),

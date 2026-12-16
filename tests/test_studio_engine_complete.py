@@ -140,7 +140,7 @@ def t_vestigator_refuses_complete():
     # NOT-SEATED 3 (founder's pen), PARTED 0.
     v = ec.vestigator()
     assert v["seats"] == 16 and not v["complete"]
-    assert v["tally"] == {"BUILT": 13, "NOT-SEATED": 3}
+    assert v["tally"] == {"BUILT": 14, "NOT-SEATED": 2}  # 2026-12-16 QVANTVM built
     assert all(lift for _, _, lift in v["remaining"])
     print("  ok: t_vestigator_refuses_complete")
 

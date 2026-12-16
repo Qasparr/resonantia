@@ -1,0 +1,94 @@
+{
+ "seat": "QVANTVM Prime Root",
+ "status": "BUILT",
+ "date": "2026-12-16",
+ "orders": [
+  "Build the qvantvm prime number",
+  "Seal of the Duel is the Key?",
+  "Also take the abc found itself and denunciation reduce it til the door opens. Maybe the keybis one of them or a combo of them"
+ ],
+ "report": {
+  "seat": "QVANTVM Prime Root",
+  "status": "BUILT",
+  "digits": "322111232111223",
+  "definition": "desk-built 2026-12-16 under founder order 'Build the qvantvm prime number': court + Seal-of-the-Duel two-witness derivation; definition choices below 10/10 desk-decided, founder's pen revises",
+  "digit_count": 15,
+  "digit_sum": 27,
+  "palindrome": true,
+  "is_prime": false,
+  "factors": {
+   "3": 3,
+   "37": 1,
+   "322433665777": 1
+  },
+  "seal_factor_37": 1,
+  "duel": {
+   "witness_a_value": "706e24e1642fc35bac473e96d2585c6f041fa171512ea00876bc9811b18c19e8",
+   "witness_b_form_reversed": "706e24e1642fc35bac473e96d2585c6f041fa171512ea00876bc9811b18c19e8",
+   "agree": true
+  },
+  "fingerprint": "706e24e1642fc35bac473e96d2585c6f041fa171512ea00876bc9811b18c19e8",
+  "abc_denunciation": {
+   "abc_found": "CBBAAABCBAAABBC",
+   "abc_palindrome": true,
+   "denunciation": "aaabcbaaabbccbbay",
+   "denunciation_forward_5": "aaabcbaaabbccbbaywaywaywayway",
+   "denunciation_alone_opens": false,
+   "reduction": {
+    "trail": [
+     "aaabcbaaabbccbbay",
+     "cbbaaabcbaaabbc"
+    ],
+    "door_open": true,
+    "door_form": "cbbaaabcbaaabbc",
+    "steps": 1
+   },
+   "combo": "CBBAAABCBAAABBC|aaabcbaaabbccbbay|CBBAAABCBAAABBC",
+   "combo_context": "abc-denunciation-combo:CBBAAABCBAAABBC|aaabcbaaabbccbbay|CBBAAABCBAAABBC",
+   "word_seats": {
+    "qvantvm": "antvmqvay",
+    "seal": "ealsay",
+    "duel": "uelday",
+    "key": "eykay",
+    "abc": "abcway"
+   },
+   "verdicts": {
+    "abc_alone": "HOLDS as form \u2014 palindrome entire, the root read as ABC notation",
+    "denunciation_alone": "FAILS as key road \u2014 forward denunciation inflates -way upon -way, door never opens",
+    "reduction": "HOLDS \u2014 one reduction step returns the ABC palindrome; the door is the mirror form regained",
+    "combo": "SEATED as derivation context; crowning one candidate is the founder's pen \u2014 every candidate opens its own seal by construction, printed honest"
+   }
+  },
+  "combo_key_fingerprint": "7c2b66c7de358c4263adf6415bf16a2705455c676e0389fb313c91065cef5782",
+  "verdicts": {
+   "prime_itself": "FAILS \u2014 composite, proved above",
+   "prime_root": "HOLDS \u2014 root composed of primes 3^3 x 37 x 322433665777",
+   "seal_is_the_key": "HOLDS at the factor seat (37 = SEAL divides the root; 27x37=999); founder intent NOT-SEATED, his pen"
+  }
+ },
+ "vestigator": {
+  "seats": 16,
+  "tally": {
+   "BUILT": 14,
+   "NOT-SEATED": 2
+  },
+  "complete": false,
+  "remaining": [
+   [
+    "Aligned Path",
+    "NOT-SEATED",
+    "interface seat built (AlignedPathInterface, bypass confessed); definition lift: founder's spec for the path office"
+   ],
+   [
+    "Kon 77 (KY) Enclave root",
+    "NOT-SEATED",
+    "config interface seat built (root@axone.me as plate data); definition lift: enclave spec seating the root"
+   ]
+  ]
+ },
+ "tests": {
+  "qvantvm_prime": 9,
+  "engine_seats": 23,
+  "engine_complete": 10
+ }
+}
