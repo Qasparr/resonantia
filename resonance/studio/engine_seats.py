@@ -145,6 +145,7 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from resonance.studio import engine_complete as ec
+from resonance.studio.cube_dance import CubeDance  # seated 2026-12-21
 from resonance.studio.qvantvm_prime import QvantvmPrimeRoot  # built 2026-12-16
 
 # scipy is used the house way (see resonance/core/edit.py): when
@@ -1381,6 +1382,13 @@ class EngineCompleteChain:
     spiral_turns: float = 1.0
     pyramid_depth: float = 0.15
     sphere_depth: float = 0.5
+    # MARKED ADDITION 2026-12-21: the Cube Dance stage
+    # (studio/cube_dance.py), seated at the founder's question
+    # "did you apply cube dance to resonantia?" — audit found it
+    # unapplied; it now runs after spiral_sync on the same clock
+    # (turns = spiral_turns). Desk-built mechanism, tier printed
+    # in its report; depth 0 seats it silent, identity exact.
+    cube_dance_depth: float = 0.15
     coherence_threshold: float = 0.5
     master_tuning_hz: float = ec.MASTER_TUNING_HZ
     retune_from_hz: object = None     # None = declare, don't shift
@@ -1440,6 +1448,11 @@ class EngineCompleteChain:
                             pyramid_depth=self.pyramid_depth,
                             sphere_depth=self.sphere_depth)
         x, report["stages"]["spiral_sync"] = spiral.process(x, sr)
+
+        # CUBE DANCE — the parallel cubes traversing, same clock.
+        dance = CubeDance(turns=self.spiral_turns,
+                          depth=self.cube_dance_depth)
+        x, report["stages"]["cube_dance"] = dance.process(x, sr)
 
         # VU V=U VAPOUR — phase calibration / lock.
         vapour = VapourPhaseLock(
