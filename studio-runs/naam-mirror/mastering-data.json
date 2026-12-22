@@ -1,0 +1,32 @@
+{
+  "bed": "tritonal+216 sub-root (desk C)",
+  "carriers_hz": [
+    216,
+    432,
+    610.94,
+    864
+  ],
+  "level_dbfs": -28,
+  "tracks": {
+    "Naam Mera Sheesha": {
+      "source": "naam_mera_sheesha_16_ph12.mp3",
+      "duration_s": 172.62,
+      "before_lufs": -11.81,
+      "before_tp": 0.58,
+      "gain_db": -2.26,
+      "master_lufs": -14.0,
+      "master_tp": -1.83,
+      "master_file": "Naam Mera Sheesha (Tritonal 216 Bed Master).mp3"
+    },
+    "Watch the Mirror Move": {
+      "source": "watch_the_mirror_move_17_8t66.mp3",
+      "duration_s": 179.62,
+      "before_lufs": -11.63,
+      "before_tp": 0.7,
+      "gain_db": -2.4,
+      "master_lufs": -14.0,
+      "master_tp": -1.66,
+      "master_file": "Watch the Mirror Move (Tritonal 216 Bed Master).mp3"
+    }
+  }
+}
