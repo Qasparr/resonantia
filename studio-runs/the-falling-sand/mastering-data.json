@@ -1,0 +1,52 @@
+{
+  "source": {
+    "file": "the_falling_sand_13_f023.mp3",
+    "duration_s": 156.06,
+    "sample_rate": 44100,
+    "bitrate_bps": 192000,
+    "integrated_lufs": -12.77,
+    "true_peak_dbtp": 0.67,
+    "lra_lu": 9.7
+  },
+  "bed": {
+    "kind": "tritonal (not Sigma Omega)",
+    "root_hz": 432.0,
+    "tritone_hz": 610.94,
+    "octave_hz": 864.0,
+    "level_dbfs_total_rms": -28,
+    "fades_s": 4,
+    "stereo": "root centre, tritone left-lean, octave right-lean"
+  },
+  "mastering": {
+    "linear_gain_db": -1.25,
+    "dynamics": "peak limiter limit=0.80 only, for TP ceiling; no compression/EQ",
+    "resample": "44100 -> 48000"
+  },
+  "master": {
+    "file": "The Falling Sand (Gemini Render, Tritonal Bed Master).mp3",
+    "integrated_lufs_decoded": -14.09,
+    "true_peak_dbtp_decoded": -1.02,
+    "lra_lu": 9.3,
+    "probe": {
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "156.055521",
+        "size": "6246177",
+        "bit_rate": "320202"
+      }
+    }
+  },
+  "what_changed": [
+    "tritonal bed added under whole track at -28dB (founder order; Sigma bed historically excluded from masters)",
+    "linear gain -1.25 dB to -14 LUFS house law",
+    "true peak brought from +0.67 dBTP over-ceiling to under -1.0 via peak limiter (limit 0.80)",
+    "44.1kHz/192k Gemini mp3 -> 48kHz/320k CBR true-stereo master",
+    "ID3v2.4 tags + lyrics embedded; performance otherwise untouched"
+  ]
+}
